@@ -239,6 +239,21 @@
 | Spinning filament (ท่อที่หมุน) | A thread of galaxies ~50 million ly long turns about its own axis at ~110 km/s, and many of its galaxies spin the same way | Tudorache 2025 | [Fact], one case |
 | Depth of a big cluster (หลุมลึกแค่ไหน) | A 10¹⁵-Sun cluster is ~80 times deeper than the Milky Way | computed here, standard halo shape | [Fact-eq] on stated assumptions |
 
+## 16. The big core beyond sight — แกนใหญ่ของการยุบที่อยู่นอกสายตา
+
+**Author's line:** going up layer by layer, there must be a core of the big spacetime collapse, and it must lie beyond the observable universe. [Author] as the top of the funnel ladder; that such a core exists is [Hypo], neither shown nor excluded. Only a minimum distance can be computed. Script: `code/cosmic_core_distance.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Footprint in the first light (รอยเบี้ยวในแสงแรก) | A huge mass outside our view would stretch the first light into a two-sided pattern; the quieter that pattern, the farther the mass must be | Grishchuk & Zel'dovich 1978; Erickcek, Carroll & Kamionkowski 2008 | [Fact] as an effect |
+| Nearest allowed distance, one core (ใกล้สุดที่เป็นไปได้) | Depends on how deep its funnel is where we stand: black-hole-like ~7.7 trillion ly (170 times the distance of the first light); a tenth of that ~2.4 trillion; a hundredth ~770 billion; a thousandth ~240 billion | computed here from Erickcek 2008 | [Fact-eq]; the two deepest are rough |
+| Lumps everywhere (ถ้ามีแกนใหญ่กระจายทั่ว) | If space is full of black-hole-deep lumps, our smooth patch is at least 3,927 horizons across, ~180 trillion ly in radius | Castro, Douspis & Ferreira 2003 | [Fact-eq] |
+| Core in the 4th dimension (แกนลูกโป่ง) | If the centre is like the centre of a balloon, it has no direction on the sky; the measured flatness puts it at least ~460 billion ly away (3 sigma), or ~105 billion from the first light alone | DESI DR2 2025; ACT DR6 2023; computed here. Reading it as U1's core is the author's | [Fact-eq] distance; [Hypo] reading |
+| It cannot pull us now (ดึงเราตอนนี้ไม่ได้) | Gravity travels at light speed, so nothing beyond the horizon has had time to act since the Big Bang; only a mark left at birth could reach us | speed of gravity: GW170817 (2017)† | [Fact] |
+| Dark flow (กระแสมืด) | Claimed pull from beyond the horizon at 600–1,000 km/s; Planck and most others do not find it | Kashlinsky 2008. Against: Planck 2014 | [Hypo], disfavoured |
+| A nearer big pull (แรงดึงใหญ่ที่อยู่ใกล้กว่า) | Our region drifts at ~420 km/s, mostly from mass farther than ~900 million ly, but uneven across the region, so the source is a real place at a finite distance. Size disputed (315 km/s in another analysis) | Watkins & Feldman 2026. Against: Courtois 2025 | [Fact] drift; [Hypo] source |
+| Extra stretching needed (ต้องพองเผื่อไว้เท่าไร) | To hide a black-hole-deep core, space must have inflated ~5–8 e-folds more than the part we see | computed here; same size of number in astro-ph/0406099 | [Fact-eq] if such a core exists |
+
 ---
 
 ## Open questions from this log
