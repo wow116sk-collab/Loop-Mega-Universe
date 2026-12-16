@@ -139,6 +139,20 @@
 | Cosmic shoreline (เส้นแบ่งว่าใครเก็บอากาศได้) | Gravity against starlight decides who keeps air; red dwarfs strip it more easily | Zahnle & Catling 2017 | [Model] |
 | Air without oxygen (อากาศไม่ต้องสมบูรณ์) | Microbes lived on Earth long before oxygen built up, ~2.4 Ga† | standard geology | [Fact] |
 
+## 10. Complex life: the long preparation and the resets — ชีวิตซับซ้อนต้องรอ และโดนนับหนึ่งใหม่
+
+**Author's line:** the target is complex life; microbes must terraform the planet first, which takes billions of years, and an unlucky asteroid sends the count back to one. [Author] as arrived at; the waiting time is owned by Catling 2005 → [Hybrid]. Correction: the count goes back to one only for a giant impact.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Oxygenation time (เวลาที่จุลชีพเตรียมโลก) | Time for a planet to gather enough oxygen for large life; ~3.9 Gyr on Earth | Catling, Glein, Zahnle & McKay 2005 | [Fact] for Earth; [Hypo] elsewhere |
+| Great Oxidation Event (ออกซิเจนเริ่มสะสม) | Oxygen first builds up in air ~2.4 Ga, made by cyanobacteria | standard geology; review Lyons 2021† | [Fact] |
+| Age-based targeting (เลือกดาวตามอายุ) | Search older planets first, because oxygen needs time | Bixel & Apai 2020 | [Model] |
+| Hard steps, and the case against (ด่านยาก) | Complex life as a row of unlikely steps; the critics say the planet simply was not ready earlier | Carter 1983†. Against: Mills 2025 | [Hypo] |
+| Chicxulub setback (ก้อนไดโนเสาร์ = ถอย ไม่ใช่นับหนึ่ง) | ~12 km; 75% of species lost; life back in the crater within years, diversity in ~10 Myr, i.e. ~0.3% of the oxygenation time | Lowery 2018 | [Fact]; ratio [Fact-eq] |
+| Ocean-boiling impact (ต้มทะเลแห้ง) | > 440 km in the old estimate, > 700 km in the newer one | Sleep 1989; Citron & Stewart 2022 | [Model] |
+| Full reset (นับหนึ่งใหม่จริง) | 2,000–2,700 km to melt the whole surface; microbes deep in rock survive less | Citron & Stewart 2022; Abramov & Mojzsis 2009 | [Model] |
+
 ---
 
 ## Open questions from this log
