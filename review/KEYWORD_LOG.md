@@ -123,6 +123,22 @@
 | Hard to sterilise (ฆ่าจุลชีพให้หมดยาก) | Supernovae, gamma bursts and impacts almost never kill everything on an ocean planet | Sloan, Alves Batista & Loeb 2017 | [Model] |
 | Older Earths (โลกอื่นแก่กว่าเรา) | Most stars in the habitable zone of the Galaxy are older than the Sun, so "still microbial" cannot be only a matter of time | Lineweaver 2004‡ | [Model] |
 
+## 9. Where to look: three conditions — หาที่ไหนดี 3 เงื่อนไข
+
+**Author's line:** to find life, look for (1) water and a mild temperature, (2) a good atmosphere, (3) an environment as old as Earth's or older. [Author] as a filter; the parts are standard habitability criteria → [Hybrid]. Passing all three with confirmation: Earth only.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Three-condition count (ผ่านข้อ 1 กับ 3) | 45 small planets sit in the wide habitable zone; 34 have a listed age; 20 of those are ≥ 4.5 Gyr | computed from NASA Exoplanet Archive, zone limits Kopparapu 2013†; script not filed | [Fact-eq] |
+| LHS 1140 b | Closest to passing: 49 ly, 1.7 Earth radii, star older than 5 Gyr, density fits 9–19% water; liquid water not seen | Cadieux 2024; Damiano 2024 | [Fact] size, mass, age limit; [Hypo] ocean |
+| Escaping helium (ฮีเลียมรั่ว) | First claimed air on a rocky habitable-zone planet, seen in 2024, absent in 2025 | Cherubim 2026 | [Fact] 2024 signal, unconfirmed |
+| Helium not seen again | Four JWST transits show none; the signal may vary with the star | Radica 2026 | [Fact] |
+| TRAPPIST-1 e | 41 ly, 0.92 Earth radii, 7.6 ± 2.2 Gyr; bare rock and nitrogen air both fit | Glidden 2025; Piaulet-Ghorayeb 2025 for the age | [Fact] undecided |
+| Teegarden's Star b, GJ 1061 d | 12 ly away, ~8 and ~7 Gyr; no transit, so their air cannot be checked this way | NASA Exoplanet Archive | [Fact] |
+| Kepler-452 b | Sun-like star, 6 ± 2 Gyr, 1,800 ly: too far to check, and the planet is flagged as disputed | NASA Exoplanet Archive | [Hypo] |
+| Cosmic shoreline (เส้นแบ่งว่าใครเก็บอากาศได้) | Gravity against starlight decides who keeps air; red dwarfs strip it more easily | Zahnle & Catling 2017 | [Model] |
+| Air without oxygen (อากาศไม่ต้องสมบูรณ์) | Microbes lived on Earth long before oxygen built up, ~2.4 Ga† | standard geology | [Fact] |
+
 ---
 
 ## Open questions from this log
