@@ -269,6 +269,18 @@
 | Light-day and parsec (วันแสงกับพาร์เซก) | 1 parsec = 206,265 AU = 3.26 light-years = ~1,190 light-days. Voyager 1 reaches 2 light-days in ~50 years, but 2 parsecs only in ~116,000 years | standard units; computed here | [Fact-eq] |
 | No need to wait for the sum (ไม่ต้องรอถึงจะคำนวณได้) | The clock gain barely changes farther out (0.4372 → 0.4381 s a year), so it can be worked out today. What will be missing is the craft: NASA hopes to keep it talking into the 2030s, and the mouth of the funnel is ~28,000–79,000 years away | computed here; NASA 2026 | [Fact-eq] |
 
+## 18. Time when we leave the Sun — ถ้าหลุดจากดวงอาทิตย์ไปแล้ว เวลาเป็นยังไง
+
+**Author's line:** once we are out of the Sun's hold, time would be a different line altogether. [Author] as arrived at; every object having its own line of time is Einstein's and Minkowski's → [Hybrid]. Holds: the lines are separate. Precision: outside the Sun they run almost side by side; only a horizon separates them for good. Script: `code/time_by_layer.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Own line of time / proper time (เวลาคนละเส้น) | Each object carries its own clock; two clocks that part and meet again need not agree. Already seen between clock layers 1 mm apart | Einstein 1905, 1915†; Minkowski 1908†; Bothwell 2022 | [Fact] |
+| Out of the Sun's funnel (หลุดจากดวงอาทิตย์) | Time runs ~0.49 s a year faster than at home, ~39 s in an 80-year life, if we stop outside | computed here | [Fact-eq] |
+| Each layer adds its own (หลุดทีละชั้น) | Out of the Milky Way as well: ~1 minute a year. From the centre of a rich cluster: ~1 hour a year | computed here, from LOG item 19g and topic 15 | [Fact-eq] |
+| Speed works the other way (หนีเร็วไปกลับช้าลง) | Leaving faster than ~53 km/s makes the traveller's time slower than ours instead | computed here | [Fact-eq] |
+| Lines that cannot be compared (เส้นที่เทียบกันไม่ได้) | Outside the Sun signals still pass, so clocks can be compared. Behind a black hole's horizon nothing comes back. The author's U0 seen against U1 is of this second kind | horizon: standard general relativity; U0/U1 reading: author | [Fact] for horizons in theory; [Hypo] for U0/U1 |
+
 ---
 
 ## Open questions from this log
