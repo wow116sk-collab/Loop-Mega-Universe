@@ -153,6 +153,17 @@
 | Ocean-boiling impact (ต้มทะเลแห้ง) | > 440 km in the old estimate, > 700 km in the newer one | Sleep 1989; Citron & Stewart 2022 | [Model] |
 | Full reset (นับหนึ่งใหม่จริง) | 2,000–2,700 km to melt the whole surface; microbes deep in rock could survive anything smaller | Citron & Stewart 2022; Abramov & Mojzsis 2009 | [Model] |
 
+## 11. What counts as a real sign of life — อะไรถึงจะน่าตื่นเต้น
+
+**Author's line:** finding parts of DNA or RNA somewhere is nothing to get excited about. [Author] Backed by the data: the parts are common and turn up in lifeless rock.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Parts are not life (ชิ้นส่วนไม่ใช่ชีวิต) | Bennu holds every component of RNA (bases, ribose, phosphate) and is dead rock, so the hard filter lies after the ingredients | Furukawa 2025; Glavin 2025; the inference is ours | [Fact] parts; [Hypo] where the filter is |
+| Handedness (ซ้ายล้วนหรือซ้ายขวาปน) | Life on Earth builds proteins from left-handed amino acids; Bennu's are an even mix, i.e. made without life | Glavin 2025 | [Fact] |
+| Oxygen with methane (ออกซิเจนคู่มีเทน) | They destroy each other, so both together must be resupplied; the strongest single air signal | Lovelock 1965†; Lederberg 1965† | [Fact] chemistry; [Hypo] as proof |
+| Cheyava Falls / Sapphire Canyon (หินลายเสือดาวบนดาวอังคาร) | Best potential sign of old microbes on Mars; non-living routes still open; the core is still on Mars | Hurowitz 2025 | [Hypo] |
+
 ---
 
 ## Open questions from this log
