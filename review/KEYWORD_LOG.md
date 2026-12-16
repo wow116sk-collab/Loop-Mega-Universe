@@ -181,7 +181,7 @@
 
 ## 13. Our own ranking for complex life — จัดอันดับเองจาก 45 ดวง
 
-**Author's line:** rank the known planets by all the filters together. [Hybrid]: every filter has an owner, the combination is the author's. Bohl, Lawrence, Lowry & Kaltenegger 2026 rank the same kind of list one criterion at a time; a combined version was not found in a short search. Script and input: `complex_life_ranking.py`, `complex_life_ranking_input.csv` (Claude Project). 45 planets, 6 set aside, 39 ranked.
+**Author's line:** rank the known planets by all the filters together. [Hybrid]: every filter has an owner, the combination is the author's. Bohl, Lawrence, Lowry & Kaltenegger 2026 rank the same kind of list one criterion at a time; a combined version was not found in a short search. Script and input: `code/complex_life_ranking.py`, `code/complex_life_ranking_input.csv` (also in the Claude Project under `claude/`). 45 planets, 6 set aside, 39 ranked.
 
 | Keyword | Meaning | Owner / source | Tag |
 |---|---|---|---|
@@ -194,6 +194,18 @@
 | GJ 3378 b | 25 ly, 0.29; our margin −0.05 puts it on the shoreline, as its own paper says; too far north for the ELT | Robertson 2026 | [Model] |
 | TRAPPIST-1 e, Proxima b: bottom of the list | Constant flares and a long bright youth of the star; score near 0 | Pass 2025 | [Model] |
 | Wrong distances in the archive (ระยะผิดในฐานข้อมูล) | Gl 725 B, GJ 273 and Kepler-1512 disagree with their own parallax; parallax used | found here | [Fact-eq] |
+
+## 14. Water worlds — น้ำทั้งดวงก็มีสัตว์น้ำได้
+
+**Author's line:** a planet that is all water is nothing strange; it would simply have water plants and water animals. [Author] Supported for life in general; the open problem is food for it, not the lack of land.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Animals began at sea (สัตว์เกิดในทะเล) | Animals evolved in the ocean and stayed there for a long time before any came ashore, ~450 Ma or earlier | standard palaeontology | [Fact] |
+| Water worlds can stay mild | Many simulated planets with 10–1000 times Earth's water keep a habitable surface for over a billion years without land | Kite & Ford 2018 | [Model] |
+| Phosphorus shortage (ขาดปุ๋ย) | No land to weather, so little phosphorus; under a deep ocean the supply may stop | Glaser 2020 | [Model] |
+| Ice-floored ocean on LHS 1140 b (ก้นทะเลเป็นน้ำแข็ง) | With 9–19% water the bottom pressure is ~36–76 GPa; water turns to dense ice at ~0.6–1 GPa, so the liquid layer is only ~30–50 km and never touches rock. P = g × water mass ÷ surface, g = 18.4 m/s² | computed here; water share Cadieux 2024 | [Fact-eq] if that water share holds |
+| Oxygen fails as a sign there (ออกซิเจนใช้ไม่ได้) | Life on a water world may release too little oxygen to notice, so "no oxygen" does not mean "no life" | Glaser 2020 | [Model] |
 
 ---
 
