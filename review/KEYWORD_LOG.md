@@ -150,6 +150,7 @@
 | Age-based targeting (เลือกดาวตามอายุ) | Search older planets first, because oxygen needs time | Bixel & Apai 2020 | [Model] |
 | Hard steps, and the case against (ด่านยาก) | Complex life as a row of unlikely steps; the critics say the planet simply was not ready earlier | Carter 1983†. Against: Mills 2025 | [Hypo] |
 | Chicxulub setback (ก้อนไดโนเสาร์ = ถอย ไม่ใช่นับหนึ่ง) | ~12 km; 75% of species lost; life back in the crater within years, diversity in ~10 Myr, i.e. ~0.3% of the oxygenation time | Lowery 2018 | [Fact]; ratio [Fact-eq] |
+| Was it really the asteroid? (ไดโนเสาร์โดนอุกกาบาตแน่ไหม) | Crater, worldwide iridium layer and sudden die-off fall at the same moment; climate models reproduce the extinction with the impact and not with the Indian volcanoes. A minority still backs the volcanoes. Birds are the dinosaurs that lived | Alvarez 1980†; Schulte 2010; Chiarenza 2020. Against: Keller | [Fact] impact; strong consensus on main cause |
 | Ocean-boiling impact (ต้มทะเลแห้ง) | > 440 km in the old estimate, > 700 km in the newer one | Sleep 1989; Citron & Stewart 2022 | [Model] |
 | Full reset (นับหนึ่งใหม่จริง) | 2,000–2,700 km to melt the whole surface; microbes deep in rock could survive anything smaller | Citron & Stewart 2022; Abramov & Mojzsis 2009 | [Model] |
 
@@ -212,7 +213,9 @@
 | Sunlit open sea and rain (ฝั่งที่โดนแดดมีทะเลเปิดกับฝน) | Author's point, and it holds: climate models of LHS 1140 b keep a patch of open water under the star with any amount of CO₂, if one face always looks at the star; warm water there evaporates and rains back | Cadieux 2024; Labonté & Merlis 2020 | [Model] |
 | Rain without land (ฝนตกแต่ไม่มีดินให้ชะ) | Rain recycles water, but brings rock minerals only where there is land; on a water world it washes down air-borne stuff such as space dust | standard geochemistry | [Fact] on Earth |
 | Meteor fertiliser (อุกกาบาตเป็นปุ๋ย) | Burning dust leaves usable phosphorus in the air. Earth gets ~15 t a year (15,000 t of dust × 0.1%), rivers bring ~2 million t: about 130,000 times more | Carrillo-Sánchez 2020; Rojas 2021; Kipp & Stüeken 2017 | [Fact]; ratio [Fact-eq] |
-| Five billion years of it (สะสม 5 พันล้านปี) | At today's dust rate with nothing lost, an LHS 1140 b sea 40 km deep reaches ~0.11 µmol/kg phosphorus, ~5% of Earth's deep sea†; about as poor as open tropical surface water, where thin microbial life still grows. Early dust falls were far heavier | computed here; early dust: Walton 2024 | [Fact-eq] on stated assumptions |
+| Five billion years of it (สะสม 5 พันล้านปี) | At today's dust rate with nothing lost, an LHS 1140 b sea 40 km deep reaches ~0.11 µmol/kg phosphorus, ~5% of Earth's deep sea†; about as poor as open tropical surface water, where thin microbial life still grows. Early dust falls were far heavier. Best case only: see the next row | computed here; early dust: Walton 2024 | [Fact-eq] on stated assumptions |
+| Leaky bucket (ถังรั่ว รอเฉยๆ ไม่เต็ม) | Phosphorus does not pile up for ever: in Earth's sea it lasts only ~10,000–80,000 years before it is buried. With losses like that, dust alone gives ~100,000 times less than the row above, so waiting helps only if supply beats loss | residence time: Ruttenberg and later revisions | [Fact] for Earth; [Hypo] on a water world |
+| Patient stars (ดาวแคระแดงรอได้) | A star like LHS 1140 burns for trillions of years, against ~10 billion for the Sun, so a planet 10 times slower than Earth still has time. But nothing is older than 13.8 billion years yet | Laughlin, Bodenheimer & Adams 1997 | [Model] |
 
 ---
 
@@ -224,3 +227,4 @@
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
 2. 2026-12-16: gave the electron route in Hudson 2020 as measured. The formate is measured; the route is the authors' proposal.
+3. 2026-12-16: said that space dust alone could feed thin microbial life on an LHS 1140 b-like sea. That holds only if no phosphorus is ever lost. With losses like those in Earth's sea, dust alone falls short by a factor of ~100,000, so the supply from below decides.
