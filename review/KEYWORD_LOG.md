@@ -151,7 +151,7 @@
 | Hard steps, and the case against (ด่านยาก) | Complex life as a row of unlikely steps; the critics say the planet simply was not ready earlier | Carter 1983†. Against: Mills 2025 | [Hypo] |
 | Chicxulub setback (ก้อนไดโนเสาร์ = ถอย ไม่ใช่นับหนึ่ง) | ~12 km; 75% of species lost; life back in the crater within years, diversity in ~10 Myr, i.e. ~0.3% of the oxygenation time | Lowery 2018 | [Fact]; ratio [Fact-eq] |
 | Ocean-boiling impact (ต้มทะเลแห้ง) | > 440 km in the old estimate, > 700 km in the newer one | Sleep 1989; Citron & Stewart 2022 | [Model] |
-| Full reset (นับหนึ่งใหม่จริง) | 2,000–2,700 km to melt the whole surface; microbes deep in rock survive less | Citron & Stewart 2022; Abramov & Mojzsis 2009 | [Model] |
+| Full reset (นับหนึ่งใหม่จริง) | 2,000–2,700 km to melt the whole surface; microbes deep in rock could survive anything smaller | Citron & Stewart 2022; Abramov & Mojzsis 2009 | [Model] |
 
 ---
 
