@@ -108,6 +108,21 @@
 | Enceladus | Ocean moon with H₂, phosphorus and organics; no life found | Waite 2017; Postberg 2023 | [Fact] |
 | Time available (เวลาที่โลกใช้) | 4,540 − 4,200 = at most ~340 Myr from Earth to LUCA | from Moody 2024 | [Fact-eq] |
 
+## 8. Life across the Galaxy — ชีวิตทั่วทางช้างเผือก
+
+**Author's line:** the arms of the Milky Way probably hold life like ours, only still microbial. [Author] as arrived at; the idea is owned by Ward & Brownlee 2000 → [Hybrid]. No detection anywhere yet: [Hypo].
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Rare Earth hypothesis (จุลชีพเยอะ ชีวิตซับซ้อนหายาก) | Microbes common, complex life rare | Ward & Brownlee 2000 | [Hypo] |
+| Microbe-only share (ช่วงที่โลกมีแต่จุลชีพ) | (4,200 − 600) ÷ 4,200 = ~86% of the history of life on Earth came before animals | computed here; LUCA age from Moody 2024, animals ~600 Ma† | [Fact-eq] |
+| Habitable rocky planets (ดาวหินในเขตน้ำเหลว) | At least ~300 million around Sun-like stars (7%); ~2 billion at the 50% estimate | Bryson 2021 | [Fact-eq] |
+| Fast start odds (ชีวิตเริ่มเร็ว) | 13:1 that life starts quickly on an Earth twin, if LUCA is 4.2 Ga; Earth twins may still be rare | Kipping 2025 | [Model] |
+| Spiral arm as a wave (แขนคือคลื่น) | Arms are crowding patterns; stars can pass in and out. Origin still debated | Lindblad 1938; Lin & Shu 1964 | [Model] |
+| Corotation (หมุนพร้อมแขน) | The Sun may move at nearly the arms' speed, swinging between the Sagittarius-Carina and Perseus arms without crossing them; arm speed is disputed | Barros 2021. Against: arm-crossing models, e.g. Leitch & Vasisht 1998 | [Hypo] |
+| Hard to sterilise (ฆ่าจุลชีพให้หมดยาก) | Supernovae, gamma bursts and impacts almost never kill everything on an ocean planet | Sloan, Alves Batista & Loeb 2017 | [Model] |
+| Older Earths (โลกอื่นแก่กว่าเรา) | Most stars in the habitable zone of the Galaxy are older than the Sun, so "still microbial" cannot be only a matter of time | Lineweaver 2004‡ | [Model] |
+
 ---
 
 ## Open questions from this log
