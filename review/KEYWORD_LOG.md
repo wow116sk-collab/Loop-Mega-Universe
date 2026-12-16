@@ -179,6 +179,22 @@
 | ELT / ANDES | 39 m telescope; oxygen at Proxima b would take ~60 nights; instrument due ~2032 | ANDES team 2024 | [Model] |
 | Habitable Worlds Observatory | To image 25 planets of Sun-like stars and look for oxygen and methane; 2040s | NASA | planned |
 
+## 13. Our own ranking for complex life — จัดอันดับเองจาก 45 ดวง
+
+**Author's line:** rank the known planets by all the filters together. [Hybrid]: every filter has an owner, the combination is the author's. Bohl, Lawrence, Lowry & Kaltenegger 2026 rank the same kind of list one criterion at a time; a combined version was not found in a short search. Script and input: `complex_life_ranking.py`, `complex_life_ranking_input.csv` (Claude Project). 45 planets, 6 set aside, 39 ranked.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Five-gate score (คะแนน 5 ด่าน) | warm × old × quiet star × keeps air × solid; relative order only, not a chance of life | Kopparapu 2013; Catling 2005; Wright 2018†; Zahnle & Catling 2017 with Pass 2025; Rogers 2015† | [Model] |
+| Control test (ทดสอบกับบ้านเรา) | Earth 0.98, Venus 0, Mars 0.5: the score cannot tell that Mars dried out | computed here | [Fact-eq] |
+| Best on paper, too far (คะแนนสูงแต่ไกลเกิน) | Kepler-62 f (981 ly) 0.62; TOI-700 d (101 ly) 0.58; both in the top 5 in 97–98% of 20,000 runs with shifted assumptions | computed here | [Model] |
+| LHS 1140 b, first among those we can check | 0.58, top 5 in 77% of runs; its "solid" mark was set by hand (0.7) because JWST excludes a hydrogen envelope; with the plain size cut it drops to ~0.1 | computed here; Cadieux 2024 | [Model] |
+| GJ 251 c | 18 ly, 0.24; strong hold on air, but at ~4 Earth masses it may not be rocky; the discovery team calls it a candidate | Beard 2025 | [Model] |
+| GJ 1002 c | 16 ly, 0.22; Earth-sized, quiet star, good ELT target; weak point is keeping air | Suárez Mascareño 2023 | [Model] |
+| GJ 3378 b | 25 ly, 0.29; our margin −0.05 puts it on the shoreline, as its own paper says; too far north for the ELT | Robertson 2026 | [Model] |
+| TRAPPIST-1 e, Proxima b: bottom of the list | Constant flares and a long bright youth of the star; score near 0 | Pass 2025 | [Model] |
+| Wrong distances in the archive (ระยะผิดในฐานข้อมูล) | Gl 725 B, GJ 273 and Kepler-1512 disagree with their own parallax; parallax used | found here | [Fact-eq] |
+
 ---
 
 ## Open questions from this log
