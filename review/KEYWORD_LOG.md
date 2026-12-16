@@ -206,6 +206,9 @@
 | Phosphorus shortage (ขาดปุ๋ย) | No land to weather, so little phosphorus; under a deep ocean the supply may stop | Glaser 2020 | [Model] |
 | Ice-floored ocean on LHS 1140 b (ก้นทะเลเป็นน้ำแข็ง) | With 9–19% water the bottom pressure is ~36–76 GPa; water turns to dense ice at ~0.6–1 GPa, so the liquid layer is only ~30–50 km and never touches rock. P = g × water mass ÷ surface, g = 18.4 m/s² | computed here; water share Cadieux 2024 | [Fact-eq] if that water share holds |
 | Oxygen fails as a sign there (ออกซิเจนใช้ไม่ได้) | Life on a water world may release too little oxygen to notice, so "no oxygen" does not mean "no life" | Glaser 2020 | [Model] |
+| Hot core feeds the sea through the ice (แกนร้อนดันแร่ธาตุขึ้นมา) | The author's objection, and it holds: heat melts or stirs the dense ice from below and carries salts up. Shown for table salt; not yet for phosphorus | Choblet 2017; Hernandez 2022; Journaux 2022 | [Model] |
+| How shallow is shallow enough (ตื้นแค่ไหนถึงแตะหิน) | Water touches rock if it is below ~0.15–0.25% of an LHS 1140 b-like planet (Earth: 0.023%). At 9–19% the ice is over 1,000 km thick, while mountains there reach ~5 km, so no shallow spots | computed here | [Fact-eq] if that water share holds |
+| Undersea volcanoes under pressure (ภูเขาไฟใต้น้ำ) | Above ~0.1–1 GPa of water the gases stay in the magma; heat still comes out | Krissansen-Totton 2021; Kite 2009 | [Model] |
 
 ---
 
