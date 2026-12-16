@@ -1,0 +1,219 @@
+# KEYWORD LOG (running)
+
+*Opened 2026-12-16 at the author's request: log the keywords from every conversation, always. One row per keyword: plain meaning, who owns it, tag. Add new rows under the matching topic, or open a new topic. Never delete a row; if a status changes, edit the tag and note the date.*
+
+**Tags:** [Fact] measured or peer-reviewed · [Fact-eq] worked out from measured numbers · [Model] result of a simulation or calculation, not observed · [Hypo] assumption or still argued · [Author] the author's own picture.
+**Marks:** † cited from memory, not opened · ‡ from earlier in the same conversation, not reopened when filed.
+**Not a duplicate of** `LMU_companion_glossary.md` (that one explains the maths in the `.tex`). Full reasoning for topic 1 and the Milky Way table is in LOG item 19 (`claude/LOG_item19_2026-12-16.md` in the Claude Project; not in the GitHub repository at filing).
+
+---
+
+## 1. Solar funnel — กรวยของดวงอาทิตย์
+
+**Author's line:** the Sun is the axis of a flush vortex, the smallest unit of a sub-universe, to be stacked layer by layer. [Author], used as [Hybrid]
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Flush funnel (กรวยชักโครก) | Sun makes the well; the mouth flares until nearly flat | Author; cause: Einstein 1915†; shape: Flamm 1916† | [Hybrid] |
+| Heliopause (ขอบแรงดัน) | Pressure edge, 119–122 AU | Voyager 1 and 2 | [Fact] |
+| Funnel mouth / Jacobi radius (ปากกรวย) | Where the Galaxy's tide wins, ~100,000–283,000 AU | Correa-Otto 2019; Smoluchowski & Torbett 1984 | [Fact-eq] |
+| Keplerian speed (ยิ่งลึกยิ่งเร็ว) | v ∝ 1/√r; planet mass barely matters | Kepler 1619†; Newton 1687† | [Fact] |
+| Solar mass loss (อาทิตย์เสียมวล) | −6.13×10⁻¹⁴ per yr; Earth's orbit +0.9 cm/yr | Genova 2018 | [Fact] |
+| Barycentre wobble (แกนส่ายเหมือนลูกข่าง) | Sun swings about the common centre; max 2.23 R☉ in 1306; next ≥ 2.0 in 2162 | Jose 1965 for the ~179-yr repeat | [Fact-eq] |
+| River model / analogue gravity (น้ำวนแทน spacetime) | Space treated as flowing water | Gullstrand 1921, Painlevé 1921; Unruh 1981†; Torres 2017 | [Fact] as mathematics and tank experiment |
+
+## 2. Galaxy layer — ชั้นทางช้างเผือก
+
+**Author's line:** we are the Pluto of the Galaxy; each system presses its own well and is loosely held by the centre; we move as a wave, not outward. [Author]
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Wave orbit / epicycle (แกว่งเป็นคลื่น) | Sun swings 26,500–30,000 ly, one swing ~163 Myr; now moving inward ~11 km/s | Schönrich 2010‡; orbit computed here | [Fact-eq] |
+| Vertical oscillation (แกว่งขึ้นลง) | ±350 ly through the disc, ~88 Myr | computed here | [Fact-eq] |
+| Galactic habitable zone (เขตน่าอยู่ของกาแล็กซี) | Calm radius band for life; ranges disagree (2–9 kpc) | Lineweaver 2004‡; Gowanlock 2011‡; Spinelli 2020‡ | [Hypo] |
+| Angular momentum, not core mass (โมเมนตัมเชิงมุม) | An orbit moves outward by gaining angular momentum; the core need not lose mass | standard mechanics | [Fact] |
+| Bar slowdown (คานกลางหมุนช้าลง) | Galactic bar slowed > 24% | Chiba & Schönrich 2021‡ | [Fact] |
+| Planet-host orbits (ระบบอื่นก็แกว่ง) | 1,686 systems all oscillate; 58 (3.4%) swing like us; 8 of those have Sun-like stars | computed from NASA Exoplanet Archive; script not filed | [Fact-eq] |
+| Chalawan / 47 UMa (ชาละวัน) | Closest overall match: 26,400–29,600 ly, three giants, 45 ly away; planets Taphao Thong and Taphao Kaew | name: Thai Astronomical Society 2015 | [Fact-eq] |
+
+## 3. Mars — ดาวอังคาร
+
+**Author's line:** Mars was ready for life before Earth, then lost the ability to hold it; not worth terraforming, at most a beacon. Discussed by the author with the Mars subreddit. [Author]
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Early crust (เปลือกแข็งก่อนโลก) | Crust by 4.547 Ga; habitable window ~4.2–3.5 Ga | Bouvier 2018‡; Moser 2019‡ | [Fact] |
+| Dynamo shutdown (สนามแม่เหล็กดับ) | Core convection stopped 4.1–3.6 Ga; the core is still mostly liquid and the planet did not spin down | Le Maistre 2023‡ | [Fact] |
+| Atmospheric escape (อากาศรั่ว) | ~65% of the argon is gone | Jakosky 2017‡ (MAVEN) | [Fact] |
+| Terraforming limit (ปรับสภาพไม่คุ้ม) | Reachable CO₂ gives only ~20 mbar; a nanoparticle route has been proposed | Jakosky & Edwards 2018‡; Ansari & Kite 2024‡ | [Fact] / [Hypo] |
+
+## 4. Temperature and life — อุณหภูมิกับชีวิต
+
+**Author's line:** other worlds need not match our temperature; whatever lives there is used to it. [Author]
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| PhanDA (ประวัติอุณหภูมิโลก) | Earth's mean ranged 11–36 °C over 485 Myr | Judd 2024 | [Fact] |
+| Fire amoeba, *Incendiamoeba cascadensis* (อะมีบาไฟ) | Complex cell that divides at 63 °C, the record | Rappaport 2026 | [Fact] |
+| Upper limit of life (ขีดร้อนสุด) | 122 °C, a microbe | Takai 2008† | [Fact] |
+| Adaptation across generations (ชินข้ามรุ่น) | Single cells taken from 60 to 158 °F in 7 years, after which they no longer grew at 60 °F | Dallinger 1887; one experiment, its final 70 °C is above today's record | [Fact], end value doubtful |
+| Moist greenhouse (น้ำหนีออกอวกาศ) | An Earth-like planet starts losing its water near a 67 °C mean | Kasting 1988; Kopparapu 2013 | [Model] |
+
+## 5. Same base everywhere, and water — ฐานเดียวกันกับน้ำ
+
+**Author's line:** the universe uses one base (photon, hydrogen), so water is everywhere. Correction: water is not fundamental; hydrogen is primordial, oxygen needs stars. What is rare is *liquid* water.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Proton–electron mass ratio (กฎชุดเดียวกัน) | Unchanged to 1 part in 10⁷ over 7 Gyr | Bagdonaite 2013 | [Fact] |
+| Quasar water, APM 08279+5255 (น้ำรอบหลุมดำ) | Vapour equal to ~140 trillion Earth oceans, 12 billion ly away | Bradford 2011; Lis 2011 | [Fact] |
+| First water (น้ำหยดแรก) | Could form 100–200 Myr after the Big Bang; oldest seen ~780 Myr | Whalen 2025 (simulation) | [Model] |
+| Water older than the Sun (น้ำแก่กว่าอาทิตย์) | Disc of V883 Orionis links cloud ice to comets | Tobin 2023 | [Fact] for the disc; inferred for Earth |
+
+## 6. Origin of the cell — เซลล์แรก
+
+**Author's line:** hydrogen turning into water makes charge, and the charge keeps producing organics until they pack together. Matches the alkaline-vent school in outline; borrowed parts stay [Hybrid].
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Alkaline vent (ปล่องน้ำร้อนด่าง) | Rock + water gives H₂; natural proton difference across thin mineral walls | Russell; Martin; Lane. Against: Jackson 2016 | [Hypo] as the birthplace |
+| Lost City | Real vent field in the Atlantic, 40–90 °C, releases H₂ | found 2000, Deborah Kelley | [Fact] |
+| Formate from H₂ + CO₂ (สารอินทรีย์ตัวแรกๆ) | Made in a vent-like reactor. H₂ → water + electrons through the wall is the authors' proposed route | Hudson 2020 | [Fact] product; [Model] route |
+| Microlightning (ประกายไฟจิ๋วในละอองน้ำ) | Charged droplets spark; glycine and uracil form | Meng, Xia, Xu & Zare 2025 | [Fact] |
+| Spark experiment | Electricity on gas gives amino acids, plus much tar | Miller 1953†, with Urey | [Fact] |
+| Proton gradient / chemiosmosis (เขื่อนโปรตอน) | How cells store energy today | Mitchell 1961† | [Fact] |
+| LUCA (บรรพบุรุษร่วม) | ~4.2 Ga, lived without oxygen | Moody 2024 | [Model], fitted to genes and fossils |
+| Protocell / vesicle (ถุงไขมัน) | Fatty acids close into sacs in water; clay carries RNA inside; sacs grow and divide when fed and squeezed | Hanczyc, Fujikawa & Szostak 2003 | [Fact] |
+| Fatty acids from vent chemistry | Chains up to 18 carbons from H₂ + bicarbonate + magnetite | Purvis 2024 | [Fact] |
+| QT45 ribozyme (RNA ที่ก๊อปตัวเองได้ครึ่งทาง) | 45 letters; makes its partner and itself in separate runs, ~0.2% in 72 days | Gianni … Holliger 2026 | [Fact] |
+| Minimal cell, JCVI-syn3.0 | 473 genes, 531,000 letters; put into an existing cell | Hutchison 2016 | [Fact] |
+| Thermophoresis trap (อัดแน่นในรูหิน) | Warm/cold pores can concentrate RNA pieces > 10⁸-fold | Baaske & Braun 2007 | [Model] |
+| Asphalt / tar problem (ยิ่งยิงยิ่งเละ) | Organics fed energy without evolution turn to tar; others see tar as a starting point | Benner; "messy chemistry" group | [Fact] that tar forms; [Hypo] that it is a dead end |
+| Missing step (ช่องว่าง) | Nobody has joined wall + code + energy into something that lives | — | open |
+
+## 7. Element-making energy, softened and pulsed — พลังงานจากการสร้างธาตุ กระตุ้นเป็นจังหวะ
+
+**Author's line:** take the energy released when elements form and use it to push organics again and again, sometimes hard, sometimes soft, never so hard that they burn. [Author] for the chain as one story; parts owned below → [Hybrid]. No falsifier touched.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Waves → particles → elements | A field wave makes particles; collisions make elements. Not wave → element directly | LOG post-3.27 item 10(a) and its owners | [Fact] / [Model] |
+| Mass 5 and 8 gap (บันไดขาดขั้น) | No stable nuclei there, so the Big Bang stopped near helium | Gamow, Alpher & Herman | [Fact] |
+| Triple alpha (ดาวข้ามไปถึงคาร์บอน) | Dense, long-lived stars pass the gap | Salpeter 1952; Hoyle 1954 | [Fact] |
+| Softened sunlight (แสงแดดที่ถูกซอย) | One helium made = 26.7 MeV, leaving the Sun as ~20 million photons of ~1.3 eV; a C–C bond is ~3.6 eV | computed here; fusion in the Sun: Bethe 1939† | [Fact-eq] |
+| Wet–dry cycling (เปียกสลับแห้ง) | Gives RNA letters when ribose is supplied | Becker … Carell 2019 | [Fact] |
+| Chemical selection (เริ่มคัดตัวเอง) | Cycled mixtures narrow down instead of spreading at random | Matange … Williams & Frenkel-Pinter 2025; Capera-Aragones 2026 | [Fact] |
+| Not too hot (อย่าให้ไหม้) | Black smokers reach 400 °C; Lost City 40–90 °C | Miller & Bada 1988 | [Fact] |
+| Bennu (วัตถุดิบจากอวกาศ) | 14 of the 20 protein amino acids and all 5 letters of DNA/RNA | Glavin 2025 (OSIRIS-REx) | [Fact] |
+| Enceladus | Ocean moon with H₂, phosphorus and organics; no life found | Waite 2017; Postberg 2023 | [Fact] |
+| Time available (เวลาที่โลกใช้) | 4,540 − 4,200 = at most ~340 Myr from Earth to LUCA | from Moody 2024 | [Fact-eq] |
+
+## 8. Life across the Galaxy — ชีวิตทั่วทางช้างเผือก
+
+**Author's line:** the arms of the Milky Way probably hold life like ours, only still microbial. [Author] as arrived at; the idea is owned by Ward & Brownlee 2000 → [Hybrid]. No detection anywhere yet: [Hypo].
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Rare Earth hypothesis (จุลชีพเยอะ ชีวิตซับซ้อนหายาก) | Microbes common, complex life rare | Ward & Brownlee 2000 | [Hypo] |
+| Microbe-only share (ช่วงที่โลกมีแต่จุลชีพ) | (4,200 − 600) ÷ 4,200 = ~86% of the history of life on Earth came before animals | computed here; LUCA age from Moody 2024, animals ~600 Ma† | [Fact-eq] |
+| Habitable rocky planets (ดาวหินในเขตน้ำเหลว) | At least ~300 million around Sun-like stars (7%); ~2 billion at the 50% estimate | Bryson 2021 | [Fact-eq] |
+| Fast start odds (ชีวิตเริ่มเร็ว) | 13:1 that life starts quickly on an Earth twin, if LUCA is 4.2 Ga; Earth twins may still be rare | Kipping 2025 | [Model] |
+| Spiral arm as a wave (แขนคือคลื่น) | Arms are crowding patterns; stars can pass in and out. Origin still debated | Lindblad 1938; Lin & Shu 1964 | [Model] |
+| Corotation (หมุนพร้อมแขน) | The Sun may move at nearly the arms' speed, swinging between the Sagittarius-Carina and Perseus arms without crossing them; arm speed is disputed | Barros 2021. Against: arm-crossing models, e.g. Leitch & Vasisht 1998 | [Hypo] |
+| Hard to sterilise (ฆ่าจุลชีพให้หมดยาก) | Supernovae, gamma bursts and impacts almost never kill everything on an ocean planet | Sloan, Alves Batista & Loeb 2017 | [Model] |
+| Older Earths (โลกอื่นแก่กว่าเรา) | Most stars in the habitable zone of the Galaxy are older than the Sun, so "still microbial" cannot be only a matter of time | Lineweaver 2004‡ | [Model] |
+
+## 9. Where to look: three conditions — หาที่ไหนดี 3 เงื่อนไข
+
+**Author's line:** to find life, look for (1) water and a mild temperature, (2) a good atmosphere, (3) an environment as old as Earth's or older. [Author] as a filter; the parts are standard habitability criteria → [Hybrid]. Passing all three with confirmation: Earth only.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Three-condition count (ผ่านข้อ 1 กับ 3) | 45 small planets sit in the wide habitable zone; 34 have a listed age; 20 of those are ≥ 4.5 Gyr | computed from NASA Exoplanet Archive, zone limits Kopparapu 2013†; script not filed | [Fact-eq] |
+| LHS 1140 b | Closest to passing: 49 ly, 1.7 Earth radii, star older than 5 Gyr, density fits 9–19% water; liquid water not seen | Cadieux 2024; Damiano 2024 | [Fact] size, mass, age limit; [Hypo] ocean |
+| Escaping helium (ฮีเลียมรั่ว) | First claimed air on a rocky habitable-zone planet, seen in 2024, absent in 2025 | Cherubim 2026 | [Fact] 2024 signal, unconfirmed |
+| Helium not seen again | Four JWST transits show none; the signal may vary with the star | Radica 2026 | [Fact] |
+| TRAPPIST-1 e | 41 ly, 0.92 Earth radii, 7.6 ± 2.2 Gyr; bare rock and nitrogen air both fit | Glidden 2025; Piaulet-Ghorayeb 2025 for the age | [Fact] undecided |
+| Teegarden's Star b, GJ 1061 d | 12 ly away, ~8 and ~7 Gyr; no transit, so their air cannot be checked this way | NASA Exoplanet Archive | [Fact] |
+| Kepler-452 b | Sun-like star, 6 ± 2 Gyr, 1,800 ly: too far to check, and the planet is flagged as disputed | NASA Exoplanet Archive | [Hypo] |
+| Cosmic shoreline (เส้นแบ่งว่าใครเก็บอากาศได้) | Gravity against starlight decides who keeps air; red dwarfs strip it more easily | Zahnle & Catling 2017 | [Model] |
+| Air without oxygen (อากาศไม่ต้องสมบูรณ์) | Microbes lived on Earth long before oxygen built up, ~2.4 Ga† | standard geology | [Fact] |
+
+## 10. Complex life: the long preparation and the resets — ชีวิตซับซ้อนต้องรอ และโดนนับหนึ่งใหม่
+
+**Author's line:** the target is complex life; microbes must terraform the planet first, which takes billions of years, and an unlucky asteroid sends the count back to one. [Author] as arrived at; the waiting time is owned by Catling 2005 → [Hybrid]. Correction: the count goes back to one only for a giant impact.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Oxygenation time (เวลาที่จุลชีพเตรียมโลก) | Time for a planet to gather enough oxygen for large life; ~3.9 Gyr on Earth | Catling, Glein, Zahnle & McKay 2005 | [Fact] for Earth; [Hypo] elsewhere |
+| Great Oxidation Event (ออกซิเจนเริ่มสะสม) | Oxygen first builds up in air ~2.4 Ga, made by cyanobacteria | standard geology; review Lyons 2021† | [Fact] |
+| Age-based targeting (เลือกดาวตามอายุ) | Search older planets first, because oxygen needs time | Bixel & Apai 2020 | [Model] |
+| Hard steps, and the case against (ด่านยาก) | Complex life as a row of unlikely steps; the critics say the planet simply was not ready earlier | Carter 1983†. Against: Mills 2025 | [Hypo] |
+| Chicxulub setback (ก้อนไดโนเสาร์ = ถอย ไม่ใช่นับหนึ่ง) | ~12 km; 75% of species lost; life back in the crater within years, diversity in ~10 Myr, i.e. ~0.3% of the oxygenation time | Lowery 2018 | [Fact]; ratio [Fact-eq] |
+| Ocean-boiling impact (ต้มทะเลแห้ง) | > 440 km in the old estimate, > 700 km in the newer one | Sleep 1989; Citron & Stewart 2022 | [Model] |
+| Full reset (นับหนึ่งใหม่จริง) | 2,000–2,700 km to melt the whole surface; microbes deep in rock could survive anything smaller | Citron & Stewart 2022; Abramov & Mojzsis 2009 | [Model] |
+
+## 11. What counts as a real sign of life — อะไรถึงจะน่าตื่นเต้น
+
+**Author's line:** finding parts of DNA or RNA somewhere is nothing to get excited about. [Author] Backed by the data: the parts are common and turn up in lifeless rock.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Parts are not life (ชิ้นส่วนไม่ใช่ชีวิต) | Bennu holds every component of RNA (bases, ribose, phosphate) and is dead rock, so the hard filter lies after the ingredients | Furukawa 2025; Glavin 2025; the inference is ours | [Fact] parts; [Hypo] where the filter is |
+| Handedness (ซ้ายล้วนหรือซ้ายขวาปน) | Life on Earth builds proteins from left-handed amino acids; Bennu's are an even mix, i.e. made without life | Glavin 2025 | [Fact] |
+| Oxygen with methane (ออกซิเจนคู่มีเทน) | They destroy each other, so both together must be resupplied; the strongest single air signal | Lovelock 1965†; Lederberg 1965† | [Fact] chemistry; [Hypo] as proof |
+| Cheyava Falls / Sapphire Canyon (หินลายเสือดาวบนดาวอังคาร) | Best potential sign of old microbes on Mars; non-living routes still open; the core is still on Mars | Hurowitz 2025 | [Hypo] |
+
+## 12. Who has already done it — ใครทำไปแล้วบ้าง
+
+**Author's line:** has anyone searched this way yet? Answer at filing: the filter exists, the method has been tested on Earth, the measurement on a rocky planet of another star has not been made.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Galileo control experiment (ลองหาชีวิตบนโลกจากอวกาศ) | A probe passing Earth in 1990 found oxygen, methane and the colour edge of plants: the method works | Sagan 1993 | [Fact] |
+| Biological Complexity Index (ดัชนีชีวิตซับซ้อน) | Ranked 1,000+ planets by temperature, chemistry, age and more; ~100 million in the Galaxy could suit complex life | Irwin, Méndez, Fairén & Schulze-Makuch 2014 | [Model] |
+| Four-billion-year minimum (อายุขั้นต่ำ 4 พันล้านปี) | Same age rule as the author's condition 3 | Safonova, Murthy & Shchekinov 2016 | [Hypo], from Earth alone |
+| Habitable zone for complex life (เขตน่าอยู่ของสัตว์) | 21–50% as wide as the usual zone, because CO₂ turns toxic; a later study finds it wider | Schwieterman 2019. Against: Ramirez 2020 | [Model] |
+| Catalogue of rocky planets in the zone | 45 planets, 27 of them transiting; same total as our own count in topic 9, with different cuts | MNRAS 547, stag028 (2026) | [Fact] |
+| Rocky Worlds programme | 500 h of JWST, asking only whether rocky planets of red dwarfs have air at all | STScI | [Fact] |
+| ELT / ANDES | 39 m telescope; oxygen at Proxima b would take ~60 nights; instrument due ~2032 | ANDES team 2024 | [Model] |
+| Habitable Worlds Observatory | To image 25 planets of Sun-like stars and look for oxygen and methane; 2040s | NASA | planned |
+
+## 13. Our own ranking for complex life — จัดอันดับเองจาก 45 ดวง
+
+**Author's line:** rank the known planets by all the filters together. [Hybrid]: every filter has an owner, the combination is the author's. Bohl, Lawrence, Lowry & Kaltenegger 2026 rank the same kind of list one criterion at a time; a combined version was not found in a short search. Script and input: `code/complex_life_ranking.py`, `code/complex_life_ranking_input.csv` (also in the Claude Project under `claude/`). 45 planets, 6 set aside, 39 ranked.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Five-gate score (คะแนน 5 ด่าน) | warm × old × quiet star × keeps air × solid; relative order only, not a chance of life | Kopparapu 2013; Catling 2005; Wright 2018†; Zahnle & Catling 2017 with Pass 2025; Rogers 2015† | [Model] |
+| Control test (ทดสอบกับบ้านเรา) | Earth 0.98, Venus 0, Mars 0.5: the score cannot tell that Mars dried out | computed here | [Fact-eq] |
+| Best on paper, too far (คะแนนสูงแต่ไกลเกิน) | Kepler-62 f (981 ly) 0.62; TOI-700 d (101 ly) 0.58; both in the top 5 in 98% of 20,000 runs with shifted assumptions | computed here | [Model] |
+| LHS 1140 b, first among those we can check | 0.58, top 5 in 79% of runs; its "solid" mark was set by hand (0.7) because JWST excludes a hydrogen envelope; with the plain size cut it drops to ~0.1 | computed here; Cadieux 2024 | [Model] |
+| GJ 251 c | 18 ly, 0.24; strong hold on air, but at ~4 Earth masses it may not be rocky; the discovery team calls it a candidate | Beard 2025 | [Model] |
+| GJ 1002 c | 16 ly, 0.22; Earth-sized, quiet star, good ELT target; weak point is keeping air | Suárez Mascareño 2023 | [Model] |
+| GJ 3378 b | 25 ly, 0.29; our margin −0.05 puts it on the shoreline, as its own paper says; too far north for the ELT | Robertson 2026 | [Model] |
+| TRAPPIST-1 e, Proxima b: bottom of the list | Constant flares and a long bright youth of the star; score near 0 | Pass 2025 | [Model] |
+| Wrong distances in the archive (ระยะผิดในฐานข้อมูล) | Gl 725 B, GJ 273 and Kepler-1512 disagree with their own parallax; parallax used | found here | [Fact-eq] |
+
+## 14. Water worlds — น้ำทั้งดวงก็มีสัตว์น้ำได้
+
+**Author's line:** a planet that is all water is nothing strange; it would simply have water plants and water animals. [Author] Supported for life in general; the open problem is food for it, not the lack of land.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Animals began at sea (สัตว์เกิดในทะเล) | Animals evolved in the ocean and stayed there for a long time before any came ashore, ~450 Ma or earlier | standard palaeontology | [Fact] |
+| Water worlds can stay mild | Many simulated planets with 10–1000 times Earth's water keep a habitable surface for over a billion years without land | Kite & Ford 2018 | [Model] |
+| Phosphorus shortage (ขาดปุ๋ย) | No land to weather, so little phosphorus; under a deep ocean the supply may stop | Glaser 2020 | [Model] |
+| Ice-floored ocean on LHS 1140 b (ก้นทะเลเป็นน้ำแข็ง) | With 9–19% water the bottom pressure is ~36–76 GPa; water turns to dense ice at ~0.6–1 GPa, so the liquid layer is only ~30–50 km and never touches rock. P = g × water mass ÷ surface, g = 18.4 m/s² | computed here; water share Cadieux 2024 | [Fact-eq] if that water share holds |
+| Oxygen fails as a sign there (ออกซิเจนใช้ไม่ได้) | Life on a water world may release too little oxygen to notice, so "no oxygen" does not mean "no life" | Glaser 2020 | [Model] |
+
+---
+
+## Open questions from this log
+1. Does enough cycling ever produce a full self-copier? [Hypo]
+2. Must life use water everywhere, or only as we know it? [Hypo]
+3. How easily does life start? One example only. A separate origin at Enceladus would settle it.
+
+## Auditor errors, recorded
+1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
+2. 2026-12-16: gave the electron route in Hudson 2020 as measured. The formate is measured; the route is the authors' proposal.
