@@ -254,6 +254,19 @@
 | A nearer big pull (แรงดึงใหญ่ที่อยู่ใกล้กว่า) | Our region drifts at ~420 km/s, mostly from mass farther than ~900 million ly, but uneven across the region, so the source is a real place at a finite distance. Size disputed (315 km/s in another analysis) | Watkins & Feldman 2026. Against: Courtois 2025 | [Fact] drift; [Hypo] source |
 | Extra stretching needed (ต้องพองเผื่อไว้เท่าไร) | To hide a black-hole-deep core, space must have inflated ~5–8 e-folds more than the part we see | computed here; same size of number in astro-ph/0406099 | [Fact-eq] if such a core exists |
 
+## 17. Voyager 1's silence and its clock — ยานวอยเอเจอร์ 1 เงียบไป กับเวลาของยาน
+
+**Author's line:** the signal was not really cut; the craft slipped past the rim of the funnel, so the beam could not turn all the way back and only part of the data arrived, and for the same reason the craft's time and ours jump apart. [Author], [Hypo]. Checked: "not cut" holds; clocks do differ, in the direction the funnel picture says; the rim as cause of the silence does not fit the data. Script: `code/voyager_clock.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| 24-day silence (เงียบ 24 วัน) | 14 Nov – 8 Dec 2026: the carrier wave kept coming, the data on it did not. A list of settings in the computer that packs the data had gone wrong; resetting it brought health data back. Science data still off, and why the settings went wrong is not known | NASA Voyager blog, 10 Dec 2026 | [Fact]; root cause open |
+| Same fault in 1981 (เคยเป็นมาแล้ว) | Notes from a 1981 incident led to the fix; the craft was then only a little past Saturn, nowhere near any rim | NASA 2026 | [Fact] |
+| A real case of missing the dish (หลุดขอบจานจริง) | Voyager 2, July 2023: antenna 2° off, carrier heard but too faint to read; cured by turning the antenna. Voyager 1 in 2026 was cured by a computer reset instead | NASA 2023 | [Fact] |
+| Two rims (ขอบสองแบบ) | Voyager 1 crossed the pressure edge in 2012, but is only ~0.06–0.17% of the way to the mouth of the Sun's gravity funnel | topic 1; computed here | [Fact-eq] |
+| Voyager's clock runs faster (เวลาบนยานเดินเร็วกว่า) | We sit deeper in the funnel and move faster, so our time runs slower: ~0.44 s a year, ~21 s since 1977. It grows smoothly, without a jump | Einstein 1905, 1915†; computed here | [Fact-eq], calculated, not read off the craft |
+| One light-day (ห่างหนึ่งวันแสง) | Since 18 Nov 2026 a signal takes a day each way, two days for question and answer. That is the gap we notice | NASA 2026 | [Fact] |
+
 ---
 
 ## Open questions from this log
