@@ -33,3 +33,13 @@ print(f"share of the way to the funnel mouth: {R_V/283000*100:.2f}% to {R_V/1000
 b = 1.0                                  # ray passing 1 AU from the Sun, the most common geometry
 print(f"bending of the radio beam by the Sun at {b:.0f} AU: {4*GM/(C*C*b*AU)*206265*1000:.1f} milliarcsec")
 print(f"extra delay from the Sun's well (Shapiro), ray at 1 AU: {2*GM/C**3*math.log(4*R_V*1/b**2)*1e6:.0f} microseconds")
+
+AUY = V_V * YR / AU                      # AU per year; taken as constant from here on
+LD, PC = 173.145, 206264.8               # one light-day and one parsec in AU
+print(f"\nahead, at {AUY:.2f} AU a year:")
+for name, d in (("2 light-days", 2 * LD), ("Sun's light focus, 550 AU", 550), ("funnel mouth, near value", 1e5),
+                ("funnel mouth, far value", 2.83e5), ("1 parsec", PC), ("2 parsecs", 2 * PC)):
+    print(f"   {name:26s} {d:9.0f} AU   in {(d - R_V)/AUY:9,.0f} years")
+for r in (R_V, 2 * LD, 2 * PC):
+    print(f"   clock gain at {r:9.1f} AU: {(earth - slow(r, V_V))*YR:.4f} s a year")
+print(f"   total gain when 2 light-days out: about {tot + (2*LD - R_V)/AUY*net*YR:.0f} s")

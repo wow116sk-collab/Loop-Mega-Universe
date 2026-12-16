@@ -266,6 +266,8 @@
 | Two rims (ขอบสองแบบ) | Voyager 1 crossed the pressure edge in 2012, but is only ~0.06–0.17% of the way to the mouth of the Sun's gravity funnel | topic 1; computed here | [Fact-eq] |
 | Voyager's clock runs faster (เวลาบนยานเดินเร็วกว่า) | We sit deeper in the funnel and move faster, so our time runs slower: ~0.44 s a year, ~21 s since 1977. It grows smoothly, without a jump | Einstein 1905, 1915†; computed here | [Fact-eq], calculated, not read off the craft |
 | One light-day (ห่างหนึ่งวันแสง) | Since 18 Nov 2026 a signal takes a day each way, two days for question and answer. That is the gap we notice | NASA 2026 | [Fact] |
+| Light-day and parsec (วันแสงกับพาร์เซก) | 1 parsec = 206,265 AU = 3.26 light-years = ~1,190 light-days. Voyager 1 reaches 2 light-days in ~50 years, but 2 parsecs only in ~116,000 years | standard units; computed here | [Fact-eq] |
+| No need to wait for the sum (ไม่ต้องรอถึงจะคำนวณได้) | The clock gain barely changes farther out (0.4372 → 0.4381 s a year), so it can be worked out today. What will be missing is the craft: NASA hopes to keep it talking into the 2030s, and the mouth of the funnel is ~28,000–79,000 years away | computed here; NASA 2026 | [Fact-eq] |
 
 ---
 
