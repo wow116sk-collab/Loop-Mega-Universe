@@ -164,6 +164,21 @@
 | Oxygen with methane (ออกซิเจนคู่มีเทน) | They destroy each other, so both together must be resupplied; the strongest single air signal | Lovelock 1965†; Lederberg 1965† | [Fact] chemistry; [Hypo] as proof |
 | Cheyava Falls / Sapphire Canyon (หินลายเสือดาวบนดาวอังคาร) | Best potential sign of old microbes on Mars; non-living routes still open; the core is still on Mars | Hurowitz 2025 | [Hypo] |
 
+## 12. Who has already done it — ใครทำไปแล้วบ้าง
+
+**Author's line:** has anyone searched this way yet? Answer at filing: the filter exists, the method has been tested on Earth, the measurement on a rocky planet of another star has not been made.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Galileo control experiment (ลองหาชีวิตบนโลกจากอวกาศ) | A probe passing Earth in 1990 found oxygen, methane and the colour edge of plants: the method works | Sagan 1993 | [Fact] |
+| Biological Complexity Index (ดัชนีชีวิตซับซ้อน) | Ranked 1,000+ planets by temperature, chemistry, age and more; ~100 million in the Galaxy could suit complex life | Irwin, Méndez, Fairén & Schulze-Makuch 2014 | [Model] |
+| Four-billion-year minimum (อายุขั้นต่ำ 4 พันล้านปี) | Same age rule as the author's condition 3 | Safonova, Murthy & Shchekinov 2016 | [Hypo], from Earth alone |
+| Habitable zone for complex life (เขตน่าอยู่ของสัตว์) | 21–50% as wide as the usual zone, because CO₂ turns toxic; a later study finds it wider | Schwieterman 2019. Against: Ramirez 2020 | [Model] |
+| Catalogue of rocky planets in the zone | 45 planets, 27 of them transiting; same total as our own count in topic 9, with different cuts | MNRAS 547, stag028 (2026) | [Fact] |
+| Rocky Worlds programme | 500 h of JWST, asking only whether rocky planets of red dwarfs have air at all | STScI | [Fact] |
+| ELT / ANDES | 39 m telescope; oxygen at Proxima b would take ~60 nights; instrument due ~2032 | ANDES team 2024 | [Model] |
+| Habitable Worlds Observatory | To image 25 planets of Sun-like stars and look for oxygen and methane; 2040s | NASA | planned |
+
 ---
 
 ## Open questions from this log
