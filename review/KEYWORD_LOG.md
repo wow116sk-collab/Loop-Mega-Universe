@@ -151,6 +151,9 @@
 | Hard steps, and the case against (ด่านยาก) | Complex life as a row of unlikely steps; the critics say the planet simply was not ready earlier | Carter 1983†. Against: Mills 2025 | [Hypo] |
 | Chicxulub setback (ก้อนไดโนเสาร์ = ถอย ไม่ใช่นับหนึ่ง) | ~12 km; 75% of species lost; life back in the crater within years, diversity in ~10 Myr, i.e. ~0.3% of the oxygenation time | Lowery 2018 | [Fact]; ratio [Fact-eq] |
 | Was it really the asteroid? (ไดโนเสาร์โดนอุกกาบาตแน่ไหม) | Crater, worldwide iridium layer and sudden die-off fall at the same moment; climate models reproduce the extinction with the impact and not with the Indian volcanoes. A minority still backs the volcanoes. Birds are the dinosaurs that lived | Alvarez 1980†; Schulte 2010; Chiarenza 2020. Against: Keller | [Fact] impact; strong consensus on main cause |
+| Were dinosaurs big because of oxygen? (ไดโนเสาร์ตัวใหญ่เพราะออกซิเจนไหม) | No: Jurassic and Cretaceous air held about as much oxygen as today or less, and sauropod size does not follow it. Light air-filled bones, bird-like lungs, swallowing without chewing and many small eggs did it | Sander 2011 | [Fact] |
+| Why the small survived (ทำไมเหลือแต่ตัวเล็ก) | Dust and soot cut the light, plants stopped, food ran out; small bodies need less food and can hide. Food, not oxygen | Ying 2026; Chiarenza 2020 | [Fact] pattern; [Model] cause |
+| Giant insects and oxygen (แมลงยักษ์) | The oxygen idea really belongs to insects of 300 Ma, when air held ~30%; a 2026 study finds oxygen did not cap their size either | idea from the 1990s. Against: Snelling 2026 | [Hypo] |
 | Ocean-boiling impact (ต้มทะเลแห้ง) | > 440 km in the old estimate, > 700 km in the newer one | Sleep 1989; Citron & Stewart 2022 | [Model] |
 | Full reset (นับหนึ่งใหม่จริง) | 2,000–2,700 km to melt the whole surface; microbes deep in rock could survive anything smaller | Citron & Stewart 2022; Abramov & Mojzsis 2009 | [Model] |
 
@@ -216,6 +219,8 @@
 | Five billion years of it (สะสม 5 พันล้านปี) | At today's dust rate with nothing lost, an LHS 1140 b sea 40 km deep reaches ~0.11 µmol/kg phosphorus, ~5% of Earth's deep sea†; about as poor as open tropical surface water, where thin microbial life still grows. Early dust falls were far heavier. Best case only: see the next row | computed here; early dust: Walton 2024 | [Fact-eq] on stated assumptions |
 | Leaky bucket (ถังรั่ว รอเฉยๆ ไม่เต็ม) | Phosphorus does not pile up for ever: in Earth's sea it lasts only ~10,000–80,000 years before it is buried. With losses like that, dust alone gives ~100,000 times less than the row above, so waiting helps only if supply beats loss | residence time: Ruttenberg and later revisions | [Fact] for Earth; [Hypo] on a water world |
 | Patient stars (ดาวแคระแดงรอได้) | A star like LHS 1140 burns for trillions of years, against ~10 billion for the Sun, so a planet 10 times slower than Earth still has time. But nothing is older than 13.8 billion years yet | Laughlin, Bodenheimer & Adams 1997 | [Model] |
+| Land comes from below (แผ่นดินโผล่จากข้างล่าง) | Earth was probably nearly all water at first; magma thickened the crust until the first land rose, ~3.3–3.2 Ga. A falling asteroid digs a hole and does not build land | Chowdhury 2021 | [Fact] for those rocks; how widespread is debated |
+| One big rock as fertiliser (ก้อนใหญ่ก้อนเดียวเป็นปุ๋ย) | A 100 km rock holds ~1,300 billion t of phosphorus, which would lift an LHS 1140 b-like sea 40 km deep to ~30% of Earth's deep-sea level at once; a 12 km one only ~0.05%. It would then drain away | computed here (2.5 g/cm³, 0.1% phosphorus, all dissolved) | [Fact-eq] on stated assumptions |
 
 ---
 
