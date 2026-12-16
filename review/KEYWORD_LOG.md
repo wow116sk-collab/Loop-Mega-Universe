@@ -222,6 +222,23 @@
 | Land comes from below (แผ่นดินโผล่จากข้างล่าง) | Earth was probably nearly all water at first; magma thickened the crust until the first land rose, ~3.3–3.2 Ga. A falling asteroid digs a hole and does not build land | Chowdhury 2021 | [Fact] for those rocks; how widespread is debated |
 | One big rock as fertiliser (ก้อนใหญ่ก้อนเดียวเป็นปุ๋ย) | A 100 km rock holds ~1,300 billion t of phosphorus, which would lift an LHS 1140 b-like sea 40 km deep to ~30% of Earth's deep-sea level at once; a 12 km one only ~0.05%. It would then drain away | computed here (2.5 g/cm³, 0.1% phosphorus, all dissolved) | [Fact-eq] on stated assumptions |
 
+## 15. Galaxy groups and clusters — กลุ่มและกระจุกกาแล็กซี
+
+**Author's line:** the Milky Way collapses one way; does a group of galaxies collapse spacetime like a flush toilet too? [Author] Answer at filing: the cause is the same (mass makes the well), the flow is not. Swirl shows where gas can rub and lose energy; galaxies fall and swarm. Script: `code/galaxy_group_funnel.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Two-bottomed funnel (ส้วมสองหลุม) | Our group has two wells, the Milky Way and Andromeda, with a ridge between them about a third as deep. The centre of mass, ~1.4 million ly away, is empty | computed here; masses Sawala 2025 | [Fact-eq], assumes round dark haloes |
+| Falling, not circling (ตกเข้าหากัน ไม่ได้วน) | Andromeda comes in at ~110 km/s and slides sideways at only 47–76; one full turn at that pace would take 63–103 billion years. The Sun has done ~21 turns of the Galaxy | Wu 2026; Sawala 2025; computed here | [Fact] speeds; turns [Fact-eq] |
+| Merge or miss (จะชนกันไหม) | ~50% within 10 billion years, or ~90% with newer sideways speeds | Sawala 2025. Against: Wu 2026 | [Model] |
+| Group edge / zero-velocity surface (ขอบส้วมของกลุ่ม) | 0.91–0.96 Mpc (~3 million ly) from the group's centre; beyond it cosmic expansion wins | Karachentsev 2009; Kashibadze & Karachentsev 2018 | [Fact] |
+| Flat sheet around us (แผ่นแบนรอบกลุ่ม) | Matter beyond the group lies in a sheet tens of millions of ly wide, with voids above and below; its pull cancels ours, so neighbours drift away smoothly | Wempe & Helmi 2026 | [Model] fitted to 31 galaxies |
+| Swarm, not whirlpool (ฝูงผึ้ง ไม่ใช่น้ำวน) | In clusters galaxies move in all directions. Some clusters do turn (~23–28% in one study, 8 of 17 in another, 12 of 899 in an early one), but the turning is usually a small part of the motion | Manolopoulou & Plionis 2017; Castellani 2025; Hwang & Lee 2007 | [Fact]; share disputed |
+| Swirl needs rubbing (จะวนเป็นแผ่นต้องเสียดสี) | Gas clouds collide, lose energy and settle into a disc; galaxies and dark matter pass through and keep their old directions | White & Rees 1978†; Fall & Efstathiou 1980† | [Model], standard |
+| Sloshing spiral (น้ำวนจริงในก๊าซร้อน) | The hot gas of the Perseus cluster does swirl, in a spiral set off by a passing smaller cluster; one front sits 730 kpc (~2.4 million ly) out | Markevitch 2001; Ascasibar & Markevitch 2006†; Walker 2018 | [Fact] spiral; [Model] cause |
+| Spinning filament (ท่อที่หมุน) | A thread of galaxies ~50 million ly long turns about its own axis at ~110 km/s, and many of its galaxies spin the same way | Tudorache 2025 | [Fact], one case |
+| Depth of a big cluster (หลุมลึกแค่ไหน) | A 10¹⁵-Sun cluster is ~80 times deeper than the Milky Way | computed here, standard halo shape | [Fact-eq] on stated assumptions |
+
 ---
 
 ## Open questions from this log
