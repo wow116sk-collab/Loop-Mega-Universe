@@ -209,6 +209,10 @@
 | Hot core feeds the sea through the ice (แกนร้อนดันแร่ธาตุขึ้นมา) | The author's objection, and it holds: heat melts or stirs the dense ice from below and carries salts up. Shown for table salt; not yet for phosphorus | Choblet 2017; Hernandez 2022; Journaux 2022 | [Model] |
 | How shallow is shallow enough (ตื้นแค่ไหนถึงแตะหิน) | Water touches rock if it is below ~0.15–0.25% of an LHS 1140 b-like planet (Earth: 0.023%). At 9–19% the ice is over 1,000 km thick, while mountains there reach ~5 km, so no shallow spots | computed here | [Fact-eq] if that water share holds |
 | Undersea volcanoes under pressure (ภูเขาไฟใต้น้ำ) | Above ~0.1–1 GPa of water the gases stay in the magma; heat still comes out | Krissansen-Totton 2021; Kite 2009 | [Model] |
+| Sunlit open sea and rain (ฝั่งที่โดนแดดมีทะเลเปิดกับฝน) | Author's point, and it holds: climate models of LHS 1140 b keep a patch of open water under the star with any amount of CO₂, if one face always looks at the star; warm water there evaporates and rains back | Cadieux 2024; Labonté & Merlis 2020 | [Model] |
+| Rain without land (ฝนตกแต่ไม่มีดินให้ชะ) | Rain recycles water, but brings rock minerals only where there is land; on a water world it washes down air-borne stuff such as space dust | standard geochemistry | [Fact] on Earth |
+| Meteor fertiliser (อุกกาบาตเป็นปุ๋ย) | Burning dust leaves usable phosphorus in the air. Earth gets ~15 t a year (15,000 t of dust × 0.1%), rivers bring ~2 million t: about 130,000 times more | Carrillo-Sánchez 2020; Rojas 2021; Kipp & Stüeken 2017 | [Fact]; ratio [Fact-eq] |
+| Five billion years of it (สะสม 5 พันล้านปี) | At today's dust rate with nothing lost, an LHS 1140 b sea 40 km deep reaches ~0.11 µmol/kg phosphorus, ~5% of Earth's deep sea†; about as poor as open tropical surface water, where thin microbial life still grows. Early dust falls were far heavier | computed here; early dust: Walton 2024 | [Fact-eq] on stated assumptions |
 
 ---
 
