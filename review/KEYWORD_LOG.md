@@ -327,6 +327,19 @@
 | The map's own blind side (จุดบอดของแผนที่) | The map is sound to ~900 million ly and its box repeats itself, so a pull from outside cannot show up in it | Courtois 2023 | [Fact] |
 | The full circle from the angles of space (วงเต็มจากองศาของอวกาศ) | If space closes on itself, the round trip is at least ~2,900 billion ly; from here to the edge we see is at most ~6 of its 360 degrees | DESI DR2 2025 at 3 sigma; computed here | [Fact-eq] lower limit |
 
+## 22. Shapley as the Sun, Laniakea as Mars — เทียบ Shapley เป็นดวงอาทิตย์ วงสีฟ้าเป็นดาวอังคาร
+
+**Author's line:** by the lines, we sit in a big hole that collapses the same way, its core probably the bottom at Shapley, and the blue ring we are in is Mars, swinging and collapsing toward the Sun. [Author]; basins and Shapley as their end: Tully 2014, Valade 2024 → [Hybrid]. Holds: a small hole lying on the slope of a bigger one. Does not hold: the swinging, because nothing ties the blue hole to Shapley. Script: `code/laniakea_shapley_fall.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Hole on the slope of a hole (หลุมเล็กบนทางลาดของหลุมใหญ่) | Laniakea as a whole moves toward Shapley at ~250–380 km/s, so the nested picture holds at this zoom | computed here on Cosmicflows-4 | [Fact-eq] |
+| Pull against stretching (แรงดึง แพ้ การขยายตัว) | Their middles are ~800 million ly apart. Space between them grows at ~17,000 km/s, 70–80 times faster than the blue hole closes in (~230 km/s). The drawn lines have that growth taken out | computed here | [Fact-eq] |
+| Shapley's own reach (ปากกรวยของ Shapley) | With ~10¹⁷ Suns it can hold things only out to ~150–160 million ly; the blue hole lies five times farther | computed here; mass as in Araya-Melo 2009 | [Fact-eq] |
+| No lap at all (ยังไม่เคยวนสักรอบ) | Mars has done ~2.4 billion laps. At today's sideways speed the blue hole would need ~5,800 billion years for one | computed here | [Fact-eq] |
+| A weak Sun (แกนที่ไม่ได้คุมทั้งหมด) | Shapley supplies only ~9% of our group's motion, while the Sun holds 99.9% of its system's mass; with dark energy the whole Shapley region is itself unbound | Muñoz & Loeb 2008 | [Fact-eq] |
+| The real Mars of Shapley (ดาวอังคารตัวจริงของ Shapley) | The 11 clusters within ~40 million ly of its centre, which are truly falling together | Reisenegger 2000 | [Fact-eq] |
+
 ---
 
 ## Open questions from this log
