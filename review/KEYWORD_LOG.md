@@ -401,7 +401,7 @@
 | Enough gas closes by itself (แก๊สมากพอก็ยุบเอง) | A big enough cloud collapses with no lighter at all; the thicker it is, the smaller it may be. But collapsing only makes a black hole. It is not yet catching fire | computed here; LOG item 17 | [Fact-eq] |
 | Still air (อากาศต้องนิ่ง) | In a space that grows as ours does the gas would be gone long before the next lighter. The picture needs U0 to stand still, which is the author's A = 0 | topic 25; A-U0 = 0: [Author] | [Hypo] |
 | Many lighters (หลายไฟแช็ก) | Even at one chance in a million per try, ~700,000 tries give an even chance and ~4.6 million give 99%. With no end of holes and time any chance above zero is enough; the chance itself has no number, and the closest calculation calls it extremely small | arithmetic here; Farhi, Guth & Guven 1990 | [Fact] arithmetic; chance [Hypo] |
-| What this changes in LMU (แกนที่เปลี่ยน) | The synthesis says the last flash lights the next round for certain, so no chance has to be worked out. With lighters that can miss, it does. Recorded here only; the LMU documents are not changed | LMU_SYNTHESIS 2026-07-07, section 2; [Author] 2026-12-17 | [Hypo], waits for the author |
+| What this changes in LMU (แกนที่เปลี่ยน) | The synthesis used to say the last flash lights the next round for certain, so no chance had to be worked out. With lighters that can miss, it does. Changed in the synthesis on 2026-12-17 with the author's approval, earlier wording kept; README, OPEN_PROBLEMS and other files still carry the old wording | LMU_SYNTHESIS 2026-07-07, sections 2, 5, 7, 8; [Author] 2026-12-17 | [Author] decision; chance [Hypo] |
 
 ---
 
