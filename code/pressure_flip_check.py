@@ -22,3 +22,8 @@ hub=1/np.sqrt(8*np.pi/3*rinf)
 for p,n in ((4,"as light"),(6,"as a fast-rolling field")):
     size=Rf*(rf/rinf)**(1./p); print("4. small pile after the flip, thinning %-24s: %.0f Planck lengths when the density has fallen to 1.1e84; needed %.1e: %.0f times too small"%(n,size,hub,hub/size))
 tau=5120*np.pi*(patch)**3*5.391e-44; print("5. seen from U0, an %.1f g hole is gone in %.0e s"%(patch*mP,tau))
+# 6. which pressure pushes? weight = rho + 3p: zero at p = -rho/3, so pressure just below zero still pulls
+print("6. weight rho+3p per unit of energy: p=0: %g, p=-0.1: %g, p=-1/3: %g, p=-1: %g"%tuple(round(1+3*q,3) for q in (0,-.1,-1/3.,-1)))
+x5=1/5.; print("   in the quantum flip of light the pressure itself goes below zero at %.2f rho_c, the weight at %.2f rho_c"%(x5,1/3.))
+# 7. seen from outside: a patch that inflates must reach at least its own Hubble radius, and there 2GM/R = (R H)^2 = 1
+for f in (.5,.9,1.,2.): M=4*np.pi/3*rinf*(f*hub)**3; print("7. patch of %.1f Hubble radii, %.1f g: 2GM/R = %.2f %s"%(f,M*mP,2*M/(f*hub),"-> a black hole from outside" if 2*M/(f*hub)>=.9999 else "-> no horizon, but too small to inflate"))

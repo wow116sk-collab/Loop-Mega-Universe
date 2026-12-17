@@ -70,7 +70,7 @@ leaves its energy waiting in U0 for a later flash from another hole. One try may
 |---|---|
 | Is the chance per flash above zero, and how large? | the seam calculation of §3, run for the trigger step |
 | Can energy wait in U0 at all? **Half settled in V3.32:** the author fixes U0 as still (A_U0 = 0) and puts the tiny de Sitter ending in the zones only. That asks for patchy, very thin contents (mean density below ~10⁻²⁰⁷ kg/m³). Still open: how a zone with a tiny positive floor lets go of what it holds | a matching of a zone with a small positive floor to flat space around it |
-| How does a pile of the right size (~8 g) turn its pressure negative *before* it closes into a black hole, or how does the zone come back if it does not? (V3.32, ledger item N) | a collapse calculation beyond general relativity. The named candidate (loop quantum cosmology) turns only specks of ~2×10⁻⁵ g in the open; at ~8 g the hole closes first (`code/pressure_flip_check.py`, `code/u0_pressure_check.py`) |
+| Does the quantum flip inside a closed pile of ~8 g run on into inflation, and how does a zone that U0 sees as a small black hole give itself back? (V3.32, ledger item N) | a collapse calculation beyond general relativity, with a lumpy pile. A patch that inflates is a black hole from outside in any case (Blau, Guendelman & Guth 1987). The named candidate (loop quantum cosmology) turns only specks of ~2×10⁻⁵ g in the open; at ~8 g the hole closes first (`code/pressure_flip_check.py`, `code/u0_pressure_check.py`) |
 | How does cold light in U0 become fuel again, other than by falling into larger, colder holes? | a gathering mechanism for light in a still, thin space |
 | A zone whose flash missed and that stays in a tiny de Sitter state: Boltzmann brains and recurrences have to be argued again there | the field-wide dispute over whether a quiet de Sitter state fluctuates (Boddy, Carroll & Pollack, against Dyson, Kleban & Susskind) |
 
@@ -168,7 +168,9 @@ Tried-and-failed routes are retained so nobody re-digs the same holes:
   heat-then-bang ignition, a conversion front into a still arena, doughnut spin as the engine,
   photon-pile electrons: verdicts (re-entered dead-ends + eight new ones) in LOG item 18 of
   [`review/LOG_post_3.27_2026-07-08.md`](review/LOG_post_3.27_2026-07-08.md); numbers in
-  `code/u0_collapse_checks.py`, `code/u0_photon_neutrino_checks.py`. In the main document since V3.32 as E1–E7.
+  `code/u0_collapse_checks.py`, `code/u0_photon_neutrino_checks.py`. In the main document since V3.32: the eight new ones
+  as E1–E7 (two share a row). The re-entered ones (pile-collapse and heat-then-bang ignition, doughnut spin,
+  photon-pile electrons among them) stay under the older entries they ran into, listed in LOG item 18, section A.
 - Dead-ends of 2026-12-17 (E8–E20, Part VIII, V3.32) — tired light, a falling giant lump, energy waiting inside a zone,
   one flash lighting inflation by heat, unselected quantum outcomes as steady dark energy, an evenly filled still U0,
   a first pile that waited for ever or stood alone, a one-to-one line of zones, returning more or less than was taken,

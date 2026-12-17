@@ -50,7 +50,7 @@ These lines (plus **F5** — the predicted *absence* of CCC-style Hawking points
 The survivor's evaporation is *certain*, and its terminal flash is read as the trigger of a field already on the α-attractor plateau — no metastable barrier, no tunnelling. V3.27–3.30 took that trigger as certain too; **since V3.31 it may fail to catch** (author's decision, 2026-12-17). That leaves two LMU-specific gaps:
 
 - **The wiring** `[Hypo → soft/favoured]` — ω (the prior aeon's CCC conformal factor Ω) *is* the α-attractor inflaton. Most of the machinery is borrowed/owned (Ω becomes a physical scalar post-crossover — Penrose's own construction; conformal scalars α-attract — Kallosh–Linde, Tang); the one irreducible line (the post-crossover scalar's potential is the α=1 **plateau**, not the erebon **mass**) is now *naturalness-favoured* (trace anomaly → plateau + a massless-early scalar = inflaton). This same flash→plateau IC family now also carries the **relocated residue of the old "+3 spread"** (V3.28 re-derives it to the **standard flatness problem**, solved by enough *total* e-folds — the earlier "63 orders short in 57 e-folds" was an epoch-mismatch artifact). Closing it is CCC's own field-wide *"fix Ω uniquely"* problem (Tod 2023) — inherited, not created; **nobody has closed it.**
-- **The chance per flash** `[Hypothesis, no value]` — how likely one last flash is to light a new round. LMU owes this number. The nearest published uphill calculation calls it extremely small (Farhi–Guth–Guven 1990), so the loop rests on many tries (`code/gas_and_lighter_check.py`). V3.32 writes down what that chance has to do: new zones draw on a shared pile; what is ripe goes first; and a ripe pile is one whose pressure is about to turn negative. A candidate for that turn is named (the quantum flip of loop quantum cosmology), with two computed limits: in the open it works only for a speck of ~2×10⁻⁵ g, and at the ~8 g that inflation needs only inside a hole that has already closed (`code/pressure_flip_check.py`).
+- **The chance per flash** `[Hypothesis, no value]` — how likely one last flash is to light a new round. LMU owes this number. The nearest published uphill calculation calls it extremely small (Farhi–Guth–Guven 1990), so the loop rests on many tries (`code/gas_and_lighter_check.py`). V3.32 writes down what that chance has to do: new zones draw on a shared pile; what is ripe goes first; and a ripe pile is one whose net weight (energy plus three times the pressure) is about to turn negative. A zone that catches still looks like a small black hole from U0. A candidate for that turn is named (the quantum flip of loop quantum cosmology), with two computed limits: in the open it works only for a speck of ~2×10⁻⁵ g, and at the ~8 g that inflation needs only inside a hole that has already closed (`code/pressure_flip_check.py`).
 
 **Field-wide, not LMU-private (homed, not hidden):** de Sitter stability (Volovik P>0 vs Boddy–Carroll–Pollack P=0), the eternal-inflation **measure problem** (Olum 2012, fork-5 / unbounded L0), the swampland, and V_min=0-exactly are questions *every* inflationary cosmology shares — the flash reset assumes no metastable minimum, so they are **not LMU closure-blockers** (the chance per flash above is the exception: it is LMU's own). Single source of truth for open-item status: `review/LMU_SYNTHESIS_2026-07-07.md`.
 
@@ -82,7 +82,7 @@ Full chain 3.4 → 3.32 lives inside the document's revision history.
 ```
 LMU_V3_32_consolidated.tex    LaTeX source (current)
 LMU_V3_32_consolidated.pdf    compiled PDF (current)
-LMU_V3_30_consolidated.*      previous — rollback point (3.29 and 3.28 are kept too)
+LMU_V3_31_consolidated.*      previous — rollback point (3.30, 3.29 and 3.28 are kept too)
 LMU_V3_27_consolidated.tex    LaTeX source (older rollback)
 LMU_V3_27_consolidated.pdf    compiled PDF (older rollback)
 LMU_V3_26_consolidated.tex    LaTeX source (older rollback)
@@ -106,7 +106,7 @@ xelatex LMU_V3_32_consolidated.tex
 xelatex LMU_V3_32_consolidated.tex
 ```
 
-Expected: 0 errors, 112 pages, 26 equation environments (33 numbered display equations including align rows).
+Expected: 0 errors, 118 pages, 26 equation environments (33 numbered display equations including align rows).
 
 ## Cite
 

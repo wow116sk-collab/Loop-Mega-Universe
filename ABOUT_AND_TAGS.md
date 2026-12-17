@@ -2,7 +2,7 @@
 
 Everything below is paste-ready. License decision (made): **CC-BY-4.0** for documents and figures (`LICENSE-docs`), **MIT** for code (`LICENSE`).
 
-> **Note on the git flow (read first):** V3.30, V3.31 and V3.32 are merged to `main`; tag `v3.32` on `main` and draft the release from that tag. (The last GitHub release is v3.29, 2026-07-12; 3.30 and 3.31 were never released on their own, so this pack covers all three. Check on Zenodo which version was deposited last; any skipped ones can stay skipped, the concept DOI keeps resolving.)
+> **Note on the git flow (read first):** V3.30 and V3.31 are on `main`. V3.32 comes in with pull request #40: if that is still open, merge it first, and only then tag `v3.32` on `main` and draft the release from that tag (tagged earlier, it would hold V3.31). (The last GitHub release is v3.29, 2026-07-12; 3.30 and 3.31 were never released on their own, so this pack covers all three. Check on Zenodo which version was deposited last; any skipped ones can stay skipped, the concept DOI keeps resolving.)
 
 ---
 
@@ -64,8 +64,8 @@ and V3.32 (the arena).
   simulation), CW-LRD-z10 (provisional) and the pair MG B2016+112.
 - V3.32 — correction: Massonneau et al. 2023 was cited on the wrong side; growth
   above the Eddington limit now carries its counter-evidence.
-- V3.32 — dead-end log extended: E1–E20 in Part VIII, each with the number that closed
-  it and what is left of the idea.
+- V3.32 — dead-end log extended: E1–E20 in Part VIII, each with what closed it (a
+  number where there is one) and what is left of the idea.
 - V3.31 — the last flash may fail to catch (author's decision, 2026-12-17).
   The survivor's evaporation and its last flash stay certain (Hawking); whether
   that flash lights a new round is now a chance per flash [Hypothesis]. A flash
@@ -88,7 +88,7 @@ and V3.32 (the arena).
 Net open-item status: two LMU-specific items — the wiring
 [Hypo→soft/favoured], which also carries the relocated flatness residue, and the
 chance per flash [Hypo, no value]. The falsifier lines F1–F6 are unchanged: each
-reads our own aeon, the one that did light. Rollback: LMU_V3_32_consolidated.*
+reads our own aeon, the one that did light. Rollback: LMU_V3_31_consolidated.*
 and older files retained. SSOT: review/LMU_SYNTHESIS_2026-07-07.md.
 ```
 
@@ -230,7 +230,7 @@ measure problem, Loop Mega Universe, LMU.
 
 ## 6) ลำดับอัพโหลด (กันงง)
 
-1. ~~Merge branch → main~~ **ทำแล้ว** (PR ของ V3.30, V3.31 และ V3.32 merged เข้า main แล้ว — tag `v3.32` จะถูกสร้างอัตโนมัติตอนกด Publish release ในข้อ 3)
+1. Merge branch → main: V3.30 กับ V3.31 **ทำแล้ว**; V3.32 อยู่ใน PR #40 **ต้อง merge ก่อนทำข้อ 3** (tag `v3.32` จะถูกสร้างอัตโนมัติตอนกด Publish release ในข้อ 3)
 2. GitHub: Settings → About → วาง Description + Website + Topics (ข้อ 1 — ข้อความใหม่ แก้เป็น "แฟลชติดหรือไม่ติดก็ได้" แล้ว)
 3. GitHub: Releases → Draft new release → ช่อง tag พิมพ์ `v3.32` → **Create new tag on publish** (target `main`) + Title/notes (ข้อ 2) + แนบ `LMU_V3_32_consolidated.pdf` → Publish
 4. Zenodo: **New version** ใต้ record เดิม → วาง metadata (ข้อ 3) → upload `LMU_V3_32_consolidated.{pdf,tex}` → publish → ได้ DOI ย่อยของ 3.32 (ข้ามรุ่นที่ไม่ได้ลงได้เลย concept DOI ชี้ตัวล่าสุดอัตโนมัติ)
