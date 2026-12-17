@@ -340,6 +340,21 @@
 | A weak Sun (แกนที่ไม่ได้คุมทั้งหมด) | Shapley supplies only ~9% of our group's motion, while the Sun holds 99.9% of its system's mass; with dark energy the whole Shapley region is itself unbound | Muñoz & Loeb 2008 | [Fact-eq] |
 | The real Mars of Shapley (ดาวอังคารตัวจริงของ Shapley) | The 11 clusters within ~40 million ly of its centre, which are truly falling together | Reisenegger 2000 | [Fact-eq] |
 
+## 23. Is space really stretching, and what pushed first? — อวกาศยืดจริงไหม แล้วแรงแรกมาจากไหน
+
+**Author's line:** maybe space does not stretch; light leaves part of itself at some point, runs on and breaks up into photons. Things moving toward each other while the universe grows the other way makes no sense, and where would the first force come from? [Author]; light losing energy on the way: Zwicky 1929 → [Hybrid]. Does not hold as the whole story: supernova clocks run slow by the full factor. Holds: "stretching" is only a picture, and what gave the first kick is still open. Script: `code/tired_light_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Tired light (แสงเหนื่อย) | Light loses energy on its way, so far galaxies look red with nothing moving. Zwicky himself saw that light bumping into things would blur far galaxies, and they are not blurred | Zwicky 1929; named by Tolman | [Fact] |
+| Slow-motion supernovae (ซูเปอร์โนวาสโลว์โมชัน) | A 20-day flash at redshift 1 is seen to last ~40 days. Tired light changes the colour only and would leave it at 20; it is ~90 error bars off | White et al. 2024 (DES, 1,504 supernovae); arithmetic here | [Fact-eq] |
+| Hotter sky in the past (ท้องฟ้าอดีตร้อนกว่า) | The background light was 16–30 K at redshift 6.34, against 2.7 K today | Riechers et al. 2022 | [Fact] |
+| Partly tired light (แสงเหนื่อยแค่บางส่วน) | Expansion plus some tired light still fits the supernova clocks, but only with a rule added by hand | Gupta 2023; Gupta, Samaras & Kumar 2026 | [Hypo] |
+| Stretching is a picture (อวกาศยืดเป็นแค่ภาพเปรียบ) | The same redshift can be read as galaxies simply moving apart. How far that reading goes is still argued | Bunn & Hogg 2009; against: Chodorowski 2011, Kaiser 2014 | [Fact] |
+| One motion, not two (เคลื่อนที่ทางเดียว ไม่ใช่สองทาง) | A ball thrown up is pulled down while it still rises. Laniakea and Shapley move apart at ~16,600–17,400 km/s; the pull takes off only ~1.4% | computed here on Cosmicflows-4 | [Fact-eq] |
+| No push needed on the way (ไม่ต้องมีแรงดันตลอดทาง) | With dark energy removed and gravity only braking, the universe would still be growing at today's size, at 56% of the real rate. What has sped it up for ~6.1 billion years is dark energy | computed here, Planck 2018 values | [Fact-eq] |
+| The first kick (แรงเตะครั้งแรก) | Best idea so far is inflation: an energy field whose gravity pushes out. What lit it nobody knows; LMU puts its flash in that slot | Guth 1981† [Model]; flash as the lighter: LMU [Author] | [Hypo] |
+
 ---
 
 ## Open questions from this log
