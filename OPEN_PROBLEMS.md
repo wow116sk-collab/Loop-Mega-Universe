@@ -1,4 +1,4 @@
-# OPEN_PROBLEMS — the research map (V3.31 · updated 2026-12-17; observational snapshot 2026-07)
+# OPEN_PROBLEMS — the research map (V3.32 · updated 2026-12-17; observational snapshot 2026-07)
 
 LMU in its current state is a **map, not a finished theory**: a hybrid assembly of owned
 mechanisms (CCC · Starobinsky/α-attractors · ekpyrotic smoothing · anomaly-inflation program)
@@ -69,10 +69,16 @@ leaves its energy waiting in U0 for a later flash from another hole. One try may
 | What it opens | What would settle it |
 |---|---|
 | Is the chance per flash above zero, and how large? | the seam calculation of §3, run for the trigger step |
-| Can energy wait in U0 at all? It needs an arena that does not stretch it away (the author's A_U0 = 0). How does that fit with zones that end in a tiny de Sitter? | how U0 stretches and how dense it is; the documents fix neither (`code/u0_chain_gapfinder.py`: `rho_U0` and `V(A)` are marked NEEDS INPUT) |
+| Can energy wait in U0 at all? **Half settled in V3.32:** the author fixes U0 as still (A_U0 = 0) and puts the tiny de Sitter ending in the zones only. That asks for patchy, very thin contents (mean density below ~10⁻²⁰⁷ kg/m³). Still open: how a zone with a tiny positive floor lets go of what it holds | a matching of a zone with a small positive floor to flat space around it |
+| Does the quantum flip inside a closed pile of ~8 g run on into inflation, and how does a zone that U0 sees as a small black hole give itself back? (V3.32, ledger item N) | a collapse calculation beyond general relativity, with a lumpy pile. A patch that inflates is a black hole from outside in any case (Blau, Guendelman & Guth 1987). The named candidate (loop quantum cosmology) turns only specks of ~2×10⁻⁵ g in the open; at ~8 g the hole closes first (`code/pressure_flip_check.py`, `code/u0_pressure_check.py`) |
+| How does cold light in U0 become fuel again, other than by falling into larger, colder holes? | a gathering mechanism for light in a still, thin space |
 | A zone whose flash missed and that stays in a tiny de Sitter state: Boltzmann brains and recurrences have to be argued again there | the field-wide dispute over whether a quiet de Sitter state fluctuates (Boddy, Carroll & Pollack, against Dyson, Kleban & Susskind) |
 
-**Where:** SSOT §2 · V3.31 revision entry in the `.tex`
+**What the chance has to do (V3.32):** new zones draw on a shared pile of leftovers, so there is no fixed floor. Only for a single
+line of zones with nothing left over must chance × flashes per zone exceed one, i.e. above ~18% for a zone started from ~8 g
+(`code/u0_chain_check.py`, `code/u0_pool_check.py`, `code/u0_ready_check.py`).
+
+**Where:** SSOT §2 · V3.31 and V3.32 revision entries in the `.tex` · ledger item (N)
 
 ---
 
@@ -162,7 +168,13 @@ Tried-and-failed routes are retained so nobody re-digs the same holes:
   heat-then-bang ignition, a conversion front into a still arena, doughnut spin as the engine,
   photon-pile electrons: verdicts (re-entered dead-ends + eight new ones) in LOG item 18 of
   [`review/LOG_post_3.27_2026-07-08.md`](review/LOG_post_3.27_2026-07-08.md); numbers in
-  `code/u0_collapse_checks.py`, `code/u0_photon_neutrino_checks.py`.
+  `code/u0_collapse_checks.py`, `code/u0_photon_neutrino_checks.py`. In the main document since V3.32: the eight new ones
+  as E1–E7 (two share a row). The re-entered ones (pile-collapse and heat-then-bang ignition, doughnut spin,
+  photon-pile electrons among them) stay under the older entries they ran into, listed in LOG item 18, section A.
+- Dead-ends of 2026-12-17 (E8–E20, Part VIII, V3.32) — tired light, a falling giant lump, energy waiting inside a zone,
+  one flash lighting inflation by heat, unselected quantum outcomes as steady dark energy, an evenly filled still U0,
+  a first pile that waited for ever or stood alone, a one-to-one line of zones, returning more or less than was taken,
+  ordinary pressure, and the quantum flip in the open. Reasons in [`review/KEYWORD_LOG.md`](review/KEYWORD_LOG.md), topics 23–40.
 
 If you are about to try a selection principle on the wiring — **read that log first.**
 
@@ -181,6 +193,8 @@ Older text still visible in the body and logs that is **no longer the current re
    **no metastable barrier and no tunnelling** — the flash acts on a field already on the plateau.
 4. *the last flash relights for certain ("deterministic flash", V3.27–V3.30)* → since V3.31 the evaporation and the
    flash are certain, the relighting is a chance per flash (§1b).
+5. *U0 as a slowly expanding dust background, or as ending in a tiny de Sitter state; "no global beginning"* → since V3.32
+   U0 does not expand, both readings belong to the zones, and there was a beginning that cannot be found.
 
 Authority order: `review/LMU_SYNTHESIS_2026-07-07.md` → this file → older body text.
 
@@ -193,4 +207,4 @@ The useful contribution modes, in order: (a) the seam calculation (§3), (b) an 
 observable (§4), (c) data on any watch-line (§5), (d) a proof that one of the dead-ends
 in §7 was closed wrongly.
 
-*Author of the framework: Pitarn Rungsiyapornratana. Map assembled 2026-07-10, updated 2026-07-11 alongside v3.29; §2 fertility row added 2026-07-17; §1b, §6 and §8 updated 2026-12-17 alongside V3.31.*
+*Author of the framework: Pitarn Rungsiyapornratana. Map assembled 2026-07-10, updated 2026-07-11 alongside v3.29; §2 fertility row added 2026-07-17; §1b, §6 and §8 updated 2026-12-17 alongside V3.31 and V3.32.*

@@ -7,6 +7,34 @@ the `.tex`).
 
 ---
 
+## v3.32 — 2026-12-17
+
+Additions only: every sentence of V3.31 is still there. No equation, number, axiom or
+falsifier threshold changed. Based on the author's answers of 2026-12-17, his closed-box
+test of 2026-06-24, and a check of the V3.32 handoff.
+
+- **U0 does not expand** (author's decision): flat, still, rippled by what falls into it.
+  The dust background and the tiny de Sitter ending now belong to the zones. One wording
+  of F6 ("not to zero") is said of our own zone; its falsifying line (V_min < 0) stays.
+  Logged as a model change made before the data; the frozen pre-registration is not touched.
+- **A beginning that cannot be found** replaces ledger item (H), "no global beginning".
+- **Everything returns in full, and never more than was taken**; new zones draw on a
+  **shared pile**; what is ripe goes first; the limits of the chance per flash are stated.
+- **Pressure**: ordinary pressure reaches at most 84% of the patch that can inflate; the
+  quantum flip (loop quantum cosmology) is a named candidate for turning its net weight
+  (energy plus three times the pressure) negative, with two computed limits. A patch that
+  inflates is a black hole seen from U0 in any case. New open item **(N)**: what waits in U0 and what makes it catch.
+- **A real object at every rung**: table restored from V3.4, with heavy seeds (a simulation),
+  CW-LRD-z10 (provisional) and the pair MG B2016+112. "Network, not a staircase" restored.
+- **Correction**: Massonneau et al. 2023 was cited as support for growth above the Eddington
+  limit; it finds that jets stop it. Chon 2026 / Caleno 2026 added as a pair.
+- **Dead-end log**: E1–E20 in Part VIII. E1–E7 (2026-11-15) had been in the working log
+  only; E8–E20 are of 2026-12-17. Each row gives the idea, what closes it (a number
+  where there is one), and what is left.
+- DES-Dovekie errors added (w0 = −0.803 ± 0.054, wa = −0.72 ± 0.21).
+- Keyword log topics 30–40; twelve new scripts in `code/`.
+- Checks: `verify_all.py --tex --full` ALL PASS; XeLaTeX 0 errors, 118 pp.
+
 ## v3.31 — 2026-12-17
 
 Text sync. No equation, number, axiom, or falsifier changed; one status goes down.

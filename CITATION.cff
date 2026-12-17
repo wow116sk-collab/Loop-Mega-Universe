@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use or discuss this framework, please cite it as below."
 type: dataset
 title: "Loop Mega Universe (LMU): a cyclic black-hole cosmology framework"
-version: "3.31"
+version: "3.32"
 date-released: "2026-12-17"
 authors:
   - family-names: "Rungsiyapornratana"
@@ -67,5 +67,5 @@ preferred-citation:
       given-names: "Pitarn"
       orcid: "https://orcid.org/0009-0004-6411-2201"
   year: 2026
-  version: "3.31"
+  version: "3.32"
   doi: 10.5281/zenodo.20692157

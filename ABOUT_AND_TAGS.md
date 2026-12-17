@@ -1,8 +1,8 @@
-# ABOUT & TAGS — copy-paste pack (GitHub + Zenodo + OSF) — V3.31, 2026-12-17
+# ABOUT & TAGS — copy-paste pack (GitHub + Zenodo + OSF) — V3.32, 2026-12-17
 
 Everything below is paste-ready. License decision (made): **CC-BY-4.0** for documents and figures (`LICENSE-docs`), **MIT** for code (`LICENSE`).
 
-> **Note on the git flow (read first):** V3.30 and V3.31 are merged to `main`; tag `v3.31` on `main` and draft the release from that tag. (The last GitHub release is v3.29, 2026-07-12; 3.30 was never released on its own, so this pack covers both. Check on Zenodo which version was deposited last; any skipped ones can stay skipped, the concept DOI keeps resolving.)
+> **Note on the git flow (read first):** V3.30 and V3.31 are on `main`. V3.32 comes in with pull request #40: if that is still open, merge it first, and only then tag `v3.32` on `main` and draft the release from that tag (tagged earlier, it would hold V3.31). (The last GitHub release is v3.29, 2026-07-12; 3.30 and 3.31 were never released on their own, so this pack covers all three. Check on Zenodo which version was deposited last; any skipped ones can stay skipped, the concept DOI keeps resolving.)
 
 ---
 
@@ -10,7 +10,7 @@ Everything below is paste-ready. License decision (made): **CC-BY-4.0** for docu
 
 **Description (≤350 chars):**
 
-> Loop Mega Universe (LMU) — cyclic black-hole cosmology framework: aeons end cold & dilute; the last survivor BH evaporates — certainly — and its terminal flash may light the ω-inflaton on the α-attractor plateau; one flash that catches = one new aeon. Two axioms, status-labelled, pre-registered falsifiers on OSF. V3.31, 112 pp.
+> Loop Mega Universe (LMU) — cyclic black-hole cosmology framework: aeons end cold & dilute; the last survivor BH evaporates — certainly — and its terminal flash may light the ω-inflaton on the α-attractor plateau; one flash that catches = one new aeon. Two axioms, status-labelled, pre-registered falsifiers on OSF. V3.32, 118 pp.
 
 **Website:** `https://doi.org/10.5281/zenodo.20692157`
 
@@ -41,17 +41,31 @@ physics
 
 ---
 
-## 2) GitHub — release v3.31 (Releases → Draft new release)
+## 2) GitHub — release v3.32 (Releases → Draft new release)
 
-**Tag:** พิมพ์ `v3.31` ในช่อง tag แล้วเลือก **Create new tag: v3.31 on publish** (target: `main`) · **Title:** `LMU V3.31 — the last flash may fail to catch + L0 renamed U0`
+**Tag:** พิมพ์ `v3.32` ในช่อง tag แล้วเลือก **Create new tag: v3.32 on publish** (target: `main`) · **Title:** `LMU V3.32 — a still U0, a shared pile, and real objects on every rung`
 
 **Release notes (paste):**
 
 ```
-V3.31 (2026-12-17) — canonical build, 112 pp, XeLaTeX ×3, 0 errors.
+V3.32 (2026-12-17) — canonical build, 118 pp, XeLaTeX ×3, 0 errors.
 code/verify_all.py --tex --full: ALL PASS. No equation, number, axiom, or
-falsifier changed since V3.29. Covers V3.30 (naming) and V3.31 (text sync).
+falsifier threshold changed since V3.29. Covers V3.30 (naming), V3.31 (text sync)
+and V3.32 (the arena).
 
+- V3.32 — U0 does not expand (author's decision, 2026-12-17): flat, still, rippled
+  by what falls into it. The dust background and the tiny de Sitter ending belong to
+  the zones. There was a beginning, but it cannot be found. Everything returns in
+  full and never more than was taken; new zones draw on a shared pile.
+- V3.32 — what makes a pile catch: ordinary pressure is not enough (at most 84% of
+  the patch that can inflate); a quantum flip of the pressure is a named candidate,
+  with two computed limits. New open item (N).
+- V3.32 — a table of real objects on every rung of the ladder, with heavy seeds (a
+  simulation), CW-LRD-z10 (provisional) and the pair MG B2016+112.
+- V3.32 — correction: Massonneau et al. 2023 was cited on the wrong side; growth
+  above the Eddington limit now carries its counter-evidence.
+- V3.32 — dead-end log extended: E1–E20 in Part VIII, each with what closed it (a
+  number where there is one) and what is left of the idea.
 - V3.31 — the last flash may fail to catch (author's decision, 2026-12-17).
   The survivor's evaporation and its last flash stay certain (Hawking); whether
   that flash lights a new round is now a chance per flash [Hypothesis]. A flash
@@ -69,33 +83,33 @@ falsifier changed since V3.29. Covers V3.30 (naming) and V3.31 (text sync).
 - V3.30 — naming fix: the arena label L0 is now U0 (178 places), so that it is
   not read as another rung of the L4→L1 black-hole ladder.
 - Repo: README, OPEN_PROBLEMS, the proof-status ledger and the synthesis are in
-  step with V3.31; a running keyword log (review/KEYWORD_LOG.md) was added.
+  step with V3.32; a running keyword log (review/KEYWORD_LOG.md) was added.
 
 Net open-item status: two LMU-specific items — the wiring
 [Hypo→soft/favoured], which also carries the relocated flatness residue, and the
 chance per flash [Hypo, no value]. The falsifier lines F1–F6 are unchanged: each
-reads our own aeon, the one that did light. Rollback: LMU_V3_30_consolidated.*
-and LMU_V3_29_consolidated.* retained. SSOT: review/LMU_SYNTHESIS_2026-07-07.md.
+reads our own aeon, the one that did light. Rollback: LMU_V3_31_consolidated.*
+and older files retained. SSOT: review/LMU_SYNTHESIS_2026-07-07.md.
 ```
 
-Attach to the release: `LMU_V3_31_consolidated.pdf` (and optionally the .tex).
+Attach to the release: `LMU_V3_32_consolidated.pdf` (and optionally the .tex).
 
 ---
 
 ## 3) Zenodo — new version under concept DOI 10.5281/zenodo.20692157
 
-(Zenodo → your record → **New version**; never a fresh deposit, so the concept DOI keeps resolving. Versions that were never deposited can be skipped — deposit 3.31 directly.)
+(Zenodo → your record → **New version**; never a fresh deposit, so the concept DOI keeps resolving. Versions that were never deposited can be skipped — deposit 3.32 directly.)
 
 - **Resource type:** Publication → Preprint
-- **Title:** `Loop Mega Universe (LMU): a cyclic black-hole cosmology framework — V3.31`
+- **Title:** `Loop Mega Universe (LMU): a cyclic black-hole cosmology framework — V3.32`
 - **Authors:** Rungsiyapornratana, Pitarn — ORCID `0009-0004-6411-2201`
-- **Version:** `3.31` · **Publication date:** `2026-12-17` · **Language:** English
+- **Version:** `3.32` · **Publication date:** `2026-12-17` · **Language:** English
 - **License:** CC-BY-4.0
 - **Related identifiers:**
   - `https://github.com/wow116sk-collab/Loop-Mega-Universe` — *is supplemented by*
   - `https://osf.io/2ac8x` — *is supplemented by*
   - `https://doi.org/10.17605/OSF.IO/CN3B4` — *is supplemented by* (pre-registered falsifiers)
-- **Files:** `LMU_V3_31_consolidated.pdf`, `LMU_V3_31_consolidated.tex`
+- **Files:** `LMU_V3_32_consolidated.pdf`, `LMU_V3_32_consolidated.tex`
 
 **Description (paste):**
 
@@ -128,12 +142,18 @@ r < 0.034; LiteBIRD/CMB-S4-decisive), F5 the predicted ABSENCE of CCC-style
 Hawking points (2023–24 reanalyses: consistent), F6 a tiny-positive-de-Sitter
 endgame (falsified by a confirmed future-AdS transition).
 
-V3.31 (with V3.30) changes wording, not physics: no equation, number, axiom or
+V3.32 fixes the arena by the author's choice: U0 does not expand, the tiny de Sitter
+ending belongs to the zones, and a beginning exists but cannot be found. It names a
+candidate for what makes a pile in U0 catch, with two computed limits, adds a table of
+real objects on every rung of the ladder, and corrects one citation. No equation,
+axiom or falsifier threshold moved.
+
+V3.31 (with V3.30) changed wording, not physics: no equation, number, axiom or
 falsifier moved. The relighting goes from certain to a chance per flash; the old
 "V_min = 0" section is marked as superseded; the inflaton potential is named as
 the α-attractor E-model (Starobinsky at α = 1); and the arena label L0 becomes
-U0. The choice opens two further questions, stated in the text: how an arena that
-does not stretch fits with zones that end in a tiny de Sitter, and Boltzmann
+U0. The choice opens two further questions, stated in the text: how a zone that ends in
+a tiny de Sitter state gives back what it holds to an arena that is still, and Boltzmann
 brains or recurrences in a zone whose flash missed.
 
 Two research layers were added in V3.29. (1) Wiring closure rounds 1–4,
@@ -177,10 +197,10 @@ measure problem, Loop Mega Universe, LMU.
 
 ## 4) OSF — deposit under the existing project (osf.io/2ac8x)
 
-(OSF → your project → **Files** → upload; then set the wiki/description + a component tag. Keep the exact phrase "Loop Mega Universe (LMU)" in the title so the search index links it to GitHub/Zenodo. The falsifier pre-registration CN3B4 is immutable and unchanged — F1–F6 thresholds did not change in 3.30 or 3.31, so NO new registration is needed.)
+(OSF → your project → **Files** → upload; then set the wiki/description + a component tag. Keep the exact phrase "Loop Mega Universe (LMU)" in the title so the search index links it to GitHub/Zenodo. The falsifier pre-registration CN3B4 is immutable and unchanged — F1–F6 thresholds did not change in 3.30, 3.31 or 3.32, so NO new registration is needed; 3.32 only says that F6's "not to zero" is meant for our own zone.)
 
-- **Title:** `Loop Mega Universe (LMU): a cyclic black-hole cosmology framework — V3.31`
-- **Files to upload:** `LMU_V3_31_consolidated.pdf` (and `.tex`); optionally `README.md`, `OPEN_PROBLEMS.md`, `STORY.md`.
+- **Title:** `Loop Mega Universe (LMU): a cyclic black-hole cosmology framework — V3.32`
+- **Files to upload:** `LMU_V3_32_consolidated.pdf` (and `.tex`); optionally `README.md`, `OPEN_PROBLEMS.md`, `STORY.md`.
 - **Description / wiki (paste):** use the Zenodo description block above (§3).
 - **License:** CC-BY-4.0 (Add-ons/Settings → License).
 - **Related links (project → Settings or the wiki):**
@@ -188,7 +208,7 @@ measure problem, Loop Mega Universe, LMU.
   - Zenodo (concept DOI): `https://doi.org/10.5281/zenodo.20692157`
   - Pre-registration: `https://doi.org/10.17605/OSF.IO/CN3B4`
 - **Tags (OSF supports free tags):** `cosmology`, `cyclic cosmology`, `black holes`, `dark energy`, `DESI`, `entropic time`, `Loop Mega Universe`, `LMU`.
-- Keep the previous version's file too (OSF keeps a revision history per file if you upload with the same name; or add `_V3_31` in the filename, as done here).
+- Keep the previous version's file too (OSF keeps a revision history per file if you upload with the same name; or add `_V3_32` in the filename, as done here).
 
 ---
 
@@ -210,8 +230,8 @@ measure problem, Loop Mega Universe, LMU.
 
 ## 6) ลำดับอัพโหลด (กันงง)
 
-1. ~~Merge branch → main~~ **ทำแล้ว** (PR #15 กับ #38 merged เข้า main แล้ว — tag `v3.31` จะถูกสร้างอัตโนมัติตอนกด Publish release ในข้อ 3)
+1. Merge branch → main: V3.30 กับ V3.31 **ทำแล้ว**; V3.32 อยู่ใน PR #40 **ต้อง merge ก่อนทำข้อ 3** (tag `v3.32` จะถูกสร้างอัตโนมัติตอนกด Publish release ในข้อ 3)
 2. GitHub: Settings → About → วาง Description + Website + Topics (ข้อ 1 — ข้อความใหม่ แก้เป็น "แฟลชติดหรือไม่ติดก็ได้" แล้ว)
-3. GitHub: Releases → Draft new release → ช่อง tag พิมพ์ `v3.31` → **Create new tag on publish** (target `main`) + Title/notes (ข้อ 2) + แนบ `LMU_V3_31_consolidated.pdf` → Publish
-4. Zenodo: **New version** ใต้ record เดิม → วาง metadata (ข้อ 3) → upload `LMU_V3_31_consolidated.{pdf,tex}` → publish → ได้ DOI ย่อยของ 3.31 (ข้ามรุ่นที่ไม่ได้ลงได้เลย concept DOI ชี้ตัวล่าสุดอัตโนมัติ)
+3. GitHub: Releases → Draft new release → ช่อง tag พิมพ์ `v3.32` → **Create new tag on publish** (target `main`) + Title/notes (ข้อ 2) + แนบ `LMU_V3_32_consolidated.pdf` → Publish
+4. Zenodo: **New version** ใต้ record เดิม → วาง metadata (ข้อ 3) → upload `LMU_V3_32_consolidated.{pdf,tex}` → publish → ได้ DOI ย่อยของ 3.32 (ข้ามรุ่นที่ไม่ได้ลงได้เลย concept DOI ชี้ตัวล่าสุดอัตโนมัติ)
 5. OSF: อัพ PDF (ข้อ 4) + ลิงก์ GitHub/Zenodo — **ไม่ต้องลงทะเบียน falsifier ใหม่** (เกณฑ์ไม่เปลี่ยน CN3B4 เดิม govern ต่อ)
