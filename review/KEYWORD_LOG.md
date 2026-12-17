@@ -313,6 +313,20 @@
 | Our own thread (เส้นใยของเรา) | Our group and Centaurus A sit in one thread, stretched by Virgo and squeezed by the Local Void | Libeskind 2015 | [Model] fitted to galaxy motions |
 | The web does not point to the big core (ใยไม่ได้ชี้ไปหาแกนใหญ่) | Beyond ~1 billion ly the web looks alike in every direction, so its threads cannot be used to aim at the core of topic 16. Same verdict as the LMU session of 2026-06-29: the web belongs inside one aeon | Hogg 2005; Scrimgeour 2012; LMU session log | [Fact] smoothing; [Fact-eq] inference |
 
+## 21. How wide is the hole: adding up every collapse line — วงหลุมกว้างเท่าไร จากเส้นการยุบทั้งหมด
+
+**Author's line:** we can now work out how wide the circle of the hole really is, by integrating the angles and positions of collapse of all galaxies and the cosmic web. [Author] as a method arrived at; tracing flow lines into basins is owned by Tully 2014 and Dupuy & Courtois 2023, using the stretch of the flow to range its source by Lilje, Yahil & Jones 1986 → [Hybrid]. Answer at filing: yes for the hole we sit in; no for one core behind everything. Script: `code/flow_hole_width.py`, on the Cosmicflows-4 velocity map.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Our near hole, Laniakea (หลุมใกล้) | All places that drain where we drain: ~700 million ly wide. Same volume as the published one, which checks the method | computed here; Dupuy & Courtois 2023 | [Fact-eq] |
+| Our larger hole, Shapley (หลุมใหญ่) | ~1,500–1,600 million ly wide on the zoomed-out map; 1,100–1,900 with other maps and settings. About a third of it lies where the map is weak | computed here; Valade 2024 | [Fact-eq], rough |
+| We sit near the rim (เราอยู่เกือบริมหลุม) | On both outlines our place is close to the edge, not near the bottom | computed here | [Fact-eq] |
+| No single centre (ไม่ลู่เข้าจุดเดียว) | The best single centre explains only 36–39% of the flow within ~700 million ly, and two versions of the same data put it 560 million ly away or at no definite distance | computed here | [Fact-eq] |
+| Test without a giant core (จักรวาลจำลองที่ไม่มีแกนยักษ์) | Of 200 random universes with no such core, 35% have a hole at least as wide as ours and 16–20% a flow at least as strong. So the flow does not call for a giant core, and does not rule one out | computed here | [Model] |
+| The map's own blind side (จุดบอดของแผนที่) | The map is sound to ~900 million ly and its box repeats itself, so a pull from outside cannot show up in it | Courtois 2023 | [Fact] |
+| The full circle from the angles of space (วงเต็มจากองศาของอวกาศ) | If space closes on itself, the round trip is at least ~2,900 billion ly; from here to the edge we see is at most ~6 of its 360 degrees | DESI DR2 2025 at 3 sigma; computed here | [Fact-eq] lower limit |
+
 ---
 
 ## Open questions from this log
