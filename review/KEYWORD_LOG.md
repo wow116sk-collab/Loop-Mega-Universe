@@ -386,7 +386,22 @@
 | Not everything ends in a black hole (ไม่ใช่ทุกอย่างลงหลุมดำ) | Most dead stars are thrown out of their galaxy and only a minority fall into the central hole. Whether the strays ever decay depends on the proton, never seen to decay | Adams & Laughlin 1997; Super-Kamiokande† | [Model]; proton decay [Hypo] |
 | Black holes are not shrinking yet (หลุมดำยังไม่เริ่มหด) | The sky is still warmer than any known black hole, so they take in more than they give out. The turn comes in ~350 billion years for a small one, ~750 billion for a giant | computed here | [Fact-eq] on Hawking's theory |
 | Leftover energy thins out (พลังงานที่เหลือจางหาย) | In a space that grows as ours does now, light thins to a tenth every ~10 billion years, so what is left here cannot wait and gather | computed here, dark energy taken as constant | [Fact-eq] |
-| Fuel or lighter (เชื้อเพลิงหรือไฟแช็ก) | LMU as written: the last flash is itself the lighter of the next round. The author's line today: the energy is fuel, waiting for another collapse, which works only if it waits in U0 and not in our space. Not settled by the author | LMU_SYNTHESIS 2026-07-07; LOG items 16–18 | [Author], [Hypo] |
+| Fuel or lighter (เชื้อเพลิงหรือไฟแช็ก) | LMU as written: the last flash is itself the lighter of the next round. The author's line today: the energy is fuel, waiting for another collapse, which works only if it waits in U0 and not in our space. Settled by the author the same day: both, see topic 26 | LMU_SYNTHESIS 2026-07-07; LOG items 16–18 | [Author], [Hypo] |
+
+## 26. Gas and lighter: how the next round catches — แก๊สกับไฟแช็ก รอบใหม่ติดยังไง
+
+**Author's line:** it is like pressing a lighter and letting the gas run. When the gas is used up, in the last second the flint is struck. If it catches, it catches; if not, it waits for somebody else's lighter. The gas already let out keeps floating in the air until there is enough, and one day one of many lighters sets it off. [Author], answering the question left open in topic 25: both, not one or the other. Holes as places where a new vacuum starts: Gregory, Moss & Withers 2014; new universes out of nearly empty space, again and again: Carroll & Chen 2004 → [Hybrid]. Holds in the numbers: gas first, spark last, and a single spark too weak. Open: the chance per try. Script: `code/gas_and_lighter_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Gas first, spark last (แก๊สก่อน ประกายทีหลัง) | A 100-billion-Sun black hole leaks for ~2×10¹⁰⁰ years as extremely cold light. Only ~230 tonnes are left for the last second, at ~5×10¹⁷ K: a share of ~10⁻³⁶ | Hawking 1974†; computed here | [Fact-eq] on Hawking's theory |
+| Its own gas is gone (แก๊สของตัวเองหนีไปแล้ว) | The gas is light, so it runs away at light speed; half of it is more than 10⁹⁹ light-years off when the spark comes. A lighter can only meet gas that drifted in from other holes | computed here | [Fact-eq] |
+| One spark is too weak (ประกายเดียวไม่พอ) | Inflation needs ~8 g of energy at ~8×10¹⁵ GeV. With 8 g left the hole is ~6,400 times too cool; once hot enough it has ~6,400 times too little left. So gas has to help, unless the flash only has to nudge a field | computed here for the LMU value of inflation; the nudge is LMU's own wiring | [Fact-eq]; nudge [Hypo] |
+| Black holes as lighters (หลุมดำเป็นไฟแช็ก) | In published models a small black hole makes a new vacuum start around it far more easily. Those go downhill in energy; LMU needs uphill, which is much harder | Gregory, Moss & Withers 2014; Burda, Gregory & Moss 2015 | [Model] |
+| Enough gas closes by itself (แก๊สมากพอก็ยุบเอง) | A big enough cloud collapses with no lighter at all; the thicker it is, the smaller it may be. But collapsing only makes a black hole. It is not yet catching fire | computed here; LOG item 17 | [Fact-eq] |
+| Still air (อากาศต้องนิ่ง) | In a space that grows as ours does the gas would be gone long before the next lighter. The picture needs U0 to stand still, which is the author's A = 0 | topic 25; A-U0 = 0: [Author] | [Hypo] |
+| Many lighters (หลายไฟแช็ก) | Even at one chance in a million per try, ~700,000 tries give an even chance and ~4.6 million give 99%. With no end of holes and time any chance above zero is enough; the chance itself has no number, and the closest calculation calls it extremely small | arithmetic here; Farhi, Guth & Guven 1990 | [Fact] arithmetic; chance [Hypo] |
+| What this changes in LMU (แกนที่เปลี่ยน) | The synthesis says the last flash lights the next round for certain, so no chance has to be worked out. With lighters that can miss, it does. Recorded here only; the LMU documents are not changed | LMU_SYNTHESIS 2026-07-07, section 2; [Author] 2026-12-17 | [Hypo], waits for the author |
 
 ---
 
@@ -394,7 +409,7 @@
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
 3. How easily does life start? One example only. A separate origin at Enceladus would settle it.
-4. Is the last flash of a black hole the lighter of the next round, or fuel that waits in U0 for another collapse? For the author to choose. [Hypo]
+4. Is the last flash of a black hole the lighter of the next round, or fuel that waits in U0? Answered by the author 2026-12-17: both (topic 26). Still open: the chance that one flash lights a new round. [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
