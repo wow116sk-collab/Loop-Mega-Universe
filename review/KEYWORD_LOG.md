@@ -319,11 +319,11 @@
 
 | Keyword | Meaning | Owner / source | Tag |
 |---|---|---|---|
-| Our near hole, Laniakea (หลุมใกล้) | All places that drain where we drain: ~700 million ly wide. Same volume as the published one, which checks the method | computed here; Dupuy & Courtois 2023 | [Fact-eq] |
-| Our larger hole, Shapley (หลุมใหญ่) | ~1,500–1,600 million ly wide on the zoomed-out map; 1,100–1,900 with other maps and settings. About a third of it lies where the map is weak | computed here; Valade 2024 | [Fact-eq], rough |
+| Our near hole, Laniakea (หลุมใกล้) | All places that drain where we drain: ~700 million ly wide on average, as a ball of the same volume; a flat slice through our place shows only ~440 by 330. Same volume as the published one, which checks the method | computed here; Dupuy & Courtois 2023 | [Fact-eq] |
+| Our larger hole, Shapley (หลุมใหญ่) | ~1,500–1,600 million ly wide on the zoomed-out map; 1,100–1,900 with other maps and mild smoothing, about a third of it where the map is weak. Strong smoothing makes it jump to 3,700–5,400, but over 90% of that lies where the map is weak, so it is no measurement | computed here; Valade 2024 | [Fact-eq], rough |
 | We sit near the rim (เราอยู่เกือบริมหลุม) | On both outlines our place is close to the edge, not near the bottom | computed here | [Fact-eq] |
 | No single centre (ไม่ลู่เข้าจุดเดียว) | The best single centre explains only 36–39% of the flow within ~700 million ly, and two versions of the same data put it 560 million ly away or at no definite distance | computed here | [Fact-eq] |
-| Test without a giant core (จักรวาลจำลองที่ไม่มีแกนยักษ์) | Of 200 random universes with no such core, 35% have a hole at least as wide as ours and 16–20% a flow at least as strong. So the flow does not call for a giant core, and does not rule one out | computed here | [Model] |
+| Test without a giant core (จักรวาลจำลองที่ไม่มีแกนยักษ์) | Of 200 random universes with no such core, 35% have a hole at least as wide as ours and 16–20% a flow at least as strong (the map's error is counted for the flow, not for the hole width). So the flow does not call for a giant core, and does not rule one out | computed here | [Model] |
 | The map's own blind side (จุดบอดของแผนที่) | The map is sound to ~900 million ly and its box repeats itself, so a pull from outside cannot show up in it | Courtois 2023 | [Fact] |
 | The full circle from the angles of space (วงเต็มจากองศาของอวกาศ) | If space closes on itself, the round trip is at least ~2,900 billion ly; from here to the edge we see is at most ~6 of its 360 degrees | DESI DR2 2025 at 3 sigma; computed here | [Fact-eq] lower limit |
 
@@ -339,3 +339,4 @@
 2. 2026-12-16: gave the electron route in Hudson 2020 as measured. The formate is measured; the route is the authors' proposal.
 3. 2026-12-16: said that space dust alone could feed thin microbial life on an LHS 1140 b-like sea. That holds only if no phosphorus is ever lost. With losses like those in Earth's sea, dust alone falls short by a factor of ~100,000, so the supply from below decides.
 4. 2026-12-17: answered a question about the line of collapse mostly with rotation counts (topic 19). The author had asked only about the collapse; topic 20 is the answer to that.
+5. 2026-12-17: gave 1,100–1,900 million ly as the range for the larger hole without saying that strong smoothing gave 3,700–5,400; and labelled a flat outline of Laniakea with the average width of the whole hole. Both corrected in topic 21 and in the figure.
