@@ -168,7 +168,11 @@ Tried-and-failed routes are retained so nobody re-digs the same holes:
   heat-then-bang ignition, a conversion front into a still arena, doughnut spin as the engine,
   photon-pile electrons: verdicts (re-entered dead-ends + eight new ones) in LOG item 18 of
   [`review/LOG_post_3.27_2026-07-08.md`](review/LOG_post_3.27_2026-07-08.md); numbers in
-  `code/u0_collapse_checks.py`, `code/u0_photon_neutrino_checks.py`.
+  `code/u0_collapse_checks.py`, `code/u0_photon_neutrino_checks.py`. In the main document since V3.32 as E1–E7.
+- Dead-ends of 2026-12-17 (E8–E20, Part VIII, V3.32) — tired light, a falling giant lump, energy waiting inside a zone,
+  one flash lighting inflation by heat, unselected quantum outcomes as steady dark energy, an evenly filled still U0,
+  a first pile that waited for ever or stood alone, a one-to-one line of zones, returning more or less than was taken,
+  ordinary pressure, and the quantum flip in the open. Reasons in [`review/KEYWORD_LOG.md`](review/KEYWORD_LOG.md), topics 23–40.
 
 If you are about to try a selection principle on the wiring — **read that log first.**
 

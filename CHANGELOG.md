@@ -27,9 +27,12 @@ test of 2026-06-24, and a check of the V3.32 handoff.
   CW-LRD-z10 (provisional) and the pair MG B2016+112. "Network, not a staircase" restored.
 - **Correction**: Massonneau et al. 2023 was cited as support for growth above the Eddington
   limit; it finds that jets stop it. Chon 2026 / Caleno 2026 added as a pair.
+- **Dead-end log**: E1–E20 in Part VIII. E1–E7 (2026-11-15) had been in the working log
+  only; E8–E20 are of 2026-12-17. Each row gives the idea, the number that closes it, and
+  what is left.
 - DES-Dovekie errors added (w0 = −0.803 ± 0.054, wa = −0.72 ± 0.21).
 - Keyword log topics 30–40; twelve new scripts in `code/`.
-- Checks: `verify_all.py --tex --full` ALL PASS; XeLaTeX 0 errors, 117 pp.
+- Checks: `verify_all.py --tex --full` ALL PASS; XeLaTeX 0 errors, 118 pp.
 
 ## v3.31 — 2026-12-17
 

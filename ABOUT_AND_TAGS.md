@@ -10,7 +10,7 @@ Everything below is paste-ready. License decision (made): **CC-BY-4.0** for docu
 
 **Description (≤350 chars):**
 
-> Loop Mega Universe (LMU) — cyclic black-hole cosmology framework: aeons end cold & dilute; the last survivor BH evaporates — certainly — and its terminal flash may light the ω-inflaton on the α-attractor plateau; one flash that catches = one new aeon. Two axioms, status-labelled, pre-registered falsifiers on OSF. V3.32, 117 pp.
+> Loop Mega Universe (LMU) — cyclic black-hole cosmology framework: aeons end cold & dilute; the last survivor BH evaporates — certainly — and its terminal flash may light the ω-inflaton on the α-attractor plateau; one flash that catches = one new aeon. Two axioms, status-labelled, pre-registered falsifiers on OSF. V3.32, 118 pp.
 
 **Website:** `https://doi.org/10.5281/zenodo.20692157`
 
@@ -48,7 +48,7 @@ physics
 **Release notes (paste):**
 
 ```
-V3.32 (2026-12-17) — canonical build, 117 pp, XeLaTeX ×3, 0 errors.
+V3.32 (2026-12-17) — canonical build, 118 pp, XeLaTeX ×3, 0 errors.
 code/verify_all.py --tex --full: ALL PASS. No equation, number, axiom, or
 falsifier threshold changed since V3.29. Covers V3.30 (naming), V3.31 (text sync)
 and V3.32 (the arena).
@@ -64,6 +64,8 @@ and V3.32 (the arena).
   simulation), CW-LRD-z10 (provisional) and the pair MG B2016+112.
 - V3.32 — correction: Massonneau et al. 2023 was cited on the wrong side; growth
   above the Eddington limit now carries its counter-evidence.
+- V3.32 — dead-end log extended: E1–E20 in Part VIII, each with the number that closed
+  it and what is left of the idea.
 - V3.31 — the last flash may fail to catch (author's decision, 2026-12-17).
   The survivor's evaporation and its last flash stay certain (Hawking); whether
   that flash lights a new round is now a chance per flash [Hypothesis]. A flash
