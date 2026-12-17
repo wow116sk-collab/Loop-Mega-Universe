@@ -296,6 +296,19 @@
 | Two thirds one way on the sky (สองในสามหมุนทางเดียวกัน) | Claimed for 263 galaxies in a JWST field; a separate analysis of the earlier sky-survey claims finds no preferred way | Shamir 2025. Against: Patel & Desmond 2024 | [Hypo] |
 | Backward movers came from outside (ตัวที่สวนมาจากที่อื่น) | Much of the backward-moving halo is the wreck of another galaxy that fell in, Gaia-Enceladus. Fits the author's idea that counter-movers come from another collapse passing through, at galaxy level | Helmi 2018 | [Fact] merger; [Hybrid] reading |
 
+## 20. The line of collapse itself — เส้นการยุบ spacetime ไปทางเดียวกันไหม
+
+**Author's line:** not about rotation; only whether the lines of collapse run the same way, in the Milky Way and in groups. [Author] as a question. Answer at filing: every mass dents spacetime the same way, small groups included; what differs is which hole each line ends in.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Always the same dent (ยุบลงทางเดียวเสมอ) | Every mass ever tested pulls inward; antimatter too falls down, within ~25% of normal gravity | Einstein 1915†; ALPHA collaboration 2023 | [Fact] |
+| Small groups dent too (กลุ่มเล็กก็ยุบทางเดียวกัน) | The way groups of galaxies bend background light has been measured and gives ordinary pulling masses | KiDS/GAMA group lensing 2025 | [Fact] |
+| Basins (ลุ่มน้ำของแรงโน้มถ่วง) | Like rain on hills: all water runs down, but into different rivers. The lines around us end in separate basins such as Shapley, Hercules and Perseus-Pisces | Tully 2014†; Valade 2024, from 38,000 groups | [Fact], borders are probabilities |
+| A bigger hole at every zoom (ยิ่งมองกว้าง ปลายทางยิ่งใหญ่) | Our own line ends at Virgo on a small scale, Hydra-Centaurus on a middle one, Shapley on a large one. Expansion wins before we arrive | Stiskalek 2026 | [Model] fitted to galaxy maps |
+| Where lines part (ที่ว่างที่เส้นแยกออก) | Around empty regions lines spread outward because the pull is missing there, not because anything pushes; the Local Void adds ~260 km/s to our motion | Tully 2008; Hoffman 2017 | [Fact] |
+| The one thing that runs the other way (สิ่งเดียวที่สวน) | The accelerating expansion of space; it wins beyond ~3 million ly from our group's centre, where the lines of collapse let go | topic 15; dark energy: Riess 1998†, Perlmutter 1999† | [Fact] |
+
 ---
 
 ## Open questions from this log
@@ -307,3 +320,4 @@
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
 2. 2026-12-16: gave the electron route in Hudson 2020 as measured. The formate is measured; the route is the authors' proposal.
 3. 2026-12-16: said that space dust alone could feed thin microbial life on an LHS 1140 b-like sea. That holds only if no phosphorus is ever lost. With losses like those in Earth's sea, dust alone falls short by a factor of ~100,000, so the supply from below decides.
+4. 2026-12-17: answered a question about the line of collapse mostly with rotation counts (topic 19). The author had asked only about the collapse; topic 20 is the answer to that.
