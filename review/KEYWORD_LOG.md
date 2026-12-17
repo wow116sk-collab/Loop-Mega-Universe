@@ -401,7 +401,7 @@
 | Enough gas closes by itself (แก๊สมากพอก็ยุบเอง) | A big enough cloud collapses with no lighter at all; the thicker it is, the smaller it may be. But collapsing only makes a black hole. It is not yet catching fire | computed here; LOG item 17 | [Fact-eq] |
 | Still air (อากาศต้องนิ่ง) | In a space that grows as ours does the gas would be gone long before the next lighter. The picture needs U0 to stand still, which is the author's A = 0 | topic 25; A-U0 = 0: [Author] | [Hypo] |
 | Many lighters (หลายไฟแช็ก) | Even at one chance in a million per try, ~700,000 tries give an even chance and ~4.6 million give 99%. With no end of holes and time any chance above zero is enough; the chance itself has no number, and the closest calculation calls it extremely small | arithmetic here; Farhi, Guth & Guven 1990 | [Fact] arithmetic; chance [Hypo] |
-| What this changes in LMU (แกนที่เปลี่ยน) | The synthesis used to say the last flash lights the next round for certain, so no chance had to be worked out. With lighters that can miss, it does. Changed in the synthesis on 2026-12-17 with the author's approval, earlier wording kept, and in the main document with V3.31 the same day; OPEN_PROBLEMS and a few older files still carry the old wording | LMU_SYNTHESIS 2026-07-07, sections 2, 5, 7, 8; V3.31 revision entry; [Author] 2026-12-17 | [Author] decision; chance [Hypo] |
+| What this changes in LMU (แกนที่เปลี่ยน) | The synthesis used to say the last flash lights the next round for certain, so no chance had to be worked out. With lighters that can miss, it does. Changed in the synthesis on 2026-12-17 with the author's approval, earlier wording kept, and in the main document with V3.31 the same day; OPEN_PROBLEMS, ABOUT_AND_TAGS and CLAUDE.md followed, and only older review notes still carry the old wording | LMU_SYNTHESIS 2026-07-07, sections 2, 5, 7, 8; V3.31 revision entry; [Author] 2026-12-17 | [Author] decision; chance [Hypo] |
 
 ---
 
@@ -418,11 +418,49 @@
 
 ---
 
+## 28. Large things, quantum parts, and gravity that is not quantum — ของใหญ่ ส่วนย่อยควอนตัม กับแรงโน้มถ่วงที่ไม่ใช่ควอนตัม
+
+**Author's line:** no need to look for a quantum state of large objects, because the parts inside can already link in the quantum way. Gravity is not quantum, but it pulls every particle in the universe along, so the two are related by nature, as in the collapse of spacetime or the twist of a black hole. [Author]; parts against whole: Leggett 1980; gravity kept classical while matter is quantum: Møller 1962, Rosenfeld 1963, rebuilt by Oppenheim 2018, 2023 → [Hybrid]. Decided by the author 2026-12-17: gravity is *treated* as classical away from the Planck scale, not claimed to be non-quantum at the root; F4 stays. Holds: gravity steers quantum particles, measured. Precision: sharing a path is not a quantum link. Open: whether gravity is quantum, which nobody has measured. Clash: "not quantum at the root" takes away LMU's own F4 band. Script: `code/gravity_on_quantum_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Amplified small against truly large (ควอนตัมเล็กที่สะสม กับ ควอนตัมทั้งก้อน) | Superconductors, superfluids and dead stars are small-scale quantum added up; a whole object in two places at once is another thing | Leggett 1980 | [Fact] as a distinction |
+| Neutron in Earth's gravity (นิวตรอนเด้งบนกระจก) | A falling neutron can only sit at fixed heights, the lowest ~13.7 µm at 1.4 peV: a quantum particle inside an ordinary gravity field | Colella, Overhauser & Werner 1975; Nesvizhevsky 2002; heights computed here | [Fact] |
+| Everything falls alike (ทุกอย่างตกเท่ากัน) | Titanium and platinum fall the same to ~3 parts in 10¹⁵ | Touboul 2022 (MICROSCOPE) | [Fact] |
+| Frame dragging (มวลหมุนลากที่ว่างไปด้วย) | The turning Earth drags gyroscopes: 37.2 ± 7.2 against 39.2 mas a year predicted | Lense & Thirring 1918; Everitt 2011 | [Fact] |
+| M87's jet swings (ลำพุ่งของ M87 ส่าย) | It sways with a period of ~11 years, read as a spinning hole twisting its disc. The size of that spin is still argued | Cui 2023 | [Fact] swing; [Model] cause |
+| Classical gravity at the root (แรงโน้มถ่วงคลาสสิกแท้) | Can be made consistent, at a price: spacetime must jitter at random and wear down superpositions. Part of the range is already excluded; no experiment has decided | Idea: Møller 1962; Rosenfeld 1963. Today's version: Oppenheim 2023; Oppenheim, Sparaciari, Šoda & Weller-Davies 2023; limits: Janse 2024 | [Hypo] |
+| The flash is not yet Planck (แฟลชยังไม่ถึง Planck) | 1.5 g is ~69,000 Planck masses and its heat ~6×10⁻⁷ of the Planck energy, so gravity may be treated as classical there. Only the last ~1.5×10⁻⁵ of it is out of reach | Hawking 1974†; computed here | [Fact-eq] on Hawking's theory |
+| F4 needs quantum gravity waves (F4 ต้องใช้คลื่นโน้มถ่วงควอนตัม) | The band r ≈ 0.0018–0.009 comes from quantum jitter of the gravity field itself. With purely classical gravity the signal would be too small to see | Krauss & Wilczek 2014; Ashoorioon, Dev & Mazumdar 2012 | [Model]; reading for LMU [Fact-eq] |
+
+---
+
+## 29. The outcome not selected — อันที่ไม่ถูกเลือกไปไหน
+
+**Author's line:** quantum is real, and the information of the whole universe is recorded through it. The outcome that is selected is the one we know; the one not selected decays into some kind of energy that has not been found yet. [Author]. His own document says the first half in CoE §4.13(f) and (i): the selected value is copied into the surroundings, the rest is not annihilated. Copies in the surroundings: Zurek; information never lost: Braunstein & Pati 2007 → [Hybrid]. Holds: the record. Does not match: CoE §4.13(f) says the lost link between outcomes shows up as *entropy*, not energy, and no missing energy has been seen so far. The author's follow-up the same day: it is like reading a quantum computer, and in nature nobody knows whether the unselected part really decays or turns into something else. That holds: it is the open measurement problem. "Turns into something else" also removes the clash described next, which arises only if the part is destroyed. The two halves also pull apart: if the unselected part is destroyed and becomes energy, then not all information is recorded, which CoE §4.13(b) already rules out for itself. Script: `code/unselected_outcome_energy_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Copies in the surroundings / quantum Darwinism (สิ่งแวดล้อมจดไว้หลายสำเนา) | The selected value is copied many times into light and air around it, so everyone sees the same thing. Seen on superconducting circuits. The surroundings do the selecting, not the mind (CoE §4.13(b)) | Zurek 2009; Unden 2019; Zhu 2025 | [Fact] |
+| No-hiding (ข้อมูลที่หายไปไม่ได้หาย) | What goes missing from one system sits in the rest of the universe; tested with nuclear spins, where it was fully recovered | Braunstein & Pati 2007; Samal, Pati & Kumar 2011 | [Fact] |
+| Energy count for one photon (บัญชีพลังงานของโฟตอนตัวเดียว) | Sent at a half-mirror, a single photon turns up on one side only, whole. Nothing is left over on the other side to become energy. Holds only where every outcome has the same energy; see the next row | Grangier, Roger & Aspect 1986 | [Fact]; reading [Fact-eq] |
+| When the outcomes differ in energy (เมื่อผลแต่ละแบบมีพลังงานไม่เท่ากัน) | Then reading one of them can change the energy we see by any amount, and the measuring device need not account for it. A test has been proposed; no result found in a short search | Carroll & Lodman 2021 | [Model] |
+| Undoing a reading (ย้อนการอ่านกลับ) | A quantum-computer element was read only partly, then brought back to where it was. So the unselected part does not vanish at once; it is out of reach once the reading is complete and has spread | Katz 2008 | [Fact] |
+| What becomes of it, three answers (สามคำตอบว่าไปไหน) | Still there in a branch we cannot reach; never more than a probability; truly collapses, with a trace of energy. Only the third can be tested now. In a 2025 survey of over 1,100 researchers no answer had a majority | Everett 1957; Copenhagen school; Ghirardi, Rimini & Weber 1986; survey: Nature 2025 | open |
+| Erasing costs heat (ลบข้อมูลต้องจ่ายเป็นความร้อน) | At least 2.9×10⁻²¹ J per bit at room temperature. Ordinary heat, paid by whoever erases, not made by the lost outcome | Landauer 1961; Bérut 2012 | [Fact] |
+| Selecting that makes energy (การเลือกที่สร้างพลังงานจริง) | In collapse theories the selection is a physical kick and gives off faint energy. XENONnT looked for its X-rays, saw none, and excluded the values first proposed; versions with other kinds of noise remain | Ghirardi, Rimini & Weber 1986; Pearle 1989†; XENON 2026 | [Hypo]; limit [Fact] |
+| That energy as dark energy (พลังงานนั้นคือพลังงานมืด) | Closest match to the author's line: tiny losses in the energy count, from collapse among others, pile up and act as a cosmological constant | Josset, Perez & Sudarsky 2017 | [Hypo] |
+| Is it enough today? (พอไหมถ้านับแค่ยุคนี้) | At the 1986 rate, everything made in 13.8 billion years is ~10⁻¹⁷ of the dark energy. So it would have to come from the very early universe or another mechanism | computed here | [Fact-eq] on that model |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
 3. How easily does life start? One example only. A separate origin at Enceladus would settle it.
 4. Is the last flash of a black hole the lighter of the next round, or fuel that waits in U0? Answered by the author 2026-12-17: both (topic 26). Still open: the chance that one flash lights a new round. [Hypo]
+5. Is gravity not quantum at the root, or only treated as classical away from the Planck scale? The second keeps F4; the first removes its band (topic 28). Answered by the author 2026-12-17: the second; F4 stays.
+6. Is the unselected outcome kept in the surroundings (nothing destroyed, no new energy), or destroyed with a release of energy (then not all information is recorded)? CoE §4.13(b) has the first. The author, 2026-12-17: nobody knows whether it decays or turns into something. Kept open; "turns into something" fits the first. [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
@@ -431,3 +469,5 @@
 4. 2026-12-17: answered a question about the line of collapse mostly with rotation counts (topic 19). The author had asked only about the collapse; topic 20 is the answer to that.
 5. 2026-12-17: gave 1,100–1,900 million ly as the range for the larger hole without saying that strong smoothing gave 3,700–5,400; and labelled a flat outline of Laniakea with the average width of the whole hole. Both corrected in topic 21 and in the figure.
 6. 2026-12-17: said in chat that with gravity only the universe would be growing "today" at 56% of the real rate. That figure is for the moment it reaches today's size, after 17.2 billion years. At the real age of 13.8 billion years it is ~70%. The row in topic 23 was worded correctly.
+7. 2026-12-17: named Oppenheim as the owner of the idea that gravity is not quantum. Møller (1962) and Rosenfeld (1963) had it first; Oppenheim built today's consistent version. Corrected in topic 28.
+8. 2026-12-17: said that the unselected outcome leaves no energy to turn into anything, as if that held in general. The photon experiment shows it only where all outcomes have the same energy. Corrected in topic 29.
