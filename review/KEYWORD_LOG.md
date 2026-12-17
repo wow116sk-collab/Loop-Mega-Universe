@@ -281,6 +281,21 @@
 | Speed works the other way (หนีเร็วไปกลับช้าลง) | Leaving faster than ~53 km/s makes the traveller's time slower than ours instead | computed here | [Fact-eq] |
 | Lines that cannot be compared (เส้นที่เทียบกันไม่ได้) | Outside the Sun signals still pass, so clocks can be compared. Behind a black hole's horizon nothing comes back. The author's U0 seen against U1 is of this second kind | horizon: standard general relativity; U0/U1 reading: author | [Fact] for horizons in theory; [Hypo] for U0/U1 |
 
+## 19. Same direction or not, layer by layer — ยุบหรือวนไปทางเดียวกันไหม ไล่ทีละชั้น
+
+**Author's line:** inside the Milky Way everything collapses the same way; for groups of galaxies, mostly the same way too, except the small ones. [Author], from his own reading; source not given. Checked: falling toward the centre is the same at every layer. Circling the same way holds almost perfectly only in the disc and fades outward. Script: `code/same_direction_count.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Falling against circling (ตกเข้า กับ วน) | Falling always points to the centre of mass; which way a thing circles is a separate matter, set by how it came in | Newton 1687† | [Fact] |
+| Disc, nearly all one way (จานวนทางเดียวกันเกือบหมด) | Near the Sun only ~0.2% of stars circle backwards | Fiteni 2021 | [Fact-eq] |
+| Clusters of the halo (กระจุกดาวรอบนอก) | 112 of 161 globular clusters (70%) circle with the disc; beyond 15 kpc only 22 of 40 (55%), no better than a coin | counted here; data Vasiliev & Baumgardt 2021 | [Fact-eq] |
+| Satellites have their own lane (ดาราจักรบริวารมีเลนของตัวเอง) | 29 of 50 (58%) go with the disc, the faint ones being uncertain. Of the 11 bright ones, 8 share one lane standing ~80° to the disc; chance does that in ~0.2% of tries. Whether the lane lasts is debated | counted here; data Pace 2022; plane: Pawlowski & Kroupa. Against lasting: Sawala 2022† | [Fact-eq] |
+| Other groups (กลุ่มอื่นๆ) | 50–61% of satellites go the way their big galaxy turns, so barely a preference; around Centaurus A, 14 of 16 share one sense | Azzaro 2006; Hwang & Park 2010; Müller 2018 | [Fact], disputed share |
+| Small ones run backwards (ตัวเล็กวนสวนท่อ) | In 2,489 spirals, the small ones tend to spin against their filament, at nearly 3 sigma; the big ones show no preference. Closest match to the author's "except the small ones" | arXiv:2506.22794 (2025) | [Fact], weak signal |
+| Two thirds one way on the sky (สองในสามหมุนทางเดียวกัน) | Claimed for 263 galaxies in a JWST field; a separate analysis of the earlier sky-survey claims finds no preferred way | Shamir 2025. Against: Patel & Desmond 2024 | [Hypo] |
+| Backward movers came from outside (ตัวที่สวนมาจากที่อื่น) | Much of the backward-moving halo is the wreck of another galaxy that fell in, Gaia-Enceladus. Fits the author's idea that counter-movers come from another collapse passing through, at galaxy level | Helmi 2018 | [Fact] merger; [Hybrid] reading |
+
 ---
 
 ## Open questions from this log
