@@ -1,4 +1,4 @@
-# OPEN_PROBLEMS — the research map (V3.29 · snapshot 2026-07-11)
+# OPEN_PROBLEMS — the research map (V3.31 · updated 2026-12-17; observational snapshot 2026-07)
 
 LMU in its current state is a **map, not a finished theory**: a hybrid assembly of owned
 mechanisms (CCC · Starobinsky/α-attractors · ekpyrotic smoothing · anomaly-inflation program)
@@ -24,7 +24,9 @@ It contains no new physics — it condenses the internal ledgers for a reader ar
 
 ---
 
-## 1. The one genuinely-LMU open problem: the wiring
+## 1. The genuinely-LMU open problems: the wiring, and the chance per flash
+
+### 1a. The wiring
 
 **Claim:** ω — the prior aeon's CCC conformal factor Ω, made physical after the crossover — **is** the α-attractor inflaton, and the terminal flash deposits it on the plateau (not as a heavy "erebon").
 
@@ -48,6 +50,29 @@ and the anomaly's off-orbit isotropy penalty.
 
 **Where:** [`review/WIRING_closure_attempts_2026-07-09.md`](review/WIRING_closure_attempts_2026-07-09.md) ·
 [`review/WIRING_bridge_2026-07-08.md`](review/WIRING_bridge_2026-07-08.md) · `code/wiring_*.py` (all runnable)
+
+### 1b. The chance per flash (open since V3.31)
+
+**Claim (author's decision, 2026-12-17):** every survivor evaporates and ends in one last flash — that is certain
+(Hawking 1974). Whether that flash lights a new round is **not** certain: it may fail to catch. A flash that misses
+leaves its energy waiting in U0 for a later flash from another hole. One try may fail; the loop rests on many tries.
+
+**Status: `[Hypo]`, and the number is owed.** LMU has no value for the chance.
+
+- A lone flash cannot light inflation by heat: with the ~8 g it needs still left it is ~6,400 times too cool, and once
+  hot enough it has ~6,400 times too little energy (`code/gas_and_lighter_check.py`). So the trigger → plateau step
+  stays part of the wiring (1a).
+- Nearest published work: black holes as places where a new vacuum starts (Gregory, Moss & Withers 2014 — theirs goes
+  *down* in energy, LMU needs *up*); the uphill rate, called extremely small (Farhi, Guth & Guven 1990); new
+  universes out of nearly empty space, again and again (Carroll & Chen 2004).
+
+| What it opens | What would settle it |
+|---|---|
+| Is the chance per flash above zero, and how large? | the seam calculation of §3, run for the trigger step |
+| Can energy wait in U0 at all? It needs an arena that does not stretch it away (the author's A_U0 = 0). How does that fit with zones that end in a tiny de Sitter? | how U0 stretches and how dense it is; the documents fix neither (`code/u0_chain_gapfinder.py`: `rho_U0` and `V(A)` are marked NEEDS INPUT) |
+| A zone whose flash missed and that stays in a tiny de Sitter state: Boltzmann brains and recurrences have to be argued again there | the field-wide dispute over whether a quiet de Sitter state fluctuates (Boddy, Carroll & Pollack, against Dyson, Kleban & Susskind) |
+
+**Where:** SSOT §2 · V3.31 revision entry in the `.tex`
 
 ---
 
@@ -116,8 +141,9 @@ Thresholds are **immutable** (OSF registration above). Argue with data, not with
 ## 6. Field-wide problems LMU shares (NOT LMU-specific — do not re-list as LMU knots)
 
 The Λ value (cosmological-constant problem) · de Sitter stability / swampland ·
-the measure on an infinite substrate (mitigated by the deterministic reset, not formalized) ·
+the measure on an infinite substrate (not formalized; since V3.31 a certain relighting no longer softens it, because "many tries" has to be counted) ·
 α = 1 uniqueness (closed only to EFT-naturalness) · the evaporation endpoint / information.
+The chance per flash (§1b) is **not** in this list: it is LMU's own.
 See [`review/PROOF_STATUS_LEDGER.md`](review/PROOF_STATUS_LEDGER.md) §2 and SSOT §5.3.
 
 ---
@@ -147,12 +173,14 @@ If you are about to try a selection principle on the wiring — **read that log 
 Older text still visible in the body and logs that is **no longer the current reading**:
 
 1. *de Sitter stability / P>0 / V_min = 0 as LMU-specific items* → since V3.27 these are
-   **field-wide**, not LMU closure-blockers (the reset is a deterministic flash, not a decay).
+   **field-wide**, not LMU closure-blockers (the reset assumes no metastable minimum and no decay of de Sitter).
 2. *the "+3 spread" as "63 orders short in 57 e-folds" (k≈5)* → an **epoch-mismatch artifact**;
    re-derived 2026-07-08 as the standard flatness problem (§0, §2).
 3. *ignition as Coleman–De Luccia nucleation from a metastable Φ_gen false vacuum* →
    retained in the body as an earlier stratum; the current reading (V3.27+) needs
-   **no metastable barrier and no tunnelling** — the flash triggers a field already on the plateau.
+   **no metastable barrier and no tunnelling** — the flash acts on a field already on the plateau.
+4. *the last flash relights for certain ("deterministic flash", V3.27–V3.30)* → since V3.31 the evaporation and the
+   flash are certain, the relighting is a chance per flash (§1b).
 
 Authority order: `review/LMU_SYNTHESIS_2026-07-07.md` → this file → older body text.
 
@@ -165,4 +193,4 @@ The useful contribution modes, in order: (a) the seam calculation (§3), (b) an 
 observable (§4), (c) data on any watch-line (§5), (d) a proof that one of the dead-ends
 in §7 was closed wrongly.
 
-*Author of the framework: Pitarn Rungsiyapornratana. Map assembled 2026-07-10, updated 2026-07-11 alongside v3.29; §2 fertility row added 2026-07-17.*
+*Author of the framework: Pitarn Rungsiyapornratana. Map assembled 2026-07-10, updated 2026-07-11 alongside v3.29; §2 fertility row added 2026-07-17; §1b, §6 and §8 updated 2026-12-17 alongside V3.31.*

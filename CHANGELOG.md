@@ -19,10 +19,11 @@ Text sync. No equation, number, axiom, or falsifier changed; one status goes dow
 - **Open joint 2** marked as superseded: V_min = 0 has not been LMU's position since 3.27.
 - **Potential family named**: the α = 1 plateau is the α-attractor E-model (Starobinsky).
 - Title-page date corrected (3.30 still printed 3.29's).
-- `README.md`, `CITATION.cff`, `review/PROOF_STATUS_LEDGER.md` (falsifiers F1–F6, not
-  F1–F4) and `review/LMU_SYNTHESIS_2026-07-07.md` synced.
-- Still with the old "deterministic" wording: `OPEN_PROBLEMS.md`, `ABOUT_AND_TAGS.md`,
-  `CLAUDE.md`, older review notes; the pre-registration file is frozen and not touched.
+- `README.md`, `CITATION.cff`, `OPEN_PROBLEMS.md` (new §1b), `ABOUT_AND_TAGS.md`,
+  `CLAUDE.md`, `review/PROOF_STATUS_LEDGER.md` (falsifiers F1–F6, not F1–F4) and
+  `review/LMU_SYNTHESIS_2026-07-07.md` synced.
+- Still with the old "deterministic" wording: older review notes; the pre-registration
+  file is frozen and not touched.
 - Checks: `verify_all.py --tex --full` ALL PASS; XeLaTeX 0 errors, 112 pp.
 
 ## v3.30 — 2026-11-01
