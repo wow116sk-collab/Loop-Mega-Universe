@@ -308,6 +308,10 @@
 | A bigger hole at every zoom (ยิ่งมองกว้าง ปลายทางยิ่งใหญ่) | Our own line ends at Virgo on a small scale, Hydra-Centaurus on a middle one, Shapley on a large one. Expansion wins before we arrive | Stiskalek 2026 | [Model] fitted to galaxy maps |
 | Where lines part (ที่ว่างที่เส้นแยกออก) | Around empty regions lines spread outward because the pull is missing there, not because anything pushes; the Local Void adds ~260 km/s to our motion | Tully 2008; Hoffman 2017 | [Fact] |
 | The one thing that runs the other way (สิ่งเดียวที่สวน) | The accelerating expansion of space; it wins beyond ~3 million ly from our group's centre, where the lines of collapse let go | topic 15; dark energy: Riess 1998†, Perlmutter 1999† | [Fact] |
+| It is the direction of the cosmic web (ก็คือทิศของ cosmic web) | The author's line, 2026-12-17, and it holds: the web is the trail that the lines of collapse leave. Matter runs from empty regions to sheets, from sheets to threads, along threads to knots (clusters) | Zel'dovich 1970†; Bond, Kofman & Pogosyan 1996; step order: Cautun 2014 | [Fact] web; [Model] step order |
+| Threads drain to both ends (เส้นใยไหลออกสองปลาย) | First direct measurement, 360 threads between pairs of clusters: the flow splits near the middle and runs to both clusters at ~30 km/s, above 5 sigma. So a thread has no single direction | Yao 2026 | [Fact] |
+| Our own thread (เส้นใยของเรา) | Our group and Centaurus A sit in one thread, stretched by Virgo and squeezed by the Local Void | Libeskind 2015 | [Model] fitted to galaxy motions |
+| The web does not point to the big core (ใยไม่ได้ชี้ไปหาแกนใหญ่) | Beyond ~1 billion ly the web looks alike in every direction, so its threads cannot be used to aim at the core of topic 16. Same verdict as the LMU session of 2026-06-29: the web belongs inside one aeon | Hogg 2005; Scrimgeour 2012; LMU session log | [Fact] smoothing; [Fact-eq] inference |
 
 ---
 
