@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use or discuss this framework, please cite it as below."
 type: dataset
 title: "Loop Mega Universe (LMU): a cyclic black-hole cosmology framework"
-version: "3.30"
-date-released: "2026-11-01"
+version: "3.31"
+date-released: "2026-12-17"
 authors:
   - family-names: "Rungsiyapornratana"
     given-names: "Pitarn"
@@ -23,10 +23,11 @@ license: CC-BY-4.0
 abstract: >
   A worldview-level synthesis wiring established physics into one cyclic
   black-hole cosmology: aeons end cold and dilute; the last surviving black
-  hole's evaporation is certain, and its terminal Hawking flash triggers the
-  omega-inflaton already sitting on the alpha-attractor plateau (a
-  deterministic reset: no metastable barrier, no tunnelling); one flash = one
-  ignition = one new hot, smooth, dense aeon, simultaneous on the interior
+  hole's evaporation is certain, and its terminal Hawking flash may light the
+  omega-inflaton already sitting on the alpha-attractor plateau (no metastable
+  barrier, no tunnelling; the chance per flash is an open number, and a flash
+  that misses leaves its energy waiting for another); one flash that catches =
+  one ignition = one new hot, smooth, dense aeon, simultaneous on the interior
   slicing; the re-opened
   entropy gap (the aeon's negentropy budget) re-arms the thermodynamic arrow.
   Two axioms (substrate + Lambda), mandatory eight-tag status labelling (Fact,
@@ -66,5 +67,5 @@ preferred-citation:
       given-names: "Pitarn"
       orcid: "https://orcid.org/0009-0004-6411-2201"
   year: 2026
-  version: "3.30"
+  version: "3.31"
   doi: 10.5281/zenodo.20692157
