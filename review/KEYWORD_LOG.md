@@ -355,6 +355,21 @@
 | No push needed on the way (ไม่ต้องมีแรงดันตลอดทาง) | With dark energy removed and gravity only braking, the universe would still be growing at today's size, at 56% of the real rate. What has sped it up for ~6.1 billion years is dark energy | computed here, Planck 2018 values | [Fact-eq] |
 | The first kick (แรงเตะครั้งแรก) | Best idea so far is inflation: an energy field whose gravity pushes out. What lit it nobody knows; LMU puts its flash in that slot | Guth 1981† [Model]; flash as the lighter: LMU [Author] | [Hypo] |
 
+## 24. The giant lump that leaves debris, and who made it — ก้อนยักษ์ที่พุ่งยุบลงไป ทิ้งเศษไว้ตามทาง
+
+**Author's line:** for it to make sense there must be some giant lump that plunges and collapses spacetime, dropping debris all along the way; but where would a lump that huge come from, and who made it? [Author]; one body breaking up into everything: Lemaître 1931; our universe as the shell of a collapsed four-dimensional star: Pourhasan, Afshordi & Mann 2013 → [Hybrid]. Holds: things falling one after another do drift apart. Does not hold inside our three dimensions: a track has a direction, the sky has none. No giant is needed for the start: grams are enough. Script: `code/giant_lump_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Primeval atom (อะตอมแรก) | Everything was once a single body that broke up again and again; the first version of the Big Bang idea | Lemaître 1931 | [Hypo], historical |
+| A trail that is real (หลุมดำที่ทิ้งรอยไว้จริง) | RBH-1, a black hole of at least 10 million Suns, runs at ~950 km/s and leaves a line of gas and new stars ~200,000 ly long | van Dokkum 2023, 2025 | [Fact], one case |
+| Falling together, drifting apart (ตกไปด้วยกันแต่ห่างกันเอง) | The piece in front falls faster, so gaps along the track grow, while pieces side by side close in twice as fast | Newton 1687†; computed here | [Fact-eq] |
+| A track has a direction (รอยทางต้องมีทิศ) | Real expansion is the same in all directions to about one part in a million; a falling track would be ~1.7 million times too uneven | limit: Saadeh 2016; computed here, rough comparison | [Fact-eq] |
+| A fall along a 4th dimension (ตกในมิติที่ 4) | Then no direction shows on our sky. In this published model a four-dimensional star collapses and our universe is the shell it throws off; who made that star stays open | Pourhasan, Afshordi & Mann 2013 | [Hypo] |
+| Weight of the lump (ก้อนต้องหนักเท่าไร) | All matter in sight is ~5×10²³ Suns, ~12 trillion times a black hole of 40 billion Suns†. As a single black hole its edge would lie ~147 billion ly out, wider than all we see | computed here, Planck 2018 values | [Fact-eq] |
+| Grams are enough (เริ่มจากไม่กี่กรัม) | The seed that inflation needs weighs ~8 g; the rest grows with space, set against the negative energy of gravity | Guth 1981†; balance: Tryon 1973; weight computed here for the LMU value of inflation | [Model] |
+| Who made it (ใครสร้าง) | Every lump needs an earlier one, and no measurement reaches that far back. In LMU the fuel is what dead universes left in U0: that moves the question back without ending it | open in science; U0 fuel: [Author] | [Hypo] |
+
 ---
 
 ## Open questions from this log
@@ -368,3 +383,4 @@
 3. 2026-12-16: said that space dust alone could feed thin microbial life on an LHS 1140 b-like sea. That holds only if no phosphorus is ever lost. With losses like those in Earth's sea, dust alone falls short by a factor of ~100,000, so the supply from below decides.
 4. 2026-12-17: answered a question about the line of collapse mostly with rotation counts (topic 19). The author had asked only about the collapse; topic 20 is the answer to that.
 5. 2026-12-17: gave 1,100–1,900 million ly as the range for the larger hole without saying that strong smoothing gave 3,700–5,400; and labelled a flat outline of Laniakea with the average width of the whole hole. Both corrected in topic 21 and in the figure.
+6. 2026-12-17: said in chat that with gravity only the universe would be growing "today" at 56% of the real rate. That figure is for the moment it reaches today's size, after 17.2 billion years. At the real age of 13.8 billion years it is ~70%. The row in topic 23 was worded correctly.
