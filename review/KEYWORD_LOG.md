@@ -370,12 +370,31 @@
 | Grams are enough (เริ่มจากไม่กี่กรัม) | The seed that inflation needs weighs ~8 g; the rest grows with space, set against the negative energy of gravity | Guth 1981†; balance: Tryon 1973; weight computed here for the LMU value of inflation | [Model] |
 | Who made it (ใครสร้าง) | Every lump needs an earlier one, and no measurement reaches that far back. In LMU the fuel is what dead universes left in U0: that moves the question back without ending it | open in science; U0 fuel: [Author] | [Hypo] |
 
+## 25. Made along the way, and how the universe dies — สร้างของไประหว่างทาง แล้วจักรวาลตายยังไง
+
+**Author's line:** then it has to be the LMU way: as it collapses it keeps making things along the way, and we see an equal expansion in every direction because we cannot measure what lies outside the frame of our universe's cone. Death is making things until nothing is left to make; what was made drifts apart, some of it merges and decays, until lone black holes wait to evaporate and give back some kind of energy, left in the universe until a new collapse sets it off again. [Author]; order of the end: Adams & Laughlin 1997; evaporation: Hawking 1974†; an old universe feeding the next: Penrose 2010† → [Hybrid]. Holds: the order of death, and that the outside cannot be measured. Needs rewording: atoms were made once, at the start; what goes on along the way is assembly (stars, galaxies, black holes). Script: `code/universe_death_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Nothing to see outside (นอกขอบวัดไม่ได้) | Light from beyond the horizon has not arrived, so no measurement tells what is there | standard cosmology | [Fact] |
+| A small patch does not hide it (ดูแค่ส่วนเล็กก็ยังเบี้ยว) | A falling track is stretched one way and squeezed two ways in the same proportion at every size, so the equal expansion that we measure inside needs its own reason | computed here | [Fact-eq] |
+| Swell first, make later (พองก่อน แล้วค่อยสร้าง) | That reason can be inflation: ~5–7 e-folds wipe out the unevenness of a falling track, and LMU already counts on 60–85 | Wald 1983; computed here | [Fact-eq] if inflation happened |
+| Atoms were made once (อะตอมทำครั้งเดียว) | The share of ordinary matter is the same in the first minutes, at 380,000 years and now, to ~7%. Agrees with LMU's own dead-end log: no new atoms in mid-round | Cooke 2018; Planck 2018; Macquart 2020; Yang 2022; ratio computed here | [Fact-eq] |
+| Making matter without end (สร้างไม่หยุด) | The steady-state universe of 1948 made new matter for ever to fill the gaps; counts of radio sources and the first light ruled it out | Hoyle; Bondi & Gold 1948 | [Fact] ruled out |
+| Nearly out of new stars (ดาวใหม่ใกล้หมด) | Stars form at ~3% of the peak rate of 11 billion years ago; if the decline goes on, ~95% of all stars there will ever be already exist | Sobral 2013 | [Fact] rate; [Model] 95% |
+| Order of the end (ลำดับการตาย) | Stars go out by ~100 trillion years, galaxies come apart, then only black holes, then only thin light. A 100-billion-Sun black hole lasts ~2×10¹⁰⁰ years | Adams & Laughlin 1997; Hawking 1974†; Page 1976† | [Model] |
+| Not everything ends in a black hole (ไม่ใช่ทุกอย่างลงหลุมดำ) | Most dead stars are thrown out of their galaxy and only a minority fall into the central hole. Whether the strays ever decay depends on the proton, never seen to decay | Adams & Laughlin 1997; Super-Kamiokande† | [Model]; proton decay [Hypo] |
+| Black holes are not shrinking yet (หลุมดำยังไม่เริ่มหด) | The sky is still warmer than any known black hole, so they take in more than they give out. The turn comes in ~350 billion years for a small one, ~750 billion for a giant | computed here | [Fact-eq] on Hawking's theory |
+| Leftover energy thins out (พลังงานที่เหลือจางหาย) | In a space that grows as ours does now, light thins to a tenth every ~10 billion years, so what is left here cannot wait and gather | computed here, dark energy taken as constant | [Fact-eq] |
+| Fuel or lighter (เชื้อเพลิงหรือไฟแช็ก) | LMU as written: the last flash is itself the lighter of the next round. The author's line today: the energy is fuel, waiting for another collapse, which works only if it waits in U0 and not in our space. Not settled by the author | LMU_SYNTHESIS 2026-07-07; LOG items 16–18 | [Author], [Hypo] |
+
 ---
 
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
 3. How easily does life start? One example only. A separate origin at Enceladus would settle it.
+4. Is the last flash of a black hole the lighter of the next round, or fuel that waits in U0 for another collapse? For the author to choose. [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
