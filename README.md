@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20692157.svg)](https://doi.org/10.5281/zenodo.20692157)
 
-**Current version: V3.30 (2026-11-01) — 110 pp, XeLaTeX.**
+**Current version: V3.31 (2026-12-17) — 112 pp, XeLaTeX.**
 Author: Pitarn Rungsiyapornratana ([ORCID 0009-0004-6411-2201](https://orcid.org/0009-0004-6411-2201)) · [Zenodo (all versions)](https://doi.org/10.5281/zenodo.20692157) · [OSF](https://osf.io/2ac8x) · [OSF pre-registration — falsifiers](https://doi.org/10.17605/OSF.IO/CN3B4)
 
 **New here?** Read [**STORY.md**](STORY.md) first — the whole cycle in five acts, plain language, no equations, five minutes.
@@ -11,7 +11,7 @@ Author: Pitarn Rungsiyapornratana ([ORCID 0009-0004-6411-2201](https://orcid.org
 
 LMU is a **worldview-level synthesis, not a new predictive theory**: it wires *established, cited* physics into one coherent cyclic picture and then subjects the wiring to falsifiers. Every mechanism belongs to its published owner (attribution rule R7 is enforced throughout the document); the framework's own contributions are the conventions, the read-acrosses, and the wiring.
 
-**The cycle in one paragraph.** An aeon ends cold, dilute, and clumpy: structure funnels through a black-hole size ladder (L4 gas/stars → L3 galactic BH → L2 BCG BH → L1 the last survivor). The survivor stops spinning (Page) and evaporates — *certainly* (Hawking) — and its terminal flash **triggers the ω-inflaton already sitting on the α-attractor plateau** (Carrasco–Kallosh–Linde; Bastero-Gil; Matsui): the deterministic-flash reset (since V3.27) — **no metastable barrier, no tunnelling** (the Coleman–De Luccia bubble is the kept, computed alternative). One flash = one ignition = one aeon: on the interior slicing the hot start is simultaneous across the new aeon, with density arriving by in-place conversion of the plateau's vacuum energy (ρ ≈ ΔV; Guth's free lunch). The re-opened entropy gap (Frautschi) — the aeon's fresh negentropy budget — re-arms the thermodynamic arrow, and dilution into the unbounded substrate keeps the total ledger second-law-safe (Ijjas–Steinhardt-type resolution, strengthened to an actually infinite L0).
+**The cycle in one paragraph.** An aeon ends cold, dilute, and clumpy: structure funnels through a black-hole size ladder (L4 gas/stars → L3 galactic BH → L2 BCG BH → L1 the last survivor). The survivor stops spinning (Page) and evaporates — *certainly* (Hawking) — and its terminal flash **triggers the ω-inflaton already sitting on the α-attractor plateau** (Carrasco–Kallosh–Linde; Bastero-Gil; Matsui) — **no metastable barrier, no tunnelling** (the Coleman–De Luccia bubble is the kept, computed alternative). Since V3.31 that flash **may or may not catch** `[Hypothesis]`: the evaporation is certain, the relighting is a chance per flash, and a flash that misses leaves its energy waiting in U0 for another hole's flash. One flash that catches = one ignition = one aeon: on the interior slicing the hot start is simultaneous across the new aeon, with density arriving by in-place conversion of the plateau's vacuum energy (ρ ≈ ΔV; Guth's free lunch). The re-opened entropy gap (Frautschi) — the aeon's fresh negentropy budget — re-arms the thermodynamic arrow, and dilution into the unbounded substrate keeps the total ledger second-law-safe (Ijjas–Steinhardt-type resolution, strengthened to an actually infinite L0).
 
 **Two axioms only:** the substrate (q) and Λ (a constant; no origin mechanism sought). Dark matter is *not* a given — it is re-created each aeon at the hot boundary as a collisionless thermal relic, symmetric with baryons.
 
@@ -47,11 +47,12 @@ These lines (plus **F5** — the predicted *absence* of CCC-style Hawking points
 
 ## The open problem (owned, not hidden)
 
-Since V3.27 the reset is read as a **deterministic flash** (the survivor's evaporation is *certain* → its terminal flash triggers a field already on the α-attractor plateau — no metastable barrier, no tunnelling). That collapses the LMU-specific gaps to **one linked initial-condition question**:
+The survivor's evaporation is *certain*, and its terminal flash is read as the trigger of a field already on the α-attractor plateau — no metastable barrier, no tunnelling. V3.27–3.30 took that trigger as certain too; **since V3.31 it may fail to catch** (author's decision, 2026-12-17). That leaves two LMU-specific gaps:
 
 - **The wiring** `[Hypo → soft/favoured]` — ω (the prior aeon's CCC conformal factor Ω) *is* the α-attractor inflaton. Most of the machinery is borrowed/owned (Ω becomes a physical scalar post-crossover — Penrose's own construction; conformal scalars α-attract — Kallosh–Linde, Tang); the one irreducible line (the post-crossover scalar's potential is the α=1 **plateau**, not the erebon **mass**) is now *naturalness-favoured* (trace anomaly → plateau + a massless-early scalar = inflaton). This same flash→plateau IC family now also carries the **relocated residue of the old "+3 spread"** (V3.28 re-derives it to the **standard flatness problem**, solved by enough *total* e-folds — the earlier "63 orders short in 57 e-folds" was an epoch-mismatch artifact). Closing it is CCC's own field-wide *"fix Ω uniquely"* problem (Tod 2023) — inherited, not created; **nobody has closed it.**
+- **The chance per flash** `[Hypothesis, no value]` — how likely one last flash is to light a new round. LMU owes this number. The nearest published uphill calculation calls it extremely small (Farhi–Guth–Guven 1990), so the loop rests on many tries (`code/gas_and_lighter_check.py`).
 
-**Field-wide, not LMU-private (homed, not hidden):** de Sitter stability (Volovik P>0 vs Boddy–Carroll–Pollack P=0), the eternal-inflation **measure problem** (Olum 2012, fork-5 / unbounded L0), the swampland, and V_min=0-exactly are questions *every* inflationary cosmology shares — the deterministic-flash reset needs no metastable minimum, so they are **not LMU closure-blockers**. Single source of truth for open-item status: `review/LMU_SYNTHESIS_2026-07-07.md`.
+**Field-wide, not LMU-private (homed, not hidden):** de Sitter stability (Volovik P>0 vs Boddy–Carroll–Pollack P=0), the eternal-inflation **measure problem** (Olum 2012, fork-5 / unbounded L0), the swampland, and V_min=0-exactly are questions *every* inflationary cosmology shares — the flash reset assumes no metastable minimum, so they are **not LMU closure-blockers** (the chance per flash above is the exception: it is LMU's own). Single source of truth for open-item status: `review/LMU_SYNTHESIS_2026-07-07.md`.
 
 **The full research map — every open problem with its status, the expertise it needs, and where to look:** [`OPEN_PROBLEMS.md`](OPEN_PROBLEMS.md).
 
@@ -63,6 +64,7 @@ DESI DR2 (arXiv:2503.14738) · six-relic compilation Cohn et al. 2025 (arXiv:250
 
 | Version | Date | One-liner |
 |---|---|---|
+| 3.31 | 2026-12-17 | Text sync after the author's decision that **the last flash may fail to catch**: the relighting goes from certain to [Hypothesis] with an owed chance per flash; Open joint 2 marked as superseded (V_min = 0 is not LMU's position since 3.27); the inflaton potential named as the α-attractor **E-model**; no equation, number, axiom or falsifier changed. V3.30 kept as a rollback point |
 | 3.30 | 2026-11-01 | Naming fix only: the arena label **L0 → U0** throughout (178 places) so it is not read as another rung of the L4→L1 black-hole ladder; no equation, number, axiom or falsifier changed; three figures still show "L0" and await regeneration |
 | 3.29 | 2026-07-11 | Release consolidation of the post-3.28 run: **wiring closure rounds 1–4** (not promotable by principle — the residual is a conformal-gauge zero-mode + one free York datum + the field-wide amplitude; hot-flash lock-out + anomaly isotropy penalty keep the plateau *favoured*; decided by measurement, F4/F5); **NEW τ_aeon entropic-clock layer** [Hypo, wiring-only] — the aeon's internal time = its own coarse-grained entropy flow (energy = sawtooth, time = staircase; pre-bang closed form, finite in τ; w=−1 ⟺ undiluting ⟺ timeless compresses cold→hot to one line; explains why F4/F5 are the only two observational windows; ownership swept twice — unoccupied among cosmological models, Barontini PRR 2026 = lab precedent); observational snapshot folded (r < 0.034 tightening toward the F4 band; Hawking-point 2023–24 nulls consistent with F5); relic-discrimination criteria pinned (a confirmed *structured* crossing would falsify LMU, not confirm it); OPEN_PROBLEMS.md research map + ledger sync. V3.28 kept as a rollback point |
 | 3.28 | 2026-07-08 | Release consolidation of the post-3.27 run: CEAW reinstated (L2 state-diagnostic); external-cosmology refresh (ACT DR6 n_s↑, ν-anomaly, CCBH, DESI DR2) folded in as drift; ACT-tension resolved via extended α-attractor (borrowed, one tuned parameter); wiring bridge tightened + selection argument → ω=inflaton now [Hypo→soft/favoured]; the "+3 spread" **re-derived to the standard flatness problem** (verified), its residue relocated into the wiring's flash→plateau IC family → LMU-specific gaps collapse to one linked question. V3.27 kept as a rollback point |
@@ -72,15 +74,16 @@ DESI DR2 (arXiv:2503.14738) · six-relic compilation Cohn et al. 2025 (arXiv:250
 | 3.24 | 2026-07-02 | Negentropy/arrow homing (Frautschi gap, Eddington arrow, timeless Coleman bridge, Page-returned scramble); one-flash-one-aeon convention; Boddy–Carroll–Pollack citation repair |
 | 3.23 | 2026-07-01 | Catalysis endpoint sharpened; the two open premises homed to the measure problem (Olum) and the Tolman conundrum (Steinhardt–Turok / Ijjas–Steinhardt / Pavlović–Sossich); Problem A sharpened to Volovik-P>0 vs Carroll-P=0 |
 
-Full chain 3.4 → 3.30 lives inside the document's revision history.
+Full chain 3.4 → 3.31 lives inside the document's revision history.
 
 ## Repository layout
 
 ```
-LMU_V3_30_consolidated.tex    LaTeX source (current)
-LMU_V3_30_consolidated.pdf    compiled PDF (current)
-LMU_V3_27_consolidated.tex    LaTeX source (previous — rollback point)
-LMU_V3_27_consolidated.pdf    compiled PDF (previous — rollback point)
+LMU_V3_31_consolidated.tex    LaTeX source (current)
+LMU_V3_31_consolidated.pdf    compiled PDF (current)
+LMU_V3_30_consolidated.*      previous — rollback point (3.29 and 3.28 are kept too)
+LMU_V3_27_consolidated.tex    LaTeX source (older rollback)
+LMU_V3_27_consolidated.pdf    compiled PDF (older rollback)
 LMU_V3_26_consolidated.tex    LaTeX source (older rollback)
 LMU_V3_26_consolidated.pdf    compiled PDF (older rollback)
 figs/                         the 22 PNG figures (read via \graphicspath{{figs/}})
@@ -98,21 +101,21 @@ Robotic_Mining_Architecture_Notes.md   standalone notes (not part of the LMU cos
 XeLaTeX, **twice** (TOC/refs settle on pass 2). XeLaTeX is the recommended engine (`fontspec` + Latin Modern OpenType fonts); the preamble also carries a pdfTeX fallback branch that loads `lmodern`. Keep the figure PNGs in `figs/` next to the `.tex` (`\graphicspath{{figs/}}` is set in the preamble).
 
 ```
-xelatex LMU_V3_30_consolidated.tex
-xelatex LMU_V3_30_consolidated.tex
+xelatex LMU_V3_31_consolidated.tex
+xelatex LMU_V3_31_consolidated.tex
 ```
 
-Expected: 0 errors, 110 pages, 26 equation environments (33 numbered display equations including align rows).
+Expected: 0 errors, 112 pages, 26 equation environments (33 numbered display equations including align rows).
 
 ## Cite
 
 See `CITATION.cff` (GitHub's "Cite this repository" button), or cite the concept DOI, which always resolves to the latest version:
 
-> Rungsiyapornratana, P. (2026). *Loop Mega Universe (LMU): a cyclic black-hole cosmology framework* (V3.30). Zenodo. https://doi.org/10.5281/zenodo.20692157
+> Rungsiyapornratana, P. (2026). *Loop Mega Universe (LMU): a cyclic black-hole cosmology framework* (V3.31). Zenodo. https://doi.org/10.5281/zenodo.20692157
 
 ## บทคัดย่อ (ไทย)
 
-**Loop Mega Universe (LMU)** คือกรอบสังเคราะห์จักรวาลวิทยาเชิงวัฏจักรบนฟิสิกส์หลุมดำ: อีออน (aeon) จบที่สภาพเย็น–เจือจาง–เป็นก้อน หลุมดำผู้รอด (L1) หยุดหมุน ระเหย และแฟลชสุดท้ายของมันจุดชนวน bounce แบบ Coleman–De Luccia ที่ปลายทางการระเหยระดับพลังค์ — หนึ่งแฟลช หนึ่งฟอง หนึ่งอีออนใหม่ ร้อน–เรียบ–หนาแน่นพร้อมกันทั้งใบบนผิวเวลาภายใน ช่องว่างเอนโทรปีที่เปิดใหม่ (งบเนเกนโทรปีของอีออน) ติดลูกศรเวลาอีกครั้ง กรอบนี้ประกาศตัวเป็น "เลนส์มอง" ไม่ใช่ทฤษฎีทำนายใหม่ ทุกกลไกอ้างเจ้าของในวรรณกรรม มีป้ายกำกับสถานะ 8 แบบ ([Fact]/[Fact-theory]/[Hypothesis]/[Speculation]/[Design]/[Open]/[Dead-end]/[Auditor]) ทุกข้อกล่าวอ้าง และแนบตัวชี้ขาดล่วงหน้า (DESI-Y5, BHEX, LiteBIRD)
+**Loop Mega Universe (LMU)** คือกรอบสังเคราะห์จักรวาลวิทยาเชิงวัฏจักรบนฟิสิกส์หลุมดำ: อีออน (aeon) จบที่สภาพเย็น–เจือจาง–เป็นก้อน หลุมดำผู้รอด (L1) หยุดหมุน ระเหย และแฟลชสุดท้ายของมันอาจจุดสนาม ω-inflaton ที่อยู่บนที่ราบ α-attractor ติดหรือไม่ติดก็ได้ ถ้าไม่ติด พลังงานจะค้างอยู่ใน U0 รอแฟลชของหลุมอื่น — แฟลชที่ติดหนึ่งครั้ง คือหนึ่งอีออนใหม่ ร้อน–เรียบ–หนาแน่นพร้อมกันทั้งใบบนผิวเวลาภายใน ช่องว่างเอนโทรปีที่เปิดใหม่ (งบเนเกนโทรปีของอีออน) ติดลูกศรเวลาอีกครั้ง กรอบนี้ประกาศตัวเป็น "เลนส์มอง" ไม่ใช่ทฤษฎีทำนายใหม่ ทุกกลไกอ้างเจ้าของในวรรณกรรม มีป้ายกำกับสถานะ 8 แบบ ([Fact]/[Fact-theory]/[Hypothesis]/[Speculation]/[Design]/[Open]/[Dead-end]/[Auditor]) ทุกข้อกล่าวอ้าง และแนบตัวชี้ขาดล่วงหน้า (DESI-Y5, BHEX, LiteBIRD)
 
 ## License
 

@@ -401,7 +401,20 @@
 | Enough gas closes by itself (แก๊สมากพอก็ยุบเอง) | A big enough cloud collapses with no lighter at all; the thicker it is, the smaller it may be. But collapsing only makes a black hole. It is not yet catching fire | computed here; LOG item 17 | [Fact-eq] |
 | Still air (อากาศต้องนิ่ง) | In a space that grows as ours does the gas would be gone long before the next lighter. The picture needs U0 to stand still, which is the author's A = 0 | topic 25; A-U0 = 0: [Author] | [Hypo] |
 | Many lighters (หลายไฟแช็ก) | Even at one chance in a million per try, ~700,000 tries give an even chance and ~4.6 million give 99%. With no end of holes and time any chance above zero is enough; the chance itself has no number, and the closest calculation calls it extremely small | arithmetic here; Farhi, Guth & Guven 1990 | [Fact] arithmetic; chance [Hypo] |
-| What this changes in LMU (แกนที่เปลี่ยน) | The synthesis used to say the last flash lights the next round for certain, so no chance had to be worked out. With lighters that can miss, it does. Changed in the synthesis on 2026-12-17 with the author's approval, earlier wording kept; README, OPEN_PROBLEMS and other files still carry the old wording | LMU_SYNTHESIS 2026-07-07, sections 2, 5, 7, 8; [Author] 2026-12-17 | [Author] decision; chance [Hypo] |
+| What this changes in LMU (แกนที่เปลี่ยน) | The synthesis used to say the last flash lights the next round for certain, so no chance had to be worked out. With lighters that can miss, it does. Changed in the synthesis on 2026-12-17 with the author's approval, earlier wording kept, and in the main document with V3.31 the same day; OPEN_PROBLEMS and a few older files still carry the old wording | LMU_SYNTHESIS 2026-07-07, sections 2, 5, 7, 8; V3.31 revision entry; [Author] 2026-12-17 | [Author] decision; chance [Hypo] |
+
+---
+
+## 27. What V3.31 names and reopens — สิ่งที่ V3.31 ระบุชื่อ และสิ่งที่ต้องตอบใหม่
+
+**Author's line:** go ahead: merge V3.30 and make V3.31 with the five fixes. [Author] as a decision. The main document now says that the last flash may fail to catch; these are the terms that came up while writing it in.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| E-model (ศักย์แบบ E) | The energy curve LMU has used all along for the field that drives inflation: flat on one side, steep on the other. At its simplest setting (alpha = 1) it is Starobinsky's curve | Starobinsky 1980†; Kallosh, Linde & Roest 2013 | [Model] |
+| T-model (ศักย์แบบ T) | The sister family, the same shape on both sides. LMU does not use it. The data leave it less room (alpha up to ~11, against ~25 for the E-model) | Carrasco, Kallosh & Linde 2015; Ellis, Garcia, Olive & Verner 2026 | [Fact] limits |
+| How the data judge LMU's curve (ข้อมูลว่ายังไงกับศักย์นี้) | Inside the 95% region of Planck + ACT + SPT, outside that of Planck + ACT + DESI: the verdict depends on which data are added | Ellis, Garcia, Olive & Verner 2026 | [Fact] |
+| A universe whose flash missed (จักรวาลที่แฟลชไม่ติด) | If it stays in a quiet, slowly stretching state for ever, two old puzzles come back: minds that form by chance, and everything repeating. The document had set both aside because every flash was taken to light. They stay settled only where the flash catches | Dyson, Kleban & Susskind 2002†; Albrecht & Sorbo 2004†; against: Boddy, Carroll & Pollack† | [Hypo], open |
 
 ---
 

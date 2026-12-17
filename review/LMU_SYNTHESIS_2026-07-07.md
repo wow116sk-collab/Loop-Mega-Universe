@@ -15,7 +15,7 @@ The universe runs in aeons on an eternal, infinite substrate **L0**. An aeon beg
 The framework has two forks that earlier drafts left ambiguous. They are now chosen, and the choice is stated:
 
 - **Endgame = tiny nonzero de Sitter, NOT exact Minkowski.** The A-field floor is tiny-but-nonzero (V_min = ρ_Λ = (2.3 meV)⁴, anchored to the measured Λ), so H_∞ > 0, T_dS = H_∞/2π > 0, and the entropy ceiling S = A/4G ~ **10¹²² is finite** (not infinite). The older "V_min=0 → Minkowski → infinite ceiling" reading is **superseded** — it is incompatible with a de-Sitter reset (which needs H>0), and it is the reading that makes the apparent-horizon formulas diverge. (`code/endgame_anchored_desitter.py`, `code/aconstant_consistency.py`.)
-- **Reset channel = a flash that may or may not catch** (author's decision, 2026-12-17; replaces "deterministic flash"). Each survivor is certain to evaporate and to end in one last flash. Whether that flash lights a new round is a chance per try. If it does not catch, its energy joins what earlier holes have let out and waits in the arena (L0, now called U0) for a later flash, its own or another hole's. One try may fail; the loop rests on many tries. [Hypo] What follows from this choice:
+- **Reset channel = a flash that may or may not catch** (author's decision, 2026-12-17; replaces "deterministic flash"). Each survivor is certain to evaporate and to end in one last flash. Whether that flash lights a new round is a chance per try. If it does not catch, its energy joins what earlier holes have let out and waits in the arena (L0, now called U0) for a later flash from another hole. One try may fail; the loop rests on many tries. [Hypo] What follows from this choice:
   - **The chance per flash is now owed.** LMU has no value for it. For this one step the "is the chance above zero?" question is LMU's own again.
   - **The waiting energy needs an arena that does not stretch it away.** That agrees with the author's A-U0 = 0 and not with the tiny de Sitter endgame in the bullet above. Which of the two holds is open.
   - **A lone flash cannot light inflation by heat:** with enough energy left it is ~6,400 times too cool, and when hot enough it has ~6,400 times too little energy. So the trigger→plateau coupling stays the [Hypo] wiring.
@@ -54,7 +54,7 @@ Read from **our own aeon backward**: fit the measured present (n_s, A_s, T_CMB, 
 
 - **Holds (data-pinned line):** the endgame is anchored to the measured Λ, not invented; dropping a=constant does not break the equations (apparent-horizon thermodynamics, Akbar–Cai 2006), with the no-zero principle keeping H>0 so nothing diverges.
 - **Consistent-but-not-decisive:** the observed uniformity is *consistent with* LMU (we sit at ~10⁻⁹⁰ of the way to the endpoint) — but it **cannot distinguish** slow-decay LMU from a stable de Sitter, so it is not a prediction.
-- **NOT yet consistent (the honest debits):** the two spine choices of §2 were previously left contradictory (Minkowski vs tiny de Sitter; barrier vs no-barrier). They are now *chosen*, but the main `.tex` still carries the old "V_min=0 / Minkowski" and "B-primary nucleation" wordings — so the document set is **not yet internally reconciled** until those are updated (flagged, `.tex` edit pending approval).
+- **NOT yet consistent (the honest debits):** the two spine choices of §2 were previously left contradictory (Minkowski vs tiny de Sitter; barrier vs no-barrier). They are now *chosen*, but the main `.tex` still carries the old "V_min=0 / Minkowski" and "B-primary nucleation" wordings — so the document set is **not yet internally reconciled** until those are updated (flagged, `.tex` edit pending approval). *(2026-12-17: done by append-only notes: most in V3.29, and the last unmarked one, Open joint 2, in V3.31. The old wordings stay in the `.tex` as marked record.)*
 
 ## 7. The honest ledger (what may / may not be claimed)
 
@@ -75,3 +75,5 @@ LMU is a **hybrid assembly** that is data-pinned as a retrodiction of our own ae
 ---
 
 *Update (2026-07-12, append-only): the open-item status above is unchanged and this file remains the single source of truth through **V3.29**; the "versioned V3.27" pointer in §8 is superseded — the current release is V3.29 (see CHANGELOG / the tex revision history).*
+
+*Update (2026-12-17, append-only): the open-item status changed with the author's decision in §2. The LMU-specific open items are the wiring and the chance per flash. This file remains the single source of truth through **V3.31**, the current release.*
