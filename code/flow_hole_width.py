@@ -10,9 +10,11 @@ Steps
      that end where we end are our hole; width = diameter of a sphere of the same volume.
   2. One common centre for all lines inside 150 Mpc/h: best position, and the share of the flow it explains.
   3. The same on 200 random universes without any giant core (linear theory, Eisenstein & Hu 1998 spectrum, sigma8 = 0.811),
-     faded with distance like the real map, with the map's published error added.
+     faded with distance like the real map. The map's published error is added for the two flow tests only; the hole
+     widths are compared without it, because an even drift over the whole box leaves no trace in phi.
   4. If space closes on itself: the full circle allowed by the measured flatness.
-Limits: the map is sound to ~200 Mpc/h only; its box is periodic, so it cannot show a pull from outside the box.
+Limits: strong smoothing (from 45 or 60 Mpc/h up) makes the hole jump to 3,700-5,400 Mly, but over 90% of it then lies where the map
+is weak, so those widths are not a measurement. The map is sound to ~200 Mpc/h only; its box is periodic, so it cannot show a pull from outside the box.
 """
 import itertools
 import pathlib
@@ -137,7 +139,7 @@ if __name__ == "__main__":
         v = np.load(repo / "2_CF4_streamlines" / f"{k}_new_64-z008_velocity.npy").astype(float) * F
         bulk = np.linalg.norm(v[:, R < 150].mean(1))
         print(f"{k}: curl share {curl_share(v):.3f}; bulk flow inside 150 Mpc/h {bulk:.0f} km/s (published {published[k][1]})")
-        for sm in (0, 15, 30):
+        for sm in (0, 15, 30, 45, 60, 80):
             end, w, far = our_hole(v, sm)
             print(f"   smoothing {sm:2d}: our hole ends at {np.round(end).astype(int)}, width {w:.0f} Mpc/h = {w*MLY:.0f} Mly, "
                   f"{100*far:.0f}% of it lies beyond 200 Mpc/h")
