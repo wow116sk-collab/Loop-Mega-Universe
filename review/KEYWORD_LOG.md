@@ -321,7 +321,7 @@
 |---|---|---|---|
 | Our near hole, Laniakea (หลุมใกล้) | All places that drain where we drain: ~700 million ly wide on average, as a ball of the same volume; a flat slice through our place shows only ~440 by 330. Same volume as the published one, which checks the method | computed here; Dupuy & Courtois 2023 | [Fact-eq] |
 | Our larger hole, Shapley (หลุมใหญ่) | ~1,500–1,600 million ly wide on the zoomed-out map; 1,100–1,900 with other maps and mild smoothing, about a third of it where the map is weak. Strong smoothing makes it jump to 3,700–5,400, but over 90% of that lies where the map is weak, so it is no measurement | computed here; Valade 2024 | [Fact-eq], rough |
-| We sit near the rim (เราอยู่เกือบริมหลุม) | On both outlines our place is close to the edge, not near the bottom | computed here | [Fact-eq] |
+| We sit near the rim (เราอยู่เกือบริมหลุม) | On both outlines our place is close to the edge, not near the bottom. An ordinary place all the same: about half of the places within ~930 million ly of us sit as near a rim (topic 45) | computed here | [Fact-eq] |
 | No single centre (ไม่ลู่เข้าจุดเดียว) | The best single centre explains only 36–39% of the flow within ~700 million ly, and two versions of the same data put it 560 million ly away or at no definite distance | computed here | [Fact-eq] |
 | Test without a giant core (จักรวาลจำลองที่ไม่มีแกนยักษ์) | Of 200 random universes with no such core, 35% have a hole at least as wide as ours and 16–20% a flow at least as strong (the map's error is counted for the flow, not for the hole width). So the flow does not call for a giant core, and does not rule one out | computed here | [Model] |
 | The map's own blind side (จุดบอดของแผนที่) | The map is sound to ~900 million ly and its box repeats itself, so a pull from outside cannot show up in it | Courtois 2023 | [Fact] |
@@ -638,6 +638,243 @@
 
 ---
 
+## 41. Two words instead of one: the medium and the shape — ตัวกลาง กับ รูปทรง คนละคำ
+
+**Author's line:** is it not confusing to use the word spacetime alone? [Author] as a question, sent with another AI's reply that proposes "Spacefield collapses, so Spacetime stretches". Answer at filing: yes, two words are needed, but LMU already has the second one: *substrate* (q), axiom 1, with the dark-energy field A kept apart from both (notation table and Part III). A new word would cover q and A together, which Part III forbids. Two claims of the pasted reply do not hold: that matter forming is what drives the stretching, and that the collapse of the field is what stretches space. The author's own line the same day, "the spacefield collapses, spacetime stretches (more slowly)", does hold with its bracket, if the field is A: as A falls, the stretching goes on and slows down. It is what LMU already says of the thawing A. Wording advised: a pile *collapses*, a field *falls*, spacetime *stretches or bends*. Not changed in the main document. Script: `two_words_check.py`, not filed on GitHub.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Spacetime (ระยะทางกับเวลา) | The shape: distances and clocks. It bends, ripples, stretches, closes into holes | Einstein 1915† | [Fact] |
+| Substrate, q (ตัวกลาง) | What empty space is made of, in LMU's reading. It cancels the huge energy of the vacuum | Volovik; Klinkhamer & Volovik; choice as axiom: LMU | [Hypo] |
+| Field A (สนามพลังงานมืด) | Dark energy, a separate thing from q. It sets how the stretching changes late | quintessence: Wetterich 1988†, Ratra & Peebles 1988† | [Hypo] |
+| A field stretches space while it holds, not while it falls (สนามค้างอยู่ถึงจะยืด) | Kept still, its weight is −2 and it pushes; once a third of its energy is in motion the push is gone. So collapse of the field is what *ends* the stretching | standard field theory; numbers computed here | [Fact-eq] |
+| Dark energy does not follow matter (พลังงานมืดไม่ได้ตามสสาร) | Since redshift 1 matter has thinned 8 times; dark energy by then was 98–99% of today's. If it kept step with matter, the expansion would be slowing today (+0.50 against −0.53) | computed here; DESI DR2 2025; DES-Dovekie 2026 | [Fact-eq] |
+| Half a sentence left out (ยกมาครึ่งประโยค) | The pasted reply quotes "matter perturbs the equilibrium"; the same sentence goes on "it does not push" | V3.32, Part III | [Fact] |
+
+---
+
+## 42. Every vibration is already a writing — ทุกการสั่นของโมเลกุลคือการเขียนไปแล้ว
+
+**Author's line:** the quantum state of a large object is like motion capture: its small parts select the answer and leave the value of that moment on the line of time. And, the same morning: this is only a simple way to explain the quantum principle for large objects; every vibration of a molecule is a writing already done. [Author], the motion-capture picture (no earlier user found in a limited search); a track made of many small events: Mott 1929; large things being read all the time by what surrounds them: Zeh 1970‡, Joos & Zeh 1985‡; copies: Zurek → [Hybrid]. Holds for everyday objects, where a vibration is passed on fast: after about 8 swings in water, which is unusually quick, and typically after tens to hundreds elsewhere (corrected 2026-12-18, error 22). Precision: the writing is the *passing on*, not the vibration itself. It also says why laboratories need vacuum and cold to keep a large thing in two states. Fits CoE §4.13(b): to each molecule its neighbours are the surroundings; for the place of the whole object the news must leave the object. A research report of the same day said that topic 28's line, "no need to look for a quantum state of large objects", clashes with measurement; it does not, since "not needed" is not "impossible". Script: `code/vibration_as_record_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Passed on quickly (สั่นแป๊บเดียวก็ส่งต่อแล้ว) | In water the swing of an O–H bond reaches a neighbour in ~80 fs, about 8 swings, and has left the bond after ~190 fs, about 19. Water is a fast case; in liquids and solids generally a few picoseconds is typical, i.e. ~30 to ~500 swings | Woutersen & Bakker 1999; Kraemer 2008; arXiv:2201.01655; swings computed here | [Fact]; swings [Fact-eq] |
+| A vibration that is not yet a writing (สั่นแต่ยังไม่ได้เขียน) | C60 at 900 K, 174 ways of vibrating, makes ~2×10¹³–2×10¹⁴ swings on its whole 2.4 m flight through vacuum and still takes several paths at once | Arndt 1999; length: Nairz, Arndt & Zeilinger 2003; swings computed here | [Fact]; swings [Fact-eq] |
+| A writing too coarse to read (เขียนแล้วแต่หยาบเกิน) | On that flight it gives off only 1–2 photons, ~10 µm long, longer than the distance between the paths, so they hardly tell which path it took | Brukner & Zeilinger, quant-ph/0201026 | [Fact-eq] |
+| A writing that counts (เขียนจริง) | Heated to up to 3,000 K, C70 sends out shorter light and loses its wave behaviour step by step, as calculated. The authors expect this for all large bodies | Hackermüller, Hornberger, Brezger, Zeilinger & Arndt 2004 | [Fact]; all large bodies: their inference |
+| One vibration, two ways at once (สั่นสองจังหวะพร้อมกัน) | A crystal resonator with 16 µg in motion was put in two opposite swings at the same time: a vibration of ~10¹⁷ atoms not yet written | Bild 2023‡ | [Fact] |
+
+---
+
+## 43. The oldest stars in the news: alone or in company? — ดาวเก่าแก่ที่เพิ่งเจอ อยู่โดดๆ หรือมีกลุ่ม
+
+**Author's line:** they found very old stars; do they travel the way most stars do, and do they sit in a group of galaxies or alone? [Author] as a question. Answer at filing: neither is alone, and neither shows a direction of its own that would point beyond its neighbours.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Hebe | Clump of stars ~440 million years after the Big Bang, helium glow and no metals, ~3 kpc on the sky from the galaxy GN-z11. Comes toward us at 390–450 km/s relative to it; whether it is bound is undecided (escape speed ~460) | Maiolino 2026; Übler 2026 | [Fact]; first-generation stars only: [Hypo], a mix with second-generation stars also fits |
+| Company of GN-z11 | Nine more candidate galaxies around it, by colour only; possibly the core of a cluster in the making | Tacchella 2023; Scholtz 2024 | [Hypo], candidates |
+| SDSS J0715-7334 | Single star, lowest metal content known, ~85,000 ly away, probably second generation. Preferred orbit: around the Large Magellanic Cloud, whose own path stands 82° to our disc | Ji 2026; tilt computed here | [Model] orbit; tilt [Fact-eq] |
+
+---
+
+## 44. One flush hole or many, and what share is the main direction — ชักโครกรูเดียวหรือหลายรู ทิศหลักกี่เปอร์เซ็นต์
+
+**Author's line:** I mean the direction of motion from the collapse of spacetime: does it all go down together, or does something shoot the other way, like a toilet with several holes? And what share of the whole system is the main direction? [Author]; holes as basins: Tully 2014, Dupuy & Courtois 2023, Valade 2024 → [Hybrid]. Holds: several holes. Answer on the share: large near us, next to nothing for everything we can see. Script: `code/main_direction_share.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Several holes (หลายรู) | Within ~700 million ly the map drains into 7–12 holes. The largest takes 24–29% of the space, or 44–50% when small holes are blurred together; ours is 9–24%, or part of that largest one | computed here on Cosmicflows-4, two versions | [Fact-eq], depends on zoom |
+| Same slope, different holes (ลาดไปทางเดียว แต่ลงคนละรู) | In the same ball 82–92% of the space flows into the same half of the sky (chance 50%), 41–58% within 45° (chance 15%), only 2–3% nearly opposite. The common drift is ~290–320 km/s, 10–25° from Shapley, and carries 18–39% of the flow energy; the rest is local | computed here | [Fact-eq] |
+| Main direction of everything we see (ทิศหลักของทั้งหมดที่เห็น) | The share of flow energy in one common drift should shrink with size: ~10% at 0.7 billion ly, 1.4% at 2.4, 0.4% at 5, 0.005% for the whole observable universe | linear theory, computed here | [Model] |
+| Our hole among all (รูของเราเทียบทั้งหมด) | The observable universe has room for ~240,000 (Sloan Great Wall size) to ~1.8 million (Laniakea size) such holes; ours is ~0.00005% of it | volumes: Dupuy & Courtois 2023, Valade 2024; computed here | [Fact-eq], round numbers |
+| Nothing pushes the other way but expansion (ที่สวนมีแค่การขยายตัว) | Around voids the flow spreads because pull is missing there. At ~700 million ly expansion runs at ~15,000 km/s, the common drift at 315–395, i.e. 2–3%. Even the strongest gathering on the map is only 25–52% of the expansion; only groups and clusters, too small for the map, have really stopped | Watkins 2023; CF4++ value quoted in arXiv:2608.14265; computed here | [Fact-eq] |
+
+---
+
+## 45. Can something from another universe slip into ours? — ของจากจักรวาลอื่นหลุดเข้ามาได้ไหม
+
+**Author's line:** there is surely a giant hole out of sight, because we sit near the rim; I am looking for whether things from another universe could slip in. [Author]; matter swapping between neighbouring sheets of space: Sarrazin & Petit; traces of an earlier universe in ours: Penrose → [Hybrid]. Answer at filing: "surely" does not follow from the rim, so the giant hole stays [Hypo], neither shown nor excluded. Of the ways in, only the one at birth fits LMU as it stands. Another universe running into ours is already closed in V3.32, Part VIII, nucleation-route (i), and LOG item 18, A. Script: `code/sun_path_and_rim.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| The rim is nothing special (อยู่ริมเป็นเรื่องธรรมดา) | We are ~100–115 million ly from the rim of our own hole, and 46–53% of the places within ~930 million ly of us, the part where the map is sound, are at least as near to one (corrected 2026-12-21, error 24). In any ball half of the space lies in the outer 21% of the radius. The rim belongs to Laniakea or Shapley, both in plain sight | computed here on Cosmicflows-4 | [Fact-eq] |
+| Way in 1: across space (ทางอวกาศ) | With dark energy as it is, light sent today from beyond ~16.7 billion ly never arrives, so nothing that leaves a place out of sight now can reach us. Old light already on its way is another matter: with it we shall in the end see out to ~46 + 16.7 = ~63 billion ly, so a very shallow core (below ~7×10⁻⁵) could still come into view, as it was near the start (corrected 2026-12-21, error 25). How far off it must be depends on that depth where we stand: at least ~7.7 trillion ly if black-hole-like, ~770 billion at a hundredth, ~240 billion at a thousandth, ~77 billion at a ten-thousandth; shallower than ~3.5×10⁻⁵ it could lie just out of sight (topic 16; corrected 2026-12-21, error 24). If dark energy fades, as in LMU, light from a core 240 billion ly off could come after ~2 to 4 trillion years | computed here, Planck 2018 values | [Fact-eq]; fading case [Model] |
+| Collision marks (รอยชน) | Another universe touching ours would leave discs on the first light. Searched for, none needed: fewer than 1.6 on the whole sky (68%) | Feeney, Johnson, Mortlock & Peiris 2011 | [Fact] |
+| Way in 2: across a 4th dimension (ทางมิติที่ 4) | The only version tested in a laboratory: neutrons that leave our sheet and come back through a wall. None seen; less than 3.1 in 10¹¹ per collision. Would need LMU's parked 4th spatial dimension (LOG item 18, C) and a neighbour close by | idea: Sarrazin & Petit; MURMUR 2021; STEREO, Almazán 2022 | [Fact] limit; [Hypo] idea |
+| Way in 3: at birth (ทางตอนเกิด) | What older universes left in U0 becomes the fuel of a new one, so ours may hold it already, as radiation and not as objects. Penrose's team claims warm spots of this kind in the first light (Hawking points); a re-check by others does not confirm them† | An, Meissner, Nurowski & Penrose 2018; Jow & Scott 2020† | [Hypo]; claim disputed |
+| Falling into a newborn from U0 (ตกตามเข้ามาทีหลัง) | Seen from U0 the newborn is a hole 1.2×10⁻²⁹ m in radius that lasts 5×10⁻²³ s (topic 40). In that time it can catch light from only ~5×10⁻⁷¹ m³, so practically nothing follows it in | computed here | [Fact-eq] on that model |
+
+---
+
+## 46. Does the Sun wind like a spring along the arm? — ดวงอาทิตย์วิ่งเป็นเกลียวสปริงตามแขนไหม
+
+**Author's line:** the Solar System runs as a wave round the Milky Way; does it really also wind in a spring-like spiral along the arm? [Author] as a question. Answer at filing: two waves, yes; a spring, no; along the arm, no. The real spring is Earth's path round the moving Sun. Script and figure: `code/sun_path_and_rim.py`; `sun_path.png` was sent in the chat, not filed.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Two waves out of step (คลื่นสองลูกคนละจังหวะ) | In-out ±1,770 ly every 163 Myr, up-down ±350 ly every 89 Myr, one lap 228 Myr. A spring needs both at the same pace; end-on the Sun fills a flat band and turns each way half of the time | computed here; McMillan 2017 model, Schönrich 2010 | [Fact-eq] on a smooth model |
+| Around the centre, not around the arm (วนรอบใจกลาง ไม่ใช่รอบแขน) | Arms are crowding patterns that stars pass through or keep pace with (topic 8); the Sun may never cross the main arms at all | Barros 2021, disputed | [Hypo] |
+| The arm itself waves (ตัวแขนเองก็เป็นคลื่น) | The Radcliffe Wave, a ~9,000 ly chain of gas clouds in the arm next to us, swings through the disc; the Solar System crossed it ~18–11 Myr ago, closest ~15–12 Myr ago | Konietzka 2024; Maconi 2025 | [Fact] |
+| Where the spring is real (สปริงตัวจริง) | Earth circles the Sun while the Sun moves 52 Earth-Sun distances a year, 29° off the axis of Earth's orbit: a very stretched, slanted spring. The planets are not dragged behind; half of the time they are ahead | computed here | [Fact-eq] |
+
+---
+
+## 47. What pushes the Sun outward? — แรงถีบออกมาจากไหน
+
+**Author's line:** it is really a squashed spring, wider sideways because that lies along the turning, with the pull from the core. But where does the push outward come from? If it were a throw, the Sun should have flown off; if the centre pulls harder at times, then the centre can adjust its gravity. [Author] as a question. "Squashed spring" is a fair picture, with the two swings at different paces (topic 46). Answer at filing: no push and no change at the centre; a steady pull is enough. Script: `code/pull_throw_check.py`; `pull_throw.png` was sent in the chat, not filed.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| The throw fades faster than the pull (แรงเหวี่ยงจางเร็วกว่าแรงดึง) | Sideways speed times distance stays constant. Near end, 26,500 ly: 248 km/s where a circle needs 233, throw 120 against pull 106, so out it goes. Far end, 30,050 ly: 219 against 233, throw 82 against pull 94, so it falls back. Balance at ~28,200 ly | Kepler 1609†; Newton 1687†; epicycle: Lindblad†; computed here, McMillan 2017 model | [Fact-eq] |
+| Steady centre (ใจกลางไม่ได้ปรับแรง) | The model's pull never changes and the Sun swings all the same. If the centre pulsed, stars at one distance would move in and out together; stars started here with different kicks run out of step | computed here | [Fact-eq] |
+| The core is not what holds us (แกนไม่ใช่ตัวดึงหลัก) | The central black hole gives ~0.004% of the pull at our place; the rest is all the matter inside our orbit, dark matter included | computed here | [Fact-eq] |
+| Why wider than high (ทำไมกว้างกว่าสูง) | 5.1 times = 2.7 times more speed in-out (20 against 7.5 km/s) × 1.9 times softer return; up-down it is the disc that pulls back, and it is stiffer | computed here | [Fact-eq] |
+| Who gave the kick (ใครเตะ) | Older stars near us move about more than young ones: passing arms, gas clouds and the bar stir them over time. Which of them stirred the Sun is not known | Seabroke & Gilmore 2007; De Simone, Wu & Tremaine 2004 | [Fact] trend; [Model] cause |
+| Starting needs a kick, going on does not (เริ่มต้องมีตัวกวน แต่แกว่งต่อเองได้) | The author's summary, 2026-12-21: the Solar System does not swing by itself, something must have stirred it. Holds for the start, or it was born with an offset. After that nothing slows it, so it swings on under a steady pull | [Author] line; Newton 1687† | [Fact-eq] |
+| A stirrer from outside the Galaxy (ตัวกวนจากนอกกาแล็กซี) | Six million stars show that the disc was disturbed 300–900 Myr ago, about when the Sagittarius dwarf galaxy last came close. Its present mass looks too small to do it alone, so the cause is still argued. No sign that anything outside our universe is needed | Antoja 2018; against a single cause: review arXiv:2412.12252 | [Fact] disturbance; [Model] cause |
+| What does vary (ส่วนที่ไม่คงที่จริง) | The turning bar makes the pull uneven, a small ripple at our distance; it is a turning shape and not a changing strength of gravity | bar: topic 2 | [Model] |
+
+---
+
+## 48. The wind tube: old motion plus the Galaxy's pull — ท่อลมจับฉลาก แรงเดิมบวกแรงกาแล็กซี
+
+**Author's line:** when it was made it was running one way, straight or already in a spiral; once inside the Galaxy its old motion joined the Galaxy's force, and it goes round as we know. Like the spinning wind tube of a lucky draw: shoot something light straight in and it winds round with the wind. [Author], the wind-tube picture; own motion plus pull makes an orbit: Newton 1687†; infalling gas that rubs, cools and settles into a turning disc: White & Rees 1978†, Fall & Efstathiou 1980† → [Hybrid]. Holds: own motion plus pull. The author's follow-up the same day: it is the gas that he means; floating gas goes round and round, begins to stick together, becomes a body, the Solar System, and still keeps the motion that it had as gas. That holds, and it is the nebular hypothesis (Kant 1755†, Laplace 1796†). Two precisions: gravity does the gathering, not the turning; and the atoms were there already, so what forms is bodies and not new matter (topic 25). What does not hold is only the other reading, a finished Sun coming in from outside.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Own motion plus pull (แรงเดิมบวกแรงดึง) | Left alone a thing runs straight; the pull bends it into an orbit. Whatever is left over from a perfect circle becomes the swing of topic 47 | Newton 1687† | [Fact] |
+| The tube works on gas (ท่อลมใช้กับก๊าซ) | Gas clouds bump, lose energy and are carried into the common turn; stars have nothing to rub against, so no wind carries them (topic 15) | White & Rees 1978†; Fall & Efstathiou 1980† | [Model], standard |
+| The Sun did not fall in (ดวงอาทิตย์ไม่ได้ตกเข้ามา) | Something falling from very far passes here at close to the escape speed, ~600 km/s in the model used, with no way to brake; the Sun does 246 on a path only 6% off a circle and 1.2% off the disc. Stars that did come from outside run on long, tilted paths | topics 43, 46 and 47 | [Fact-eq] |
+| Kept from the gas, twice (ของเดิมที่ติดมาสองชั้น) | The travel round the Galaxy, and the cloud's own turning: all eight planets go round the same way in nearly one plane, and the Sun spins that way too. The two do not line up: the planets' plane stands ~60° to the Galaxy's disc | standard astronomy†; angle: topic 46 | [Fact] |
+| Turning flattens, gravity gathers (หมุนทำให้แบน แรงโน้มถ่วงทำให้เกาะ) | A cloud falls together where its own gravity beats its heat; turning holds it back sideways, so it ends as a disc. Such discs are seen around young stars, e.g. HL Tau | Jeans 1902†; ALMA 2015† | [Fact] |
+| Offset at birth (เบี้ยวตอนเกิด) | Star-forming clouds move about 3–5 times less than old stars do, so birth gives a small swing. Whether the Sun's 20 km/s needed stirring later as well is not settled | Seabroke & Gilmore 2007 | [Fact] clouds; [Hypo] for the Sun |
+| Closed by the author: no separate kick (ปิดเรื่องตัวเตะ) | 2026-12-21: the kick is done with; the Sun simply runs on along the line of the gas from before the Solar System was made. No measurement speaks against it, and later stirring is itself only [Hypo] for the Sun | [Author] decision | [Hypo], allowed |
+| A quiet orbit (วงโคจรเรียบกว่าดาวอื่น) | The Sun's orbit is rounder than those of 93% of Sun-like stars within 40 pc, so it has been stirred little. Speaks for the row above | Robles 2008 | [Fact]; reading [Fact-eq] |
+| Same way round, perhaps another lane (ทางเดิม แต่อาจเปลี่ยนเลน) | From its metal content the Sun was probably born nearer the centre: 7.08 ± 0.24 kpc (~23,000 ly) in one study, 4.5 ± 0.4 kpc (~15,000 ly) in another, against a middle distance of ~28,200 ly now. If so, it drifted outward and is not on the gas's exact track | A&A 696, A205 (2025); Lu 2024 | [Model], the two disagree |
+
+---
+
+## 49. Do the arms lag, slip off the rim and scatter? — แขนวิ่งไม่ทันใจกลาง แล้วจะหลุดขอบไหม
+
+**Author's line:** so the Milky Way's arms cannot keep up with the centre; then one day they must slip off the rim and scatter, unless Andromeda merges with us and pulls them back or gathers them up. [Author]. Holds: the outside does fall behind, in laps. Does not follow: lagging is not loosening. Turned round: the merger is what would scatter the disc. Holds in the very far end: galaxies do come apart (topic 25).
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Behind in laps, not in speed (ช้ากว่าเป็นรอบ ไม่ใช่ความเร็ว) | Speed is nearly the same all over the disc, ~220–230 km/s, but the way round is longer outside: a lap takes ~85 Myr at 10,000 ly, 228 at the Sun, ~435 at 50,000 ly | Eilers 2019 for the outer part; ~220 km/s taken at 10,000 ly; computed here | [Fact-eq], rounded |
+| Arms are not fixed strands (แขนไม่ใช่เส้นที่ติดกัน) | Real strands would wind up by ~9 more turns every billion years and vanish. That they have not is why arms are taken as crowding patterns | winding problem: Lindblad†; Lin & Shu 1964; turns computed here | [Fact-eq]; origin of arms [Model] |
+| Lagging is what holding looks like (ช้ากว่าคือยังถูกยึดอยู่) | Neptune takes 165 years a lap against Earth's one and has not left. To leave from here takes ~600 km/s in the model used; the Sun does 246. Too slow falls inward, not off the rim (topic 47) | Kepler 1619†; topic 47 | [Fact-eq] |
+| Andromeda scatters rather than gathers (แอนโดรเมดาทำให้กระจาย) | A merged pair would look like an elliptical galaxy, with no disc and no arms; the Sun ends farther out in ~85% of runs, beyond 50 kpc in ~10%. Whether they merge: ~50% to ~90% within 10 billion years (topic 15) | van der Marel 2012; Cox & Loeb 2008; Sawala 2025; Wu 2026 | [Model] |
+
+---
+
+## 50. Old galaxies: do the arms wrap up, fall in, or dissolve? — กาแล็กซีแก่ รวบแขน ไหลเข้ากลาง หรือปลายสลาย
+
+**Author's line:** do other galaxies normally turn in toward the middle; do the very old ones gather up their arms, or do the tips dissolve? [Author] as a question. Answer at filing: dissolving is the main road, and it takes the whole arm, not only the tip. Wrapping up may happen slowly, disputed. Stars do not turn in; gas does a little, both ways.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Arms fade when the gas is gone (ก๊าซหมด แขนก็จาง) | No cold gas, no new bright stars; the bright arms die out and a smooth disc with a bulge is left, a lenticular galaxy (S0). Eight of ten S0 discs studied still turn like spirals. In-between cases, "passive spirals", are seen | Rizzo 2018; Bekki 2002; Moran 2006 | [Fact] S0s and passive spirals; [Model] road between them |
+| Gas decides, not age (ก๊าซเป็นตัวตัดสิน ไม่ใช่อายุ) | An old galaxy that keeps its gas keeps its arms, as ours does; one that loses it early fades early, often inside a cluster, where the outer gas is stripped first | standard; stripping: Gunn & Gott 1972† | [Fact] |
+| Do arms tighten? (รวบแขนจริงไหม) | 159 spirals over 11 billion years: the arm angle closes by ~0.5° per billion years. A later JWST study finds hardly any change | Chugunov 2025; Reshetnikov 2023. Against: arXiv:2606.11315 (2026) | [Hypo], disputed |
+| In toward the middle (ไหลเข้ากลาง) | In 54 spirals the gas drifts only a few km/s, in some inward and in some outward, inward slightly more often. Stars keep their distance, see topic 47 | Di Teodoro & Peek 2021 | [Fact] |
+| The other end: elliptical (อีกปลายทางหนึ่ง) | Large mergers wipe out disc and arms at once (topic 49) | van der Marel 2012 | [Model] |
+
+---
+
+## 51. Which comes first: stars, black hole or galaxy? — ลำดับการเกิด ดาว หลุมดำ กาแล็กซี
+
+**Author's line:** counting from birth, a galaxy begins with a lot of gas coming together; stars form, on to the Sun, on to giant suns, on to a black hole, and only then does it begin to take shape as a galaxy? [Author] as a question. Black hole first and galaxy after is already LMU's own reading of the step L4 → L3 (V3.4, section 3.6, [Hypothesis]). Holds: gas first. Possible in some cases: the hole before the galaxy. Order to change: giant stars come first and the Sun very late; the Sun never becomes a black hole; and it is not the hole that gathers the galaxy.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Usual order (ลำดับทั่วไป) | Dark matter lumps, gas falls in, first stars (many of them giants), then small galaxies that merge and grow, the central hole growing alongside | White & Rees 1978†; standard | [Model] |
+| The Sun came late (ดวงอาทิตย์มาทีหลังมาก) | 13.8 − 4.6 = ~9.2 billion years after the Big Bang, inside a galaxy long since built | standard ages† | [Fact-eq] |
+| The Sun will not become a hole (อาทิตย์ไม่เป็นหลุมดำ) | It swells to a red giant and ends as a white dwarf. A black hole takes a star of roughly 20 Suns or more | standard stellar theory† | [Fact] for the Sun; limit [Model] |
+| A hole before its galaxy (หลุมดำที่มาก่อนกาแล็กซี) | QSO1, 700 million years after the Big Bang: 40–50 million Suns, at least twice as heavy as all its stars. The team reads it as a hole that started heavy, without a star stage | Juodžbalis 2025; Maiolino; already cited in V3.4, section 3.6 | [Fact] mass; origin [Hypo] |
+| A galaxy without a hole (กาแล็กซีที่ไม่มีหลุมดำ) | M33 has no central hole that can be measured, so a hole is not needed to make a galaxy. At our place Sgr A* gives ~0.004% of the pull (topic 47) | V3.32 ladder table; topic 47 | [Fact] |
+
+---
+
+## 52. Gas straight to a core black hole, then a galaxy — ก๊าซยุบตรงเป็นหลุมดำแกน แล้วค่อยเป็นกาแล็กซี
+
+**Author's line:** so there is enough gas or energy, pressed until spacetime collapses; it gathers up to the Schwarzschild limit, the core black hole forms, then it churns up the gas around it, which builds itself step by step into a galaxy. [Author] as arrived at; gas collapsing straight into a hole: Loeb & Rasio 1994, Bromm & Loeb 2003; the early hole helping its galaxy to form stars: Silk, Begelman, Norman, Nusser & Wyse 2024 → [Hybrid]. Holds as one possible road, not shown to be the road of every galaxy. Two precisions: the gas pulls itself in and must stay hot, or it breaks up into stars; and the turning comes from the gas, not from the hole.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Direct collapse (ยุบตรง) | A clean gas cloud that cannot cool does not split into stars and falls into one body, 10⁴–10⁶ Suns. The conditions are thought to be rare | Loeb & Rasio 1994; Bromm & Loeb 2003 | [Model] |
+| How small is the limit (ขีด Schwarzschild เล็กแค่ไหน) | 100,000 Suns must fit within ~295,000 km, less than the way to the Moon; 50 million Suns within about one Earth-Sun distance (r = 2GM/c², ~2.95 km per Sun) | Schwarzschild 1916†; computed here | [Fact-eq] |
+| Turning is there first, and gets in the way (หมุนอยู่ก่อน และขวางการยุบ) | The gas already turns, faster as it falls in, and that turning holds up the collapse until something carries it off | Begelman & Shlosman 2009; topic 48 | [Model], standard |
+| The hole's own reach is short (หลุมดำคุมได้แค่ใกล้ๆ) | Sgr A* rules only the inner ~6–10 ly (GM/σ², σ ~80–100 km/s) of a disc ~50,000 ly in radius. The rest is held by all the other mass, mostly dark | computed here | [Fact-eq] |
+| The hole as a starter (หลุมดำช่วยจุดดาว) | Early on its outflows may have squeezed gas clouds into stars; later they drive the gas out and stop the making | Silk 2024 | [Hypo] early part; late part widely supported |
+
+---
+
+## 53. The same method in U0, with other fuel than gas — เอาวิธีเดียวกันไปใส่ใน U0 เปลี่ยนก๊าซเป็นพลังงานอื่น
+
+**Author's line:** put this method into U0; change the gas into other energy, such as dark matter, the force of the cosmic web, Hawking radiation, photons. [Author] as the transfer; straight collapse: Loeb & Rasio 1994, Bromm & Loeb 2003; halo of self-interacting dark matter closing into a hole: Balberg & Shapiro 2002; web: Zel'dovich 1970† → [Hybrid], [Hypo] as a whole. Holds up to the core black hole: the four take different parts, bowl, paths and fuel. Stops there: from that hole to a new universe is the closed route "pile, collapse, new universe" (V3.31 dead-end C4; LOG item 18, A), and the author himself has the hole just wait as a lump (topic 34). So in U0 the method makes *lighters*, not universes; the flash of topic 26 is still needed. Script: `code/u0_fuel_swap_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Dark matter = the bowl (สสารมืดเป็นชาม) | It gathers and holds, but the ordinary kind cannot lose heat and so never closes into a hole by itself. A kind that rubs against itself could | Lynden-Bell 1967; Balberg & Shapiro 2002 | [Model]; rubbing kind [Hypo] |
+| Cosmic web = the paths (ใยเป็นเส้นทาง ไม่ใช่พลังงาน) | The web is the trail that gravity leaves, not a force or a fuel of its own (topic 20). Counting it as energy would count the dark matter twice. Leftover matter in U0 should gather along such threads too | Zel'dovich 1970† | [Fact] for our web; U0 [Hypo] |
+| Hawking radiation and photons = the fuel (รังสีฮอว์กิงกับโฟตอนเป็นเชื้อ) | Largely one thing: a cold hole gives off mostly photons, some gravitons. Light weighs double per unit of energy and has nothing to split into, so it meets the "must not break up" rule by itself | Page 1976†; topic 39 | [Fact-eq] on Hawking's theory |
+| Light has to be thick, or the patch enormous (แสงต้องหนา ไม่งั้นต้องกองใหญ่มหาศาล) | To feed a hole of 100 billion Suns the light around it must be ~10¹⁰² times denser than the average U0 allows (≤ 10⁻²⁰⁷ kg/m³). As thin as that, it closes by itself only in a patch ~4×10⁴⁹ ly in radius | computed here, order of magnitude | [Fact-eq] |
+| Too big a core locks the fuel away (แกนใหญ่เกินไปขังเชื้อ) | That patch makes one hole of ~10⁶² Suns, gone only after ~4×10²⁵³ years, with one last flash | computed here | [Fact-eq] on Hawking's theory |
+| The opposite wish from a galaxy (กลับด้านกับกาแล็กซี) | A core hole in a galaxy needs gas that does not break up. U0 does better if the pile does: 100 billion Suns as holes of ten give 10 billion tries, the first after ~2×10⁷⁰ years. That speaks for piles with leftover matter in them, since light does not split | computed here; topic 34 | [Fact-eq]; equal chance per flash [Hypo] |
+| The parallel that fits best (คู่ที่เทียบกันได้ดีที่สุด) | In a galaxy the hole's outflow may light stars (Silk 2024, topic 52); in U0 the hole's last flash may light a universe. Outflow squeezes gas, though, and light passes through light, so the mechanism is not the same | Silk 2024; topic 26 | [Hypo] |
+
+---
+
+## 54. Adding up what the holes give back, without waiting for the flash — บวกพลังงานที่หลุมดำคายไปเรื่อยๆ ไม่ต้องรอแฟลช
+
+**Author's line:** really there is no need to wait for the flash; take the energy that breaks out of a black hole as one value and keep adding until there is enough to collapse, and then it is born. And: heat comes when there is motion and rubbing. [Author]. Holds: there is far more than enough energy, and a collapse does heat matter by rubbing. Does not hold: enough *amount* is not enough *packing*. The bigger the pile, the thinner it is when it closes, so it becomes a big cold black hole. Runs into the closed route "pile, collapse, new universe" (V3.31 dead-end C4; LOG item 18, A). A road without the flash does exist in print, inside the hole and not outside: last row, parked. Script: `code/u0_add_up_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| The amount is no problem (ปริมาณเหลือเฟือ) | One hole of 100 billion Suns holds 2×10⁴³ times the ~8.2 g that a new universe needs | computed here; seed: topic 24 | [Fact-eq] |
+| The packing is (ความแน่นไม่พอ) | Density at closing falls as 1/M². The seed closes at ~10⁸⁴ kg/m³. Ten Suns close at 2×10¹⁷, 6×10⁶⁶ times short; 100 billion Suns at 2×10⁻³, 6×10⁸⁶ times short; all matter in sight at 7×10⁻²⁹, 10¹¹² times short. So adding more makes it worse | Schwarzschild 1916†; computed here | [Fact-eq] |
+| How hot such a pile gets (ร้อนได้แค่ไหน) | If all of it turned into heat at that moment: the seed ~10²⁹ K, ten Suns 2×10¹² K, 100 billion Suns 2×10⁷ K, all matter in sight ~10 K | computed here | [Fact-eq] as an upper bound |
+| Heat from rubbing (ความร้อนจากการเสียดสี) | True for gas: falling gas collides and heats up. Light passes through light almost without touching, and dark matter hardly collides, so a pile of these two does not heat that way | Rees & Ostriker 1977† for gas; self-interaction limits: Bullet Cluster, Markevitch 2004† | [Fact] |
+| The waves are too long to pack (คลื่นยาวเกินจะอัด) | Light from a 100-billion-Sun hole is at 6×10⁻¹⁹ K, one wave 0.5–0.9 ly long depending on how the peak is counted; the seed is 1.2×10⁻²⁹ m in radius, ~4–7×10⁴⁴ times smaller | Hawking 1974†; computed here | [Fact-eq] on Hawking's theory |
+| Why the flash matters (แฟลชมีไว้ทำอะไร) | A hole with 8.2 g left is at 1.5×10²⁵ K. Shrinking is the only step known here that packs energy that small. It still falls short alone (topic 26) | computed here | [Fact-eq] on Hawking's theory |
+| Parked: birth inside the hole (พักไว้: เกิดข้างในหลุม) | Each hole makes a universe inside, by a bounce: Smolin 1992. The inside turns into inflation without one: Frolov, Markov & Mukhanov 1989, 1990; that fits LMU's no-bounce rule better. No flash needed. The price: the author's line that a hole in U0 just waits (topic 34) would change, holes in our own universe should have such children too, and the full return to U0 (topic 37) would need a new explanation. The author has not decided | Smolin; Frolov, Markov & Mukhanov; Blau, Guendelman & Guth 1987 | [Hypo], parked |
+
+---
+
+## 55. The sawdust pile and the black-hole ball — กองขี้เลื่อยกับลูกบอลหลุมดำ
+
+**Author's line:** it is like a pile of sawdust, and we press a black-hole ball into the middle at once, very fast. At the rim the stuff rubs against itself until it catches fire, and the fire spreads all round at once. The pressing makes a pit, so what lies in range sags along with it, but it only gets burned and does not go into the hole. [Author]; a small hole that starts a new vacuum around itself: Gregory, Moss & Withers 2014, Burda, Gregory & Moss 2015 → [Hybrid]. Holds: the hot rim, and that most of what is around is heated without falling in. Does not hold in U0's light: fire spreads only through something that still has energy stored in it, and light left by evaporation is ash (LOG item 18, B4). Holds again if a patch of U0 has stored energy: then the hole is the seed and the new state spreads *outside* it. New reading: the flash need not make the universe, only light a patch that was already waiting. Script: `code/u0_add_up_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Hot rim (ขอบที่เสียดสีจนลุก) | Gas circling a hole rubs, heats up and shines; that is what a quasar is | Lynden-Bell 1969†; Shakura & Sunyaev 1973† | [Fact] light; [Model] details |
+| Burned but not swallowed (โดนเผาแต่ไม่ตกลงไป) | Light and winds from the rim push on gas far outside and heat it. Holes swallow only a small part of the gas in their galaxy | review: Fabian 2012† | [Fact] |
+| A ball that really runs (ลูกบอลที่วิ่งจริง) | RBH-1 runs at ~950 km/s and leaves a line of shocked gas and new stars ~200,000 ly long (topic 24). It presses and lights, and what it lights is stars | van Dokkum 2023, 2025 (arXiv:2512.04166) | [Fact], one case |
+| Fire needs stored energy (ไฟต้องมีเชื้อ) | Sawdust burns because it holds energy that can still be let out. Light spread thin has nothing left to let out, so no front runs through it by itself | LOG item 18, B4 | [Fact-eq] |
+| A hole as the match (หลุมเป็นไม้ขีด) | If space itself holds stored energy, a small hole makes the change to a lower state much easier; the new state then spreads at close to the speed of light | Gregory, Moss & Withers 2014; Burda, Gregory & Moss 2015 | [Model] |
+| Only a tiny ball works (ลูกบอลต้องจิ๋ว) | About 10⁵–10⁹ Planck masses, i.e. ~2 g to ~20 kg. The paper itself adds "1 g - 10 tonnes", which does not match its own upper figure (10 tonnes are ~5×10¹¹ Planck masses). Either way the hole is in its last ten-thousandth of a second: this is the flash again, and not a big ball pressed in | Cuspinera, Gregory, Marshall & Moss, arXiv:1803.02871; lifetime computed here | [Model]; lifetime [Fact-eq] on Hawking's theory |
+| Downhill only (ลงเนินเท่านั้น) | These models go to a *lower* energy. LMU needs the start of inflation, which is high (topic 26). So the waiting patch would have to be high already | topic 26 | [Hypo], open |
+
+---
+
+## 56. Tinder: whatever broke down from the old universe — ขี้ไต้: ทุกอย่างที่ย่อยสลายมาจากจักรวาลเดิม
+
+**Author's line:** I do not know all that is in it, but it is everything that has broken down from the former universe. It may be neutrinos, since they have a charge to take hold of. Once used at the birth it is gone, and it is found in plenty again only on the way back to U0, like tinder. [Author]; neutrinos holding up a dark-energy field: Amendola, Baldi & Wetterich 2007, Wetterich 2007; heavy neutrinos used up early: Fukugita & Yanagida 1986 → [Hybrid]. Holds as a name for the leftovers as a whole. Does not hold for ordinary neutrinos: they did not run out at our birth, and they have no energy stored. Open: a heavy kind, and a field that the leftovers hold up. Script: `code/u0_add_up_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| What is left of an old universe (ของที่เหลือ) | Photons, neutrinos, electrons and positrons, ripples of spacetime, and dark matter if it never decays | Adams & Laughlin 1997; Page 1976† | [Model] |
+| The charge of a neutrino (ประจุของนิวทริโน) | No electric charge, but a weak one. It takes hold of matter only through that and through gravity, so very seldom | standard model† | [Fact] |
+| Not used up (ไม่ได้หายไปตอนเกิด) | The neutrinos of our own start should still be here, ~340 in every cubic centimetre. Their weight in the early universe is seen in the first light; they have not been caught one by one | standard cosmology†; Planck 2018 | [Fact] indirect; number [Model] |
+| A kind that does fit "used, then gone" (ชนิดที่ใช้แล้วหมดจริง) | Heavy right-handed neutrinos would decay early and leave more matter than antimatter; none are left. Small evaporating holes could make them again. Such neutrinos have not been seen | Fukugita & Yanagida 1986; from holes: Schmitz & Xu, arXiv:2311.01089 | [Hypo] |
+| Leftovers that hold up a field (ของเหลือที่ค้ำสนามไว้) | In "growing neutrino" models neutrinos tie to the dark-energy field, stop its fall and gather in lumps. Carried over to U0: lumps of leftovers could keep the field A above zero in patches, though A is zero in U0 as a whole | Amendola, Baldi & Wetterich 2007; Wetterich 2007; lumps: arXiv:0905.0715; carrying over to U0: made here | [Hypo] |
+| Far too weak as it stands (อ่อนเกินไปมาก) | That field sits at ~0.002 eV; LMU's inflation is at ~8×10²⁴ eV: 4×10²⁷ times higher, ~10¹¹⁰ times in energy density. A much stronger field would have to be held up; no published version was found in a short search | computed here, Planck 2018 values | [Fact-eq] |
+| "Everything" costs nothing (เขียนว่าทุกอย่างได้เลย) | LMU can say "all the remains of the former universe" without naming the part that burns. That is what the shared pile of topic 36 already holds | topics 36 and 37 | [Author] |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -649,6 +886,8 @@
 8. Was there a first zone? V3.31 says both: the prologue, paragraph 7, "it must have had a first round"; ledger item (H), "no global beginning". If U0 makes no zone by itself and every zone needs what older ones left, only (H) can stand. Answered by the author 2026-12-17: there was a first pile of energy, so there was a beginning, but so long ago that it cannot be found (topic 35). Paragraph 7 stands, with its reason changed (the theorem it quotes does not bind a still U0); (H) is marked as superseded in V3.32. The auditor had advised the opposite, before the author described the first pile.
 9. What was the first energy in U0, and where did it come from? A starting assumption for now. [Hypo]
 10. What makes a pile in U0 *ripe*, so that a flash can light it, without it closing into a black hole first (topic 38)? The author, 2026-12-17: conditions that bear more pressure. Narrowed in topic 39 to what turns the pressure in a pile negative, and in topic 40, with the author's own test of June, to this: does the flip inside a closed pile of ~8 g run on into inflation, and how does a zone that U0 sees as a small black hole give itself back? Turning before the horizon closes would not help, because a patch that inflates is a black hole from outside either way. [Hypo]
+11. What could keep a patch of U0 at a high energy, so that a flash only has to light it (topics 55 and 56)? U0 as a whole has A = 0. Leftovers holding up a field is one way in print, ~10¹¹⁰ times too weak as it stands. [Hypo]
+12. Is birth *inside* a hole, without the flash, a second road for LMU (topic 54, last row)? Not decided by the author. [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
@@ -672,3 +911,8 @@
 19. 2026-12-17: in chat on topic 39, told the author that nothing on file says what could turn a pile's pressure negative. His own closed-box test of 2026-06-24 had a candidate, and the project notes were not searched for it first. Corrected in topic 40.
 20. 2026-12-17: told the author that a pile whose pressure turns negative in time does not become a black hole but swells into a new universe. Two different things were joined: a body held up without a horizon, and a patch that inflates. The patch that inflates is a black hole seen from U0; LOG item 15 had this already. Corrected in topics 39 and 40, V3.32 and the edit list.
 21. 2026-12-17: told the author that negative pressure makes gravity push. It does so only below minus one third of the energy; the script had printed zero at that point. Corrected in the same places.
+22. 2026-12-18: took the 8 swings worked out for water as if they held for all everyday objects, and set C60's swings over the last half of its flight (10¹³–10¹⁴) beside the photons of the whole flight. Elsewhere it is typically ~30 to ~500 swings; over the whole flight 2×10¹³–2×10¹⁴. The verdict of topic 42 stands. Corrected in topic 42 and the script.
+23. 2026-12-21: answered a question about old stars and "the same direction" with orbits and rotation counts, while the author meant the direction of the collapse. Same slip as error 4. Topic 44 is the answer to that.
+24. 2026-12-21: in topic 45 and in chat, gave ~240 billion ly as the least distance of a giant core whatever its depth; that is the figure for a thousandth of a black hole's depth, and topic 16 had the full list. Also said "all places on the map" for a count that covers only the places within ~930 million ly. The verdict that our place near the rim is ordinary stands; the other one needed a further correction, see error 25. Corrected in topics 21 and 45 and the script.
+25. 2026-12-21: told the author that nothing from a giant core can reach us across space however deep it is. The 16.7 billion ly holds only for light sent today. Light sent long ago from places between ~46 and ~63 billion ly is still on its way and will arrive. It would show such a place as it was near the start; no object could make the trip. Corrected in topic 45.
+26. 2026-12-21: told the author in chat that holes of ~1 g to 10 tonnes can light stored energy, as arXiv:1803.02871 words it, without checking the unit against the paper's own figure. 10⁵–10⁹ Planck masses are ~2 g to ~20 kg. The verdict stands: only a hole in its last moment does it. Stated correctly in topic 55.
