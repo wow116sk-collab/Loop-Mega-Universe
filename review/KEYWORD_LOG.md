@@ -1025,6 +1025,24 @@
 
 ---
 
+## 69. One missing value behind the numbers that do not agree? — ค่าร่วมที่หายไป
+
+**Author's line:** the numbers that are left over must share one missing value, and that is why the sums come out different from what is measured; find it. [Author] as a question; a heavier electron at the first light: Hart & Chluba 2020†, Sekiguchi & Takahashi 2021; all masses ~1% higher, with lithium: Fung, Li, Liu, Luu, Qiu & Tye 2021; expansion and neutrino mass together: Cheng, Di Valentino, Anchordoqui & Chluba 2026 → [Hybrid]. Answer: one value covers most of them, the electron ~1% heavier when the first light left. It does not close the local expansion rate by itself, and lithium stays outside. Script: `code/common_value_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Electron at the first light (อิเล็กตรอนตอนแสงแรก) | x = 1.011 ± 0.005 times today's mass, from the first light and DESI alone; 2 sigma from 1, a hint. A published fit of more data has 1.008 ± 0.005 | computed here; Toda & Seto 2026 | [Fact-eq] as a fit; that it happened [Hypo] |
+| What it mends (แก้ได้) | Curvature 1.9 → 0.1 sigma; neutrino mass no longer pressed; tilt 4.3 → 2.9 sigma in one and the same data set; local expansion rate 6.2 → 3.7 | computed here; Cheng 2026; Toda & Seto 2026 | [Fact-eq] |
+| What the local rate wants (ที่อัตราขยายใกล้ตัวขอ) | 73.5 asks for x = 1.036 in flat space, and the rest gets worse by 5.5 sigma; 1.049 with a curvature of −0.007, worse by 2.5 | computed here | [Fact-eq] |
+| Middle way (ทางสายกลาง) | Everything fitted at once, curvature free: x = 1.035 to 1.041, curvature −0.004 to −0.006, local rate still 1.1 to 1.8 sigma off. Published: 1.042 ± 0.010 | computed here; Cheng 2026 | [Fact-eq] |
+| Lithium (ลิเทียม) | The electron alone cannot touch it. If all masses were up by 1.0 to 1.7% it would fit, the same 1%, but then helium (6 sigma) or deuterium (2.7 sigma) breaks; the two published sums disagree on which | Fung 2021; Meyer & Meissner 2024; computed here | [Fact-eq] |
+| Lithium burned in the stars (ดาวกินลิเทียมเอง) | A star model that starts with the amount of the hot start ends at the amount seen, so it need not be a missing value of the universe | Fields & Olive 2022; Yang 2026 | [Hypo], well supported |
+| Other single values ruled out (ค่าเดี่ยวอื่นที่ตก) | More light species: 4.26 needed, 2.99 ± 0.07 measured. Stronger gravity early: +16%, helium 10 sigma off | computed here | [Fact-eq] |
+| It must be over early (ต้องกลับเป็นปกติเร็ว) | Mass ratio of proton and electron as today to ~1 in 10⁵ when the universe was 1.5 billion years old, and to 1 in 10⁷ seven billion years ago. The push field A cannot carry it: 1,300 and 77,000 times too much left over | Bagdonaite & Ubachs 2015; Bagdonaite 2013; computed here | [Fact]; field A [Fact-eq] |
+| A clock inside the atom (นาฬิกาในอะตอม) | A heavier electron makes atoms smaller and their clocks faster by the same share. Meets the author's line of 2026-11-15 that the lowest time is the time inside the atom | reading made here | [Hypo] |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1040,6 +1058,7 @@
 12. Is birth *inside* a hole, without the flash, a second road for LMU (topic 54, last row)? Not decided by the author. [Hypo] Answered 2026-12-24: a birth passes through the inside of what U0 sees as a hole (topics 63 and 67); it is the same road.
 13. How many cold balls does a burst of heat leave? The number that LMU owes since V3.35 (topic 68). [Hypo]
 14. Is the inside of a zone, once still, the same U0? The author says yes; it cannot be checked from here. [Hypo]
+15. If the electron was ~1% heavier at the first light, what held it up and what let it go before the universe was 1.5 billion years old (topic 69)? Not the push field A. [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
