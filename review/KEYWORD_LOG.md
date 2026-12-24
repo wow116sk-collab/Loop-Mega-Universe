@@ -1060,6 +1060,22 @@
 
 ---
 
+## 71. Same principle as gravity on different stars? Heaviest at the start, local gravity later — แรงรวมก่อน แรงย่อยทีหลัง
+
+**Author's line:** is it the same principle as gravity on different stars? At the very first everything was heaped in one place, so should it not be heaviest? Once spread out, the smaller local gravities do most of the work. [Author]; braking pull of the whole: Friedmann 1922; clumps that let go of the spreading and fall together: Gunn & Gott 1972† → [Hybrid]. Holds for the pull, both halves. For the mass itself it holds only as a level start: heaviest early, but not heavier and heavier the closer to the beginning. Script: `code/whole_to_local_pull_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Weight is not mass (น้ำหนักไม่ใช่มวล) | 60 kg reads 10 on the Moon and 159 on Jupiter; the mass stays 60 | Newton 1687† | [Fact] |
+| Pull of the whole at the first light (แรงดึงรวมตอนแสงแรก) | ~2 billion times today's for the same distance. It is in the expansion formula already, so it is not the missing value | Friedmann 1922; computed here | [Fact-eq] |
+| Ceiling on the mass (เพดานของมวล) | While helium was made, minutes after the start, masses were at most 0.87% above today (2 sigma). An excess that goes on growing toward the start would be 1,500 times or more by then, so it has to be level before the first light | computed here | [Fact-eq] |
+| No mass at all before that (ก่อนหน้านั้นไม่มีมวลเลย) | Above ~160 GeV, in the first ~10⁻¹¹ s, the Higgs field is at zero and electrons and quarks have no mass of their own | D'Onofrio & Rummukainen 2016 | [Fact] as the tested theory worked out |
+| Local pull takes over (แรงย่อยขึ้นมาเป็นหลัก) | Share of matter in clumps above 10⁸ Suns: 2% at 0.5 billion years, 10% at 0.9, half at ~8, 58% today | formula: Sheth & Tormen 1999; computed here | [Fact-eq] in that model |
+| A clean handover (ส่งไม้ต่อกัน) | By 0.2 billion years, before nearly all clumps, the excess of topic 70 is down to 0.3% of itself if it falls as (1+z)^1.5 | computed here | [Fact-eq] given that law; law [Hypo] |
+| Stars do not add mass (ดาวไม่ได้เพิ่มมวล) | Near the Sun at most 3×10⁻⁵ of the depth, against 0.015 of the depth for the whole zone: ~430 times less. A neutron star and a white dwarf fall alike to two parts in a million. So the companion field has to be at rest by now | Bertotti, Iess & Tortora 2003; Voisin 2020; computed here | [Fact-eq] |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
