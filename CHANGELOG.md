@@ -7,6 +7,57 @@ the `.tex`).
 
 ---
 
+## v3.35 — 2026-12-24
+
+Covers 3.33, 3.34 and 3.35, all of the same day. 3.33 and 3.34 were working steps and are
+not deposited on their own; their entries are in the document's revision history. No
+falsifier threshold changed. Two choices of the model changed: the floor (3.33) and the
+joint between two rounds (3.34, 3.35).
+
+**3.35, the loop in formulas** (the author asked for every step to be joined to the next)
+
+- **Pages 1 to 10 are complete in themselves:** the round, twelve links in which the result
+  of one is the start of the next, a check that the round closes, a book of all other
+  formulas with owners and scripts, and a table against 33 measured things.
+- **The critical point has a number**, from the strength of the ripples in the first light:
+  9.4 g for a cold ball in one state, 8.3 g for a dying hole.
+- **New runs:** the greatest mass of the ball (0.579 in place of Kaup's 0.633 for a free
+  field); the flip (40 of 40 runs reach the plateau); the push fitted directly to DESI DR2,
+  the first light and four supernova sets (m = 0.8 H0 within 1.1 sigma of the best in all
+  five fits).
+- **Forecast inside the unchanged band of F4:** r = 0.0041 to 0.0043, n_s = 0.9618 to 0.9624.
+- **Withdrawn, the editor's errors of 3.34** (E59 to E62): that "in equals out" forbids growth
+  inside a zone; that the food of our zone is the matter that we see (wrong by 7e6 to 1e20);
+  that the whole pile has to be even; that one kind of particle gives zones of one size.
+- **Not in agreement with measurement:** the local expansion rate (7.5 sigma; 6.2 with a
+  constant push, where two measurements contradict each other); lithium, as for every hot
+  start; the tilt once DESI's distances are added (3.6 sigma); curvature (2.1 sigma).
+- **Chosen, not derived:** ceiling, plateau field with a kept charge, cold balls left over
+  from the burst, the still inside as the same U0, the push and its end, the first energy.
+
+**3.34**: a front part that governs older passages; the pile that flips; zones of every age
+and births apart from deaths; disorder makes the time of U0 run; blind spots against the
+latest data; the fork-5 box withdrawn; "certain" evaporation reads "expected in theory";
+q0 = -0.44 for the pinned field; dead-ends E49 to E58; index of scripts.
+
+**3.33**: audit of 3.32. The floor is exactly zero (author's decision): the floor of
+(2.3 meV)^4 was 1.10 times all the dark energy of today and left the field nothing to roll
+with. The finite entropy ceiling of ~1e122 and the prediction of F6 are withdrawn; the
+falsifying line of F6 stays; logged as a model change made before the data, the frozen
+pre-registration is not touched. "Dark energy" is a name in this file, not a finding.
+In-plane kick added to the recoil formula, ejection column computed again. "Closer to the
+data than LCDM" was true by construction: 1.4 to 2.9 sigma for one extra parameter. Rings
+that cross in U0. Supplement on how the holes move and on the edge of sight. Dead-ends E21
+to E48.
+
+- **Scripts:** 42 new in `code/`, 13 of them recovered from the project archive. The document
+  names 94; 86 are here, 8 of June 2026 were never kept.
+- **Companion files** synced: README, CITATION, OPEN_PROBLEMS, ABOUT_AND_TAGS, CLAUDE.md,
+  `review/LMU_SYNTHESIS_2026-07-07.md`, `review/PROOF_STATUS_LEDGER.md`,
+  `review/KEYWORD_LOG.md` (topics 57 to 68). New: `review/SUMMARY_AND_DEADLOG_2026-12-24.md`.
+  STORY.md still tells V3.28 and says so.
+- Checks: `verify_all.py --tex --full` ALL PASS; XeLaTeX 0 errors, 152 pp.
+
 ## v3.32 — 2026-12-17
 
 Additions only: every sentence of V3.31 is still there. No equation, number, axiom or

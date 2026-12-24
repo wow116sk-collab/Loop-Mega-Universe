@@ -700,7 +700,7 @@
 | Keyword | Meaning | Owner / source | Tag |
 |---|---|---|---|
 | The rim is nothing special (อยู่ริมเป็นเรื่องธรรมดา) | We are ~100–115 million ly from the rim of our own hole, and 46–53% of the places within ~930 million ly of us, the part where the map is sound, are at least as near to one (corrected 2026-12-21, error 24). In any ball half of the space lies in the outer 21% of the radius. The rim belongs to Laniakea or Shapley, both in plain sight | computed here on Cosmicflows-4 | [Fact-eq] |
-| Way in 1: across space (ทางอวกาศ) | With dark energy as it is, light sent today from beyond ~16.7 billion ly never arrives, so nothing that leaves a place out of sight now can reach us. Old light already on its way is another matter: with it we shall in the end see out to ~46 + 16.7 = ~63 billion ly, so a very shallow core (below ~7×10⁻⁵) could still come into view, as it was near the start (corrected 2026-12-21, error 25). How far off it must be depends on that depth where we stand: at least ~7.7 trillion ly if black-hole-like, ~770 billion at a hundredth, ~240 billion at a thousandth, ~77 billion at a ten-thousandth; shallower than ~3.5×10⁻⁵ it could lie just out of sight (topic 16; corrected 2026-12-21, error 24). If dark energy fades, as in LMU, light from a core 240 billion ly off could come after ~2 to 4 trillion years | computed here, Planck 2018 values | [Fact-eq]; fading case [Model] |
+| Way in 1: across space (ทางอวกาศ) | With dark energy as it is, light sent today from beyond ~16.7 billion ly never arrives, so nothing that leaves a place out of sight now can reach us. Old light already on its way is another matter: with it we shall in the end see out to ~46 + 16.7 = ~63 billion ly, so a very shallow core (below ~7×10⁻⁵) could still come into view, as it was near the start (corrected 2026-12-21, error 25). How far off it must be depends on that depth where we stand: at least ~7.7 trillion ly if black-hole-like, ~770 billion at a hundredth, ~240 billion at a thousandth, ~77 billion at a ten-thousandth; shallower than ~3.5×10⁻⁵ it could lie just out of sight (topic 16; corrected 2026-12-21, error 24). If dark energy fades, as in LMU, light from a core 240 billion ly off could come after ~59 trillion years at m = 0.8 H0, given a floor of exactly zero (corrected 2026-12-24, error 27) | computed here, Planck 2018 values | [Fact-eq]; fading case [Model] |
 | Collision marks (รอยชน) | Another universe touching ours would leave discs on the first light. Searched for, none needed: fewer than 1.6 on the whole sky (68%) | Feeney, Johnson, Mortlock & Peiris 2011 | [Fact] |
 | Way in 2: across a 4th dimension (ทางมิติที่ 4) | The only version tested in a laboratory: neutrons that leave our sheet and come back through a wall. None seen; less than 3.1 in 10¹¹ per collision. Would need LMU's parked 4th spatial dimension (LOG item 18, C) and a neighbour close by | idea: Sarrazin & Petit; MURMUR 2021; STEREO, Almazán 2022 | [Fact] limit; [Hypo] idea |
 | Way in 3: at birth (ทางตอนเกิด) | What older universes left in U0 becomes the fuel of a new one, so ours may hold it already, as radiation and not as objects. Penrose's team claims warm spots of this kind in the first light (Hawking points); a re-check by others does not confirm them† | An, Meissner, Nurowski & Penrose 2018; Jow & Scott 2020† | [Hypo]; claim disputed |
@@ -875,6 +875,156 @@
 
 ---
 
+## 57. Rings that cross in the pond — วงน้ำใน U0 วิ่งผ่านกัน
+
+**Author's line:** when a U1 has run its course it falls like a drop into a still pond; the drops never stop and nothing rubs, so the rings run on and pass through one another, and where rings by the million pass at the same moment, there a U1 starts. [Author]; waves alone can close a region: Christodoulou 2009, An & Luk 2014 → [Hybrid]. Holds: rings keep their energy, and rings that run together can close a region. Limit: rings of merging holes are too faint alone, but can tip a pile that is nearly ripe. Script: `code/u0_rings_crossing_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Waves that close a region (คลื่นล้วนๆ ยุบเป็นหลุมได้) | Proved with no matter at all, and computed | Christodoulou 2009; An & Luk 2014; Baumgarte 2023 | [Fact], theorem |
+| Merger rings are too faint (วงจากหลุมชนกันเบาเกิน) | Their sum is at most 0.13 times the depth of gravity at the crossing; closing by themselves needs a depth of 8 to 17 | computed here from GW150914 | [Fact-eq] |
+| Tipping a ripe pile (สะกิดกองที่สุกแล้ว) | At the density that a still U0 allows, rings can close a pile that is within 1 to 5 parts in 10,000 of closing | computed here | [Fact-eq]; as the start of a zone [Hypo] |
+| Ring of a zone that ends (วงของจักรวาลที่จบ) | How loud it is in U0 has not been worked out | — | open |
+
+---
+
+## 58. The push is only a name — พลังงานมืดเป็นแค่ชื่อเรียก
+
+**Author's line:** I do not believe in dark energy; it is only a word. Something enormous is widening and we are like an atom in the Sun, so some force must be acting. What is called so belongs to U1, not to U0; at the far tail it stays steady and waits for the day it decays by itself. [Author]; a push that decays at its own rate: Shafieloo, Hazra, Sahni & Starobinsky 2018 → [Hybrid]. The document now says "a name, not a finding". Scripts: `code/push_from_outside_check.py`, `code/u1_dark_energy_decay_check.py`, `code/push_fit.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| What is measured (ที่วัดได้จริง) | That the expansion reads as speeding up. That an energy does it is not shown | Riess 1998†; Perlmutter 1999† | [Fact] |
+| A pull from outside cannot do it (แรงดึงจากข้างนอกทำไม่ได้) | It stretches one way and squeezes two, so the average over all directions is exactly zero | Newton; Birkhoff | [Fact], theorem |
+| What is left (ที่ยังเป็นไปได้) | Something that fills space and pushes; gravity or entropy acting otherwise at the largest scale; or a lumpy universe read with equations for a smooth one | field A; Calderon & García-Bellido 2025; Wiltshire 2007 | [Hypo] |
+| Fitted directly (เทียบระยะจริง) | At m = 0.8 H0 within 1.1 sigma of the best in five fits: DESI DR2 with the first light, alone and with four supernova sets. A constant push is allowed too | computed here | [Fact-eq] |
+| How long it lasts (อีกนานแค่ไหน) | Speeding up ends in 116, 39 or 22 billion years for m = 0.5, 0.8, 1.0 H0 | computed here | [Fact-eq] in that model |
+
+---
+
+## 59. The cone: where we are, and can we catch up — เราอยู่ตรงไหนของกรวย แล้วไปทันไหม
+
+**Author's line:** the tip of the cone runs at 100 and slows with the mass it loses; we are in the middle, toward the tail, as if slipped off the tip, and at the speeds found we cannot even reach the nearest sub-hole. Once out of the tip's control, each mass goes on collapsing the spacefield by itself. [Author]. Holds: we do not arrive, and every mass holds its own ground. Does not hold: the slowing comes from the stretching of space, not from lost mass. Scripts: `code/u1_catch_up_check.py`, `code/own_dent_check.py`, `code/u1_core_from_excess_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Out of reach (ไปไม่ทัน) | Toward Virgo we close in at 220 ± 70 km/s while space between grows at ~1,224; Laniakea to Shapley ~230 against ~17,000 | Karachentsev & Nasonova 2010; computed here | [Fact-eq] |
+| Own ground (มวลกดของตัวเอง) | Reach against the push: Milky Way 3.6 million ly, our group 4.9, a rich cluster 36, Shapley ~170 | computed here | [Fact-eq] |
+| Distance of U1's core (แกน U1 ไกลแค่ไหน) | If the unexpected part of our drift is its mark: 3.6 to 8.2 trillion ly. The drift is uneven and the directions differ by ~98°, so the data lean to a nearer lump | Turner 1991; Erickcek, Carroll & Kamionkowski 2008; Watkins 2023; computed here | [Hypo] core; numbers [Fact-eq] |
+
+---
+
+## 60. The way back to U0 — ทางกลับเข้า U0
+
+**Author's line:** U1 uses what lies in U0 and drags it along until it dies; the scattered remains go on making things and dissolve back into U0 in small groups. A stray runs on until it falls into a hole that is still eating. We cannot reach U0 because we have not dissolved yet. [Author]. Holds inside an island of galaxies; between islands a stray never meets a hole. Scripts: `code/stray_falls_in_check.py`, `code/islands_return_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Strays fall in (ตัวหลงตกหลุมในที่สุด) | Inside an island in ~10²⁴ years, long before the hole ends (~10⁹² to 10¹⁰⁰) | computed here | [Fact-eq], rough |
+| Push first, then the holes (แรงผลักหมดก่อน) | The push is gone in ~38 billion years, long before any hole ends | computed here, m = 0.8 H0, floor zero | [Hypo] |
+| Nobody sees a proton decay (โปรตอนไม่เคยเห็นสลาย) | The author: because we cannot go into a hole. The search is made outside: none in 450,000 tonne-years, more than 2.4×10³⁴ years. Holes do destroy protons | Super-Kamiokande 2020 | [Fact] |
+
+---
+
+## 61. Sawdust of light, and the critical point — ขี้เลื่อยคือโฟตอน กับจุด critical ของหลุมดำ
+
+**Author's line:** the high-energy patch is the core of a black hole, and the sawdust is photons. A hole must reach a critical point before it works, and we have never met one that has. [Author]; a new zone inside a hole: Frolov, Markov & Mukhanov 1990 → [Hybrid]. Does not hold: fire running through light. Holds: a critical point. Since V3.35 it has a number (topic 68). Scripts: `code/photon_sawdust_core_check.py`, `code/hole_critical_point_check.py`, `code/lit_in_step_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| No fire in light (แสงไม่ติดไฟ) | Nothing is stored in it; a pair made from two lights holds only what the two brought | Breit & Wheeler 1934† | [Fact] |
+| Lit in step (ต้องติดพร้อมกัน) | The first light is even to 1 in 100,000, so places may light at most ~6 years apart; a running fire cannot do that | computed here | [Fact-eq] |
+| Waiting at a limit (รอจนถึงขีด) | White dwarfs do so and go off near 1.4 Suns | Chandrasekhar 1931; Hoyle & Fowler 1960 | [Fact] |
+
+---
+
+## 62. Not a fire: something extremely cold that bursts — ของเย็นสุดขั้วที่เบิดออก
+
+**Author's line:** the fire is only a figure of speech. It is heat that expands suddenly when something extremely cold bursts. And it is not really a child universe; it is the same one, eating the energy of the former universe and building anew. [Author]. Holds: measured on a small scale. Script: `code/cold_thing_bursts_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Bosenova (ก๊าซเย็นจัดที่ยุบแล้วระเบิด) | Rubidium gas at 3 billionths of a kelvin, past a critical number of atoms, falls in and bursts | Donley 2001 | [Fact], small likeness |
+| A cold hole that ends hot (หลุมเย็นที่จบร้อน) | 6×10⁻¹⁹ K at 100 billion Suns, 5×10¹⁷ K with one second left | Hawking 1974† | [Fact-eq] on Hawking's theory |
+| Space bursts, not a thing in space (ที่ว่างเบิด ไม่ใช่ของในที่ว่าง) | A ball that bursts in still space has a centre and cools at once | computed here | [Fact-eq] |
+
+---
+
+## 63. In equals out, and a body with no edge — เข้าเท่ากับออก กับก้อนที่ไม่มีขอบ
+
+**Author's line:** U0 is endless empty space; in must equal out, and a U1 may be any size, as long as it catches and there is food at its birth. The food goes into something like a black hole, but with no edge. [Author]; ball in one quantum state: Kaup 1968, Ruffini & Bonazzola 1969 → [Hybrid]. Holds, both. Scripts: `code/equal_books_check.py`, `code/no_edge_body_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| The books are U0's (บัญชีเป็นของ U0) | Seen from outside the mass never changes, whatever is made inside | Arnowitt, Deser & Misner 1962; Blau, Guendelman & Guth 1987 | [Fact], theorem |
+| Boson star (ก้อนเย็นไม่มีขอบ) | One quantum state, extremely cold, no horizon, and a greatest mass that it can hold up. None has been seen | Kaup 1968; Ruffini & Bonazzola 1969 | [Model] |
+| Only a least size (มีแค่ขนาดเล็กสุด) | The greatest mass of the ball is the least pile, not the size of the zone; as the author asked on 2026-11-15 | computed here | [Fact-eq] in that model |
+
+---
+
+## 64. Can light even itself out? — โฟตอนชนกันเองจนเรียบได้ไหม
+
+**Author's line:** at the burst electrons and positrons form and collide, and dense light flies out in every direction without hitting itself, so it is even; and the heat comes when the elements form. [Author]. Holds: pairs form, vanish and warm the light. Does not hold: free flight as the cause of evenness, and heat from the elements. Script: `code/photons_and_evenness_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Light passes through light (แสงทะลุแสง) | ~10³⁶ light-years between hits at 3000 K | Euler & Kockel 1935 | [Fact-eq] |
+| Pairs vanish into light (คู่หายเป็นแสง) | Warms the light 1.40 times against the neutrinos; one matter particle per 1.6 billion photons is left | standard† | [Fact] |
+| Shut in for 370,000 years (โดนขัง) | With the pairs around, light goes ~8×10⁻⁹ m between hits | computed here | [Fact-eq] |
+| Heat first, elements after (ร้อนก่อน ธาตุทีหลัง) | Making helium adds 6 parts in a billion of the heat already there | computed here | [Fact-eq] |
+
+---
+
+## 65. Disorder, and U0's line of time — เอนโทรปีเกาะเส้นเวลาของ U0
+
+**Author's line:** life put disorder to use for a moment at its birth. U0 is where disorder is dumped, because it clings to U0's line of time. A living thing has its own time from making disorder all the while, and stopping is death; U0 lives because U1s die and send it theirs. [Author]; order bought by throwing disorder out: Schrödinger 1944; direction of time: Boltzmann, Eddington 1928 → [Hybrid]. Scripts: `code/entropy_out_check.py`, `code/entropy_on_time_check.py`, `code/own_time_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Chance drops (ลดเองแวบเดียว) | Seen in tiny systems for milliseconds; for a universe the odds are 1 in 10^(3×10¹¹¹) | Evans & Searles 1994; Wang 2002; computed here | [Fact]; odds [Fact-eq] |
+| Carried by light (แสงเป็นตัวขน) | One photon of heat light carries 3.60 k and keeps it. Time itself holds nothing | Planck | [Fact] |
+| Still is not timeless (นิ่งไม่ได้แปลว่าไม่มีเวลา) | U0 never comes back to the same state, so the loop is a spiral | second law | [Fact]; for U0 [Hypo] |
+| The sleeping worm (หนอนที่หลับ 46,000 ปี) | A roundworm with no measurable metabolism came back to life: a stopped clock is not yet death | Shatilovich 2023 | [Fact] |
+
+---
+
+## 66. U1s of every age, anywhere — มี U1 ทุกวัยทุกที่
+
+**Author's line:** pick any place in U0 and there are U1s being born, looking like a black hole from U0 while growing inside, about to die, and dying. Say 10 die and 1 is born; it takes what 10 left, or 5, 6, 7, 8, and leaves the rest. A birth need not happen where a death was. [Author]; the same look at any place and time: Bondi & Gold 1948, Hoyle 1948; disorder without a ceiling: Carroll & Chen 2004 → [Hybrid]. Settled; not to be asked again. Scripts: `code/all_ages_check.py`, `code/recycle_books_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| A hole from outside (มองจากนอกเป็นหลุม) | The part that we see is 3.2 times inside its own horizon, if taken as a ball of dust | Oppenheimer & Snyder 1939; computed here | [Fact-eq] in that model |
+| Many parents, measured (มีพ่อแม่หลายดวง) | The dust of the Solar System came from at least many tens of dead stars | Alexander 1993, 1997 | [Fact], small likeness |
+| Light of dead holes is no food (แสงจากหลุมไม่ใช่อาหาร) | It leaves at once; 7×10⁻⁸⁹ of it is within reach at any time. The food is slow remains | computed here | [Fact-eq] |
+
+---
+
+## 67. The flip with no shell — อัดโดยไม่มีเปลือก แล้วพลิกทีเดียว
+
+**Author's line:** in U0 the usual condition for turning into a black hole is lifted: the pile is pressed with no shell until it passes the ceiling of the sums, and flips all at once; otherwise we should have met the edge of our own hole by now. [Author], first 2026-06-24 (topic 40); flip: Ashtekar, Pawlowski & Singh 2006 → [Hybrid]. Holds: inside there is no shell, and the hole is only how U0 sees it. So nothing needs lifting. Script: `code/flip_inside_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Nothing marks the edge (ผ่านขอบโดยไม่รู้ตัว) | An even ball falls on through its own horizon to the ceiling; an edge of this kind is no wall | Oppenheimer & Snyder 1939 | [Fact] in general relativity |
+| Holes that open again (หลุมที่เปิดกลับ) | In loop models the matter turns and the edge vanishes, after ~10²⁸ years for 10 Suns seen from outside, so none would have been seen | Husain, Kelly, Santacruz & Wilson-Ewing 2022. Against: white holes unstable, Eardley 1974 | [Hypo] |
+
+---
+
+## 68. The loop in formulas — ทั้งวงต่อกันด้วยสูตร
+
+**Author's line:** make the document complete with science from every field, contradicting no measurement, and join every step, the formulas included. [Author] as the order and the round; the links belong to their owners, the joining was made here → [Hybrid]. Written as V3.35. Answer: joined, yes; proved, no; agreeing with every measurement, no, because some measurements contradict each other. Scripts: `code/lmu_chain.py`, `code/cold_ball_and_flip.py`, `code/push_fit.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| The critical point in grams (จุด critical เป็นกรัม) | A cold ball holds itself up to 9.4 g; a dying hole passes the same density at 8.3 g in its last 5×10⁻²³ s, the author's last flash. Both follow from the strength of the ripples in the first light | method: Kaup 1968; computed here | [Fact-eq] given the field; field [Hypo] |
+| The flip reaches the plateau (พลิกแล้วขึ้นที่ราบ) | In 40 of 40 runs, with far more widening than the first light asks for | Ashtekar, Pawlowski & Singh 2006; Kallosh & Linde 2013; computed here | [Fact-eq] in that model |
+| Cold balls left over (ก้อนเย็นที่เหลือ) | One birth per galaxy needs 3 in 10 million of its dark matter as such balls. Nobody has computed how many a burst leaves | Enqvist, Kasuya & Mazumdar 2002; Bastero-Gil, Cerezo & Rosa 2016 | [Hypo], open |
+| Forecast (ตัวเลขทำนาย) | r = 0.0041 to 0.0043; the chain breaks above 0.006 or below 0.003 | computed here; test: F4 | [Fact-eq] if the chain holds |
+| Where it does not agree (ที่ยังไม่ลงตัว) | Local expansion rate 7.5 sigma (6.2 with a constant push: two measurements against each other); lithium, as for every hot start; tilt 3.6 with DESI's distances; curvature 2.1 | A&A 708, A166; DESI DR2 2025; ACT DR6; computed here | [Fact-eq] |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -886,8 +1036,10 @@
 8. Was there a first zone? V3.31 says both: the prologue, paragraph 7, "it must have had a first round"; ledger item (H), "no global beginning". If U0 makes no zone by itself and every zone needs what older ones left, only (H) can stand. Answered by the author 2026-12-17: there was a first pile of energy, so there was a beginning, but so long ago that it cannot be found (topic 35). Paragraph 7 stands, with its reason changed (the theorem it quotes does not bind a still U0); (H) is marked as superseded in V3.32. The auditor had advised the opposite, before the author described the first pile.
 9. What was the first energy in U0, and where did it come from? A starting assumption for now. [Hypo]
 10. What makes a pile in U0 *ripe*, so that a flash can light it, without it closing into a black hole first (topic 38)? The author, 2026-12-17: conditions that bear more pressure. Narrowed in topic 39 to what turns the pressure in a pile negative, and in topic 40, with the author's own test of June, to this: does the flip inside a closed pile of ~8 g run on into inflation, and how does a zone that U0 sees as a small black hole give itself back? Turning before the horizon closes would not help, because a patch that inflates is a black hole from outside either way. [Hypo]
-11. What could keep a patch of U0 at a high energy, so that a flash only has to light it (topics 55 and 56)? U0 as a whole has A = 0. Leftovers holding up a field is one way in print, ~10¹¹⁰ times too weak as it stands. [Hypo]
-12. Is birth *inside* a hole, without the flash, a second road for LMU (topic 54, last row)? Not decided by the author. [Hypo]
+11. What could keep a patch of U0 at a high energy, so that a flash only has to light it (topics 55 and 56)? U0 as a whole has A = 0. Leftovers holding up a field is one way in print, ~10¹¹⁰ times too weak as it stands. [Hypo] Falls away with V3.35: the ball of topic 68 brings its own field.
+12. Is birth *inside* a hole, without the flash, a second road for LMU (topic 54, last row)? Not decided by the author. [Hypo] Answered 2026-12-24: a birth passes through the inside of what U0 sees as a hole (topics 63 and 67); it is the same road.
+13. How many cold balls does a burst of heat leave? The number that LMU owes since V3.35 (topic 68). [Hypo]
+14. Is the inside of a zone, once still, the same U0? The author says yes; it cannot be checked from here. [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
@@ -916,3 +1068,10 @@
 24. 2026-12-21: in topic 45 and in chat, gave ~240 billion ly as the least distance of a giant core whatever its depth; that is the figure for a thousandth of a black hole's depth, and topic 16 had the full list. Also said "all places on the map" for a count that covers only the places within ~930 million ly. The verdict that our place near the rim is ordinary stands; the other one needed a further correction, see error 25. Corrected in topics 21 and 45 and the script.
 25. 2026-12-21: told the author that nothing from a giant core can reach us across space however deep it is. The 16.7 billion ly holds only for light sent today. Light sent long ago from places between ~46 and ~63 billion ly is still on its way and will arrive. It would show such a place as it was near the start; no object could make the trip. Corrected in topic 45.
 26. 2026-12-21: told the author in chat that holes of ~1 g to 10 tonnes can light stored energy, as arXiv:1803.02871 words it, without checking the unit against the paper's own figure. 10⁵–10⁹ Planck masses are ~2 g to ~20 kg. The verdict stands: only a hole in its last moment does it. Stated correctly in topic 55.
+27. 2026-12-21: in topic 45, said that with fading dark energy light from a core 240 billion ly off could come after ~2 to 4 trillion years. At LMU's own m = 0.8 H0 it is ~59 trillion, and only with a floor of exactly zero. Corrected in topic 45; V3.33, revision entry.
+28. 2026-12-24: told the author that each region of U0 fills up with disorder, so that U0 dies or spreads like a front. The limit holds only for evenly spread light, and the log had already accepted that there is no ceiling. Dead-end E56.
+29. 2026-12-24: gave ~7×10¹⁰⁰ years as the time in which the food of a zone gathers. That holds only for stuff slower than 5×10⁻²² m/s; it takes dense clumps, ~10²⁰ years. Dead-end E58.
+30. 2026-12-24: asked what makes a pile burst outward *instead of* closing into a hole. The two do not exclude each other: the hole is how U0 sees it. Dead-end E57, topic 67.
+31. 2026-12-24: said in V3.34 that "in equals out" forbids growth inside a zone, so that the author's road had no inflation and F4 no longer tested it. The books are U0's and always balance; V3.32 had said so already. Dead-end E59; withdrawn in V3.35.
+32. 2026-12-24: said in V3.34 that the food of our zone is the matter that we see. Light loses energy as space widens, so this is wrong by 7×10⁶ (burst at 5 MeV) to 1.4×10²⁰ (at 10¹¹ GeV). Dead-end E60. With it fell two more demands: the whole pile even (E61), one size only (E62).
+33. 2026-12-24: came back several times to questions that the author had settled (where a birth happens, the flip). He pointed it out twice. They are now listed as settled in the document, front part, B.
