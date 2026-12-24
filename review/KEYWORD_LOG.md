@@ -1076,6 +1076,27 @@
 
 ---
 
+## 72. What else could change with the age of the universe? — ค่าอะไรอีกที่เปลี่ยนตามอายุจักรวาล
+
+**Author's line:** what other values could there be that vary with the age of the universe? [Author] as a question; first asked by Dirac 1937, who let gravity fade as 1/age; matter of a mass that a rolling field sets: Damour, Gibbons & Gundlach 1990†, Amendola 2000†; the same seen as a push below −1: Das, Corasaniti & Khoury 2006 → [Hybrid] with field A. Answer: whatever sits in atoms, and gravity itself, is nearly locked. What does not sit in atoms may still change by several percent, and there the mass of dark matter stands out: heavier early, lighter now, the direction of the author's line of topic 70, and field A can carry it. It does not close the local expansion rate. Script: `code/values_that_change_with_age_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Surely changing (เปลี่ยนแน่ๆ) | Expansion rate, density, temperature of the first light, share of matter against push, share of matter in clumps (topic 71). Temperature when the universe was about half its age: 5.13 ± 0.06 K, 5.14 expected | arXiv:2509.20760 | [Fact] |
+| Gravity (G) | 1/age would be 3,000 times faster than the Moon allows, and Earth's seas would have boiled 2 billion years ago (sunlight × 4). When helium was made G was as today to ~6% (2 sigma) | Dirac 1937; Teller 1948; Biskupek, Müller & Torre 2021; Alvey 2020; computed here | [Fact], [Fact-eq] |
+| Strength of electricity in the atom (α) | Clocks: steady drift of at most ~1 part in 10⁸ over the whole age. At the first light 1.0043 ± 0.0017 in one data set, 1.0023 ± 0.0021 in another; H0 only 68.6 | Filzinger 2026; ACT 2025; Toda & Seto 2025 | [Fact]; a hint at most |
+| Mass of the electron (มวลอิเล็กตรอน) | Topics 69 and 70: ~1% at the first light, over by 1.5 billion years. Still the single value that goes furthest toward the local rate | see there | [Fact-eq] as a fit |
+| How light cools (อัตราการเย็นลงของแสง) | T ~ (1+z)^(1−b): from the first light alone b = 0.012 would give 73.5, and direct measurement allows it. The galaxies do not: b = 0.0015 ± 0.0007, H0 68.1 | Ivanov, Ali-Haïmoud & Lesgourgues 2020; computed here | [Fact-eq] |
+| Mass of dark matter (มวลของสสารมืด) | Tied to field A at m = 0.8: lighter now than at the first light by 1.3% or by 4.5% (two solutions that fit alike), chi2 lower by 5.5 to 6.8 for one number (2.3 to 2.6 sigma), inside the limit from the first light. Published with growth of structure: ~6%, 3.1 sigma. Any field that is to look like the one DESI sees needs 4.6 to 6.9% | computed here (distances only); La Penna et al. 2026; Sapone & Arratia 2026 | [Fact-eq] as a fit; that it happens [Hypo] |
+| Why clocks miss it (ทำไมนาฬิกามองไม่เห็น) | Clocks, quasars and the Moon test what atoms are made of. Dark matter is in none of them, so those limits do not reach it | reading made here | [Hypo], in line with the papers above |
+| A push that only looks below −1 (ดูเหมือนต่ำกว่า −1) | Who takes the mass as constant books the loss to the push and reads −1.02 at z = 1, while A itself stays above −1 | Das, Corasaniti & Khoury 2006; Khoury, Lin & Trodden 2025; computed here | [Fact-eq] |
+| Not both at once (ไม่ต้องใช้สองตัว) | With dark matter free, the first light and the galaxies ask for no heavier electron (−0.1%; +0.6% with exploding stars, no better fit). Put the local rate in and it turns round: electron 2.7%, dark matter unchanged, H0 70.6, still 3.6 sigma off. The two compete for the same leftovers | computed here | [Fact-eq] |
+| It does not lift the local rate (ไม่ช่วยอัตราขยายใกล้ตัว) | H0 67.4 to 67.9, and 67.4 ± 0.5 published. Early and late change of one mass is proposed for both gaps; no fit to data yet | computed here; La Penna 2026; Sevillano Muñoz & Trodden 2026 | [Fact-eq]; proposal [Hypo] |
+| Exploding stars that differ with age (ซูเปอร์โนวาตามอายุดาว) | Against flat space with a constant push they drift by 0.005 to 0.009 mag per billion years, 1.7 to 2.3 sigma. Whether the age of the star does it is disputed | Son 2025; Wiseman 2026; computed here | [Fact] that it is disputed; [Fact-eq] |
+| Price for LMU (สิ่งที่ LMU ต้องจ่าย) | If taken up, dark matter is no longer a fixed thing beside A, and F1 (w below −1 falsifies A) needs a second test that tells real from apparent, logged before the DESI year-5 data | reading made here | not in the document |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1092,6 +1113,7 @@
 13. How many cold balls does a burst of heat leave? The number that LMU owes since V3.35 (topic 68). [Hypo]
 14. Is the inside of a zone, once still, the same U0? The author says yes; it cannot be checked from here. [Hypo]
 15. If the electron was ~1% heavier at the first light, what held it up and what let it go before the universe was 1.5 billion years old (topic 69)? Not the push field A. [Hypo] The author, 2026-12-24: gravitational induction, while the zone was still close together (topic 70). Open: a full calculation with the field that carries it.
+16. Does field A also set the mass of dark matter, heavier early and lighter now (topic 72)? The distances like it, the local rate is not helped, and F1 would need a second test. Not decided by the author. [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
