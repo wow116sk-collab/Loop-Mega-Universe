@@ -1043,6 +1043,23 @@
 
 ---
 
+## 70. Gravitational induction: heavier while close to the core — ความเหนี่ยวนำทางความโน้มถ่วง
+
+**Author's line:** it is gravitational induction. At first it was close to the core, so its mass was larger than now, when everything has spread out. [Author], as the answer to what held the electron of topic 69 up and why it let go; the same words and the first formula: Einstein 1912, after Mach; gravity with a companion field that sets the masses: Brans & Dicke 1961†; such a field stays put while light rules and is pulled to rest once matter rules: Damour & Nordtvedt 1993† → [Hybrid]. Holds, if "close" means that the whole zone was closer together, not a place near something heavy. Gravity then makes everything heavier and not the electron alone, and that carries less of the gap. Script: `code/heavier_near_core_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Einstein's shell (เปลือกมวลของ Einstein) | A mass inside a heavy shell has more inertia: m' = m (1 + GM/Rc²). In his finished theory the change cannot be measured on the spot, so real induction needs gravity with something added | Einstein 1912; Brans 1962 | [Fact] as theory |
+| Not from being near a mass (ไม่ใช่เพราะอยู่ใกล้ของหนัก) | Clocks compared through the year near the Sun: an excess of 1% would need gravity 10,000 times deeper than anything can be | Lange 2021; computed here | [Fact-eq] |
+| Not from crowding (ไม่ใช่เพราะแน่น) | Matter at the first light was ~3×10¹⁷ times thinner than air. In dark clouds, about as thin or denser, the electron weighs what it does here to ~3 parts in 10⁸ | Levshakov 2010; computed here | [Fact-eq] |
+| The whole zone closer together (ทั้งจักรวาลยังอยู่ใกล้กัน) | An excess that falls as the zone thins is allowed. For the electron alone it must fall faster than (1+z)^1.64: density does (3), depth of a widening ball does not (1), the field that gravity pulls to rest just fails (1.5) | computed here; quasars: Bagdonaite 2013 | [Fact-eq] |
+| Everything alike (หนักขึ้นเท่ากันทุกตัว) | Gravity treats all things alike to ~1 in 10¹⁵, so all masses go up together. Quasars and clocks compare one mass with another and then see nothing | MICROSCOPE 2022; reading made here | [Fact]; reading [Hypo] |
+| How much (เท่าไร) | 1.0056 ± 0.0027 times, with the light elements 1.0035 ± 0.0024. Curvature goes to zero. Local expansion rate 69.2 (68.9 with the elements): still 4.4 to 4.8 sigma off, against 3.7 for the electron alone | computed here | [Fact-eq] as a fit; energy of the field left out |
+| Why not more (ทำไมมากกว่านี้ไม่ได้) | 73.5 would need 1.022, which the elements and the first light read as 3.34 kinds of light particles: 5.1 sigma off. Lithium does not move | computed here | [Fact-eq] |
+| A scale of 1.077 for every rate (ขยายทุกอัตรา 7.7%) | Speed up all rates of falling and of light hitting electrons by one factor and the first light and the galaxies look the same, with the local rate at 73.8. It needs a hidden copy of matter that comes in after the elements are made; no full model yet | arXiv:2611.38373, after Cyr-Racine, Ge & Knox 2022† | [Hypo] |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1058,7 +1075,7 @@
 12. Is birth *inside* a hole, without the flash, a second road for LMU (topic 54, last row)? Not decided by the author. [Hypo] Answered 2026-12-24: a birth passes through the inside of what U0 sees as a hole (topics 63 and 67); it is the same road.
 13. How many cold balls does a burst of heat leave? The number that LMU owes since V3.35 (topic 68). [Hypo]
 14. Is the inside of a zone, once still, the same U0? The author says yes; it cannot be checked from here. [Hypo]
-15. If the electron was ~1% heavier at the first light, what held it up and what let it go before the universe was 1.5 billion years old (topic 69)? Not the push field A. [Hypo]
+15. If the electron was ~1% heavier at the first light, what held it up and what let it go before the universe was 1.5 billion years old (topic 69)? Not the push field A. [Hypo] The author, 2026-12-24: gravitational induction, while the zone was still close together (topic 70). Open: a full calculation with the field that carries it.
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
