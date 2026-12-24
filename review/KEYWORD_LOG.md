@@ -1097,6 +1097,30 @@
 
 ---
 
+## 73. Dark first: what caught fire and what did not — มืดก่อน ส่วนที่ติดไฟกับส่วนที่ไม่ติด
+
+**Author's line:** yes, they go together (field A and the mass of dark matter, topic 72). Before the very start everything was dark-matter energy packed tight; then it broke up. The part that caught fire made mass; the part that did not spread out as something without form and without mass (it does have mass, only we cannot measure it yet). [Author]; one lump of field that breaks up into both kinds of matter: Kusenko 1999; a field that decays only in part, the rest being dark matter: Bastero-Gil, Cerezo & Rosa 2016; the dark side first, ordinary matter from it: Shelton & Zurek 2010 → [Hybrid]. Holds: dark first, break-up, and a leftover that would now be dark matter; it joins the chain of V3.35 without a new step. Does not hold: without mass. Not one of the five dead ends of A1, because the leftover is not made of ordinary matter. Script: `code/unlit_part_dark_matter_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Dark first (มืดก่อน) | After the widening the field swings and weighs like cold matter without pressure. In the chain that is all there is from 5×10⁻³⁸ to 3×10⁻²⁹ s, while space widens 750,000 times | Turner 1983†; Musoke, Hotchkiss & Easther 2020; computed here | [Fact-eq] in that model; model [Hypo] |
+| It breaks up (แตกตัว) | Its own weight breaks the field into lumps, if the burst does not come first | Musoke, Hotchkiss & Easther 2020 | [Model] |
+| What catches becomes light first (ส่วนที่ติดกลายเป็นแสงก่อน) | Of the lit part one particle of ordinary matter is left per 1.6 billion of light | Planck 2018 | [Fact] |
+| How little did not catch (ส่วนที่ไม่ติดเหลือน้อยมาก) | With a burst at 10¹¹ GeV, 1 part in 1.7×10²⁰ of all energy. It is 5.4 times ordinary matter today because light loses energy as space widens and matter does not | computed here | [Fact-eq] given that burst |
+| Why it did not catch (ทำไมถึงไม่ติด) | V3.35 gives the field a charge that is kept. Quanta with opposite charge can vanish into light; a surplus of one kind has no partner. The same reason why ordinary matter is left over | reading made here, after Kusenko 1999 | [Hypo] |
+| When it has to split (ต้องแยกตอนไหน) | At the burst. Anything split off before the widening is thinned to 10⁻⁶⁸ | computed here | [Fact-eq] in the chain |
+| The same recipe everywhere (สูตรเดียวกันทุกที่) | Unlit against light is the same all over the sky to 7 parts in a million. Speaks for one lump that broke up everywhere alike | arXiv:2606.11312; computed here | [Fact] limit; reading [Hypo] |
+| Not without mass (ไม่ได้ไร้มวล) | All of it together weighs 5.36 ± 0.06 times ordinary matter. It may have been like light at most in the first week. Unknown is the weight of one grain: above 2.2×10⁻²¹ eV | Planck 2018; Das & Nadler 2021; Zimmermann 2025 | [Fact] |
+| Grains today (เม็ดในวันนี้) | If they are quanta of the field: 3×10⁻¹¹ g each, one per cube of ~340 m near us, 190,000 a year through each square metre, felt by gravity only | computed here | [Fact-eq] given the field |
+| Heavy grains and A do not sit well together (เม็ดหนักกับสนาม A ยังขัดกัน) | Tied to grains so heavy, A should itself become ~10⁴⁷ times heavier than it may be, unless something cancels it. A rule of thumb of the theory and not a measurement | D'Amico, Hamill & Kaloper 2016; size computed here | [Fact-eq] size; as an objection [Hypo] |
+| Light grains instead (เม็ดเบาแทน) | Below ~0.03 eV nothing has to cancel. But a light field there from before the widening is ~60 times too uneven, and light grains thrown out by the burst are too fast below ~35 keV. They would need a birth of their own, at rest, after the widening | computed here | [Fact-eq] in the chain |
+| Sawdust for the next round (ขี้เลื่อยของรอบหน้า) | What did not catch is what waits in U0 later (topics 38, 56, 62). Loose grains cannot become a ball again, so 3 in 10 million must stay as balls (topic 68) | link made here | [Hypo] |
+| What V3.35 says instead (V3.35 เขียนไว้อีกแบบ) | Dark matter made fresh by heat in each round, its amount matched. With this picture it would be the unlit part, its amount put in as well; the 5.4 is explained by neither | V3.35, Part IV | not in the document |
+| How it could fail (จะล้มได้ยังไง) | Dark matter that touches atoms the way a heat relic does, or an unlit share that differs from place to place | reading made here | [Hypo] |
+| F1, proposed second test (F1 ข้อทดสอบที่สอง) | Now that A sets the mass: if w < −1 is sustained at 3 sigma or more, A stands only if dark matter is also seen to have lost the matching mass, for DESI's best fits 4.6 to 6.9% by z = 0.8, with lensing 3.8 to 5.8% too weak for the clustering. If that is missing, A falls. Date of record: 2026-12-25, before the DESI year-5 data | numbers: Sapone & Arratia 2026; wording: editor, for the author to confirm | proposal, not in the document |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1113,7 +1137,8 @@
 13. How many cold balls does a burst of heat leave? The number that LMU owes since V3.35 (topic 68). [Hypo]
 14. Is the inside of a zone, once still, the same U0? The author says yes; it cannot be checked from here. [Hypo]
 15. If the electron was ~1% heavier at the first light, what held it up and what let it go before the universe was 1.5 billion years old (topic 69)? Not the push field A. [Hypo] The author, 2026-12-24: gravitational induction, while the zone was still close together (topic 70). Open: a full calculation with the field that carries it.
-16. Does field A also set the mass of dark matter, heavier early and lighter now (topic 72)? The distances like it, the local rate is not helped, and F1 would need a second test. Not decided by the author. [Hypo]
+16. Does field A also set the mass of dark matter, heavier early and lighter now (topic 72)? The distances like it, the local rate is not helped, and F1 would need a second test. Answered by the author 2026-12-25: yes, they go together. A wording for the second test is in topic 73. [Hypo]
+17. Is dark matter the part of the first field that did not catch fire (topic 73), in place of the heat relic of V3.35? The author's picture. Open: why 1 part in 10²⁰, why 5.4 to 1, and what keeps heavy grains from weighing down A. [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
