@@ -1,4 +1,4 @@
-# OPEN_PROBLEMS — the research map (V3.32 · updated 2026-12-17; observational snapshot 2026-07)
+# OPEN_PROBLEMS — the research map (V3.35 · updated 2026-12-24; observational snapshot 2026-07, F4 and distances 2026-12)
 
 LMU in its current state is a **map, not a finished theory**: a hybrid assembly of owned
 mechanisms (CCC · Starobinsky/α-attractors · ekpyrotic smoothing · anomaly-inflation program)
@@ -17,14 +17,31 @@ It contains no new physics — it condenses the internal ledgers for a reader ar
 | Piece | Status | Where |
 |---|---|---|
 | CMB compatibility (n_s, A_s) via a standard α-attractor | **[fit]** — accommodation, not a prediction | ledger §1 |
-| Entropy bookkeeping (S_BH, S_rad = 4/3·S_BH, finite 10¹²² horizon ceiling, ρ_S→0 with S_total↑) | **[borrowed-standard / Fact-th\|cond]** | `code/lmu_entropy_ceiling.py`, `code/entropy_budget_clarify.py` |
+| Entropy bookkeeping (S_BH, S_rad = 4/3·S_BH, ρ_S→0 with S_total↑; the finite 10¹²² ceiling is withdrawn since V3.33, because the floor is zero) | **[borrowed-standard / Fact-th\|cond]** | `code/lmu_entropy_ceiling.py`, `code/entropy_budget_clarify.py` |
 | Matter ladder + empirical anchors (relic compilation, JWST over-massive BHs, GW231123, PTA background) | consistency layer, live-verified 2026-07 | README §Empirical anchors |
 | The old "+3 spread" → reduced to the **standard flatness problem** (needs N_total ≈ 60–85 total e-folds; ACT DR6 already gives 69–81) | **verified 2026-07-08**; residue relocated to §2 below | `code/residual_flatness_accounting.py`, `code/residual_flatness_stress.py` |
 | Falsifier framework F1–F6 | **pre-registered, immutable** | OSF DOI above |
 
 ---
 
-## 1. The genuinely-LMU open problems: the wiring, and the chance per flash
+## 1. The genuinely-LMU open problems
+
+### 1.0 Since V3.35: what the chain still owes (governs 1a and 1b)
+
+V3.35 joins the whole round in twelve links of formulas (`code/lmu_chain.py`; document, pages 1 to 10). The pile that
+flips and the plateau are one road. What it still owes:
+
+| Open | Status | What would settle it |
+|---|---|---|
+| How many **cold balls** (one quantum state, no edge) a burst of heat leaves. One birth per galaxy needs at least 3×10⁻⁷ of its dark matter in them; one birth in all that we see, 5×10⁻¹³ | `[Open]`, the weakest link. Lumps and balls of the field after inflation are in print (Enqvist, Kasuya & Mazumdar 2002; Bastero-Gil, Cerezo & Rosa 2016; Eggemeier, Niemeyer & Easther 2021), their number for this field is not | a lattice run of the burst for a plateau field with a kept charge |
+| The **ceiling and the flip** (loop quantum cosmology) | `[Hypo]`, untested by any measurement. Needed: a ceiling more than ~120 times above the plateau | quantum gravity; collapse of a ball that is not perfectly even |
+| Is the inside, once still, **the same U0**? | `[Hypo]` (author). It has every mark of U0; the door is gone and it cannot be checked from here | possibly nothing |
+| The **push** and that it ends; the **first energy** in U0 | `[Hypo]` | DESI Y5 (F1) for the first; nothing known for the second |
+| A **window for the heat of the burst**, 3.5×10¹⁰ to 4×10¹¹ GeV | narrow: the tilt asks for a hot burst, balls need time to form | the tilt of the first light to ±0.002 |
+
+The number of balls replaces the *chance per flash* of 1b as the owed number: past its limit such a ball starts a zone in
+all 40 runs (`code/cold_ball_and_flip.py`). The *wiring* of 1a is not used by the chain; it stays with Penrose's rescaling,
+which is kept as the alternative and needs a de Sitter end that a floor of zero does not give.
 
 ### 1a. The wiring
 
@@ -134,9 +151,9 @@ predecessor". **Needed expertise:** phenomenology · BH population synthesis.
 | F1 | dark energy = canonical thawing quintessence; **no phantom crossing** | DESI Y5 | pending; DR2 consistent so far |
 | F2 | BH-spin dichotomy (isolated relics high, BCG centres low) | spin populations | open — needs population studies |
 | F3 | *(retired)* | — | retired |
-| F4 | tensor band **r ≈ 0.0018–0.009** | LiteBIRD (δr ~ 0.001) · CMB-S4 | r < 0.034 (2025 combined bound) and ACT DR6 n_s consistent with the plateau; the band becomes decisive next decade |
+| F4 | tensor band **r ≈ 0.0018–0.009** | LiteBIRD (δr ~ 0.001) · CMB-S4 | r < 0.034 (2025 combined bound); the band becomes decisive next decade. The chain of V3.35 forecasts r = 0.0041–0.0043 inside it. The tilt fits at 1.9σ without DESI's distances and presses at 3.6σ with them |
 | F5 | **absence** of CCC-style Hawking points / concentric low-variance circles | CMB statistics | 2023–24 reanalyses of the 2018 claim find **no significant signal** — consistent with F5 (note: shared with ΛCDM; see arXiv:2208.06021 and follow-ups) |
-| F6 | tiny-**positive**-de-Sitter endgame (V_min > 0) | future DE / CMB data | watch-line; a confirmed V_min < 0 (future-AdS) kills the model as registered — no re-tuning |
+| F6 | tiny-**positive**-de-Sitter endgame (V_min > 0) | future DE / CMB data | watch-line. Since V3.33 LMU takes the floor as exactly zero (author), so the prediction is withdrawn and only the falsifying line is left, a model change logged before the data; a confirmed V_min < 0 (future-AdS) kills the model as registered — no re-tuning |
 
 Thresholds are **immutable** (OSF registration above). Argue with data, not with edits.
 
@@ -175,6 +192,10 @@ Tried-and-failed routes are retained so nobody re-digs the same holes:
   one flash lighting inflation by heat, unselected quantum outcomes as steady dark energy, an evenly filled still U0,
   a first pile that waited for ever or stood alone, a one-to-one line of zones, returning more or less than was taken,
   ordinary pressure, and the quantum flip in the open. Reasons in [`review/KEYWORD_LOG.md`](review/KEYWORD_LOG.md), topics 23–40.
+- Dead-ends of 2026-12-21 and 2026-12-24 (E21–E63, Part VIII, V3.33 to V3.35) — among them: a fire spreading through the light in
+  U0, a cold thing bursting inside still space, light evening itself out, light of dead holes as food, and loose quanta settling into
+  one state late. E47 is open again. E56 to E62 are the editor's own errors. Short form:
+  [`review/SUMMARY_AND_DEADLOG_2026-12-24.md`](review/SUMMARY_AND_DEADLOG_2026-12-24.md).
 
 If you are about to try a selection principle on the wiring — **read that log first.**
 
@@ -195,6 +216,12 @@ Older text still visible in the body and logs that is **no longer the current re
    flash are certain, the relighting is a chance per flash (§1b).
 5. *U0 as a slowly expanding dust background, or as ending in a tiny de Sitter state; "no global beginning"* → since V3.32
    U0 does not expand, both readings belong to the zones, and there was a beginning that cannot be found.
+6. *a tiny positive floor / tiny de Sitter ending of a zone (V3.27–V3.32)* → since V3.33 the floor is exactly zero, for U0 by
+   the author's decision and for a zone because its push decays in the end.
+7. *"in equals out" rules out growth inside a zone; the food of our zone is the matter that we see (V3.34)* → both withdrawn in
+   V3.35 as the editor's errors. The books are those of U0, and they balance whatever is made inside.
+8. *a seed of ~8 g lit by a flash, against a whole pile that flips* → since V3.35 one road: the least pile is ~9.4 g, and a dying
+   hole passes the same point at 8.3 g.
 
 Authority order: `review/LMU_SYNTHESIS_2026-07-07.md` → this file → older body text.
 
@@ -207,4 +234,4 @@ The useful contribution modes, in order: (a) the seam calculation (§3), (b) an 
 observable (§4), (c) data on any watch-line (§5), (d) a proof that one of the dead-ends
 in §7 was closed wrongly.
 
-*Author of the framework: Pitarn Rungsiyapornratana. Map assembled 2026-07-10, updated 2026-07-11 alongside v3.29; §2 fertility row added 2026-07-17; §1b, §6 and §8 updated 2026-12-17 alongside V3.31 and V3.32.*
+*Author of the framework: Pitarn Rungsiyapornratana. Map assembled 2026-07-10, updated 2026-07-11 alongside v3.29; §2 fertility row added 2026-07-17; §1b, §6 and §8 updated 2026-12-17 alongside V3.31 and V3.32; §1.0 added and §0, §5, §7, §8 updated 2026-12-24 alongside V3.35.*

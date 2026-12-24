@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use or discuss this framework, please cite it as below."
 type: dataset
 title: "Loop Mega Universe (LMU): a cyclic black-hole cosmology framework"
-version: "3.32"
-date-released: "2026-12-17"
+version: "3.35"
+date-released: "2026-12-24"
 authors:
   - family-names: "Rungsiyapornratana"
     given-names: "Pitarn"
@@ -22,19 +22,18 @@ repository-code: "https://github.com/wow116sk-collab/Loop-Mega-Universe"
 license: CC-BY-4.0
 abstract: >
   A worldview-level synthesis wiring established physics into one cyclic
-  black-hole cosmology: aeons end cold and dilute; the last surviving black
-  hole's evaporation is certain, and its terminal Hawking flash may light the
-  omega-inflaton already sitting on the alpha-attractor plateau (no metastable
-  barrier, no tunnelling; the chance per flash is an open number, and a flash
-  that misses leaves its energy waiting for another); one flash that catches =
-  one ignition = one new hot, smooth, dense aeon, simultaneous on the interior
-  slicing; the re-opened
-  entropy gap (the aeon's negentropy budget) re-arms the thermodynamic arrow.
-  Two axioms (substrate + Lambda), mandatory eight-tag status labelling (Fact,
-  Fact-theory, Hypothesis, Speculation, Design, Open, Dead-end, Auditor),
-  attribution to the owning literature throughout, and pre-registered
-  falsifier lines (DESI-Y5 dark energy; BHEX-era black-hole spin; LiteBIRD-era
-  tensor ratio r ~ 0.0037, plateau band 0.0018-0.009).
+  black-hole cosmology. The arena U0 is endless, still and at zero. Cold balls left
+  by dead zones join past a critical mass of about 9 g, fall in, reach the ceiling of
+  loop quantum cosmology and flip onto an inflationary plateau, which ends in a burst
+  of heat: a new zone, seen from U0 as a tiny black hole and a flash, with as much out
+  as in. Inside, the black-hole ladder L4 to L1 runs until the push behind the
+  expansion fades and the last holes evaporate; what is left is U0 again. V3.35 joins
+  the round in twelve links of formulas and holds it against 33 measured things.
+  Joined is not proved: the loop as a whole is a hypothesis. Mandatory eight-tag
+  status labelling (Fact, Fact-theory, Hypothesis, Speculation, Design, Open,
+  Dead-end, Auditor), attribution to the owning literature throughout, and
+  pre-registered falsifier lines (DESI-Y5 dark energy; BHEX-era black-hole spin;
+  LiteBIRD-era tensor ratio, plateau band 0.0018-0.009, V3.35 forecast 0.0041-0.0043).
 keywords:
   - cosmology
   - cyclic cosmology
@@ -57,6 +56,9 @@ keywords:
   - pulsar timing array
   - de Sitter stability
   - measure problem
+  - boson star
+  - loop quantum cosmology
+  - inflation
   - Loop Mega Universe
   - LMU
 preferred-citation:
@@ -67,5 +69,5 @@ preferred-citation:
       given-names: "Pitarn"
       orcid: "https://orcid.org/0009-0004-6411-2201"
   year: 2026
-  version: "3.32"
+  version: "3.35"
   doi: 10.5281/zenodo.20692157
