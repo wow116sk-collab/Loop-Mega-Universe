@@ -2,16 +2,16 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20692157.svg)](https://doi.org/10.5281/zenodo.20692157)
 
-**Current version: V3.35 (2026-12-24, last edited 2026-12-25) — 155 pp, XeLaTeX.**
+**Current version: V3.35 (2026-12-24, last edited 2026-12-25) — 156 pp, XeLaTeX.**
 Author: Pitarn Rungsiyapornratana ([ORCID 0009-0004-6411-2201](https://orcid.org/0009-0004-6411-2201)) · [Zenodo (all versions)](https://doi.org/10.5281/zenodo.20692157) · [OSF](https://osf.io/2ac8x) · [OSF pre-registration — falsifiers](https://doi.org/10.17605/OSF.IO/CN3B4)
 
-**New here?** Pages 1 to 12 of [`LMU_V3_35_consolidated.pdf`](LMU_V3_35_consolidated.pdf) are complete in themselves: the whole round, its formulas, and a table against 33 measured things. [STORY.md](STORY.md) is the plain-language telling of the older V3.28 picture; the start of a zone, the arena and the ending have changed since.
+**New here?** Pages 1 to 13 of [`LMU_V3_35_consolidated.pdf`](LMU_V3_35_consolidated.pdf) are complete in themselves: the whole round, its formulas, and a table against 33 measured things. [STORY.md](STORY.md) is the plain-language telling of the older V3.28 picture; the start of a zone, the arena and the ending have changed since.
 
 ## What this is
 
 LMU is a **worldview-level synthesis, not a new predictive theory**: it wires *established, cited* physics into one coherent cyclic picture and then subjects the wiring to falsifiers. Every mechanism belongs to its published owner (attribution rule R7 is enforced throughout the document); the framework's own contributions are the conventions, the read-acrosses, and the wiring.
 
-**The cycle in one paragraph (V3.35).** The arena U0 is endless, still and at a floor of exactly zero, empty but for what dead zones leave in it `[Design]`. Loose remains gather there, slowly and with no deadline, like scraps of paper on water, until the pile is too dense to hold (the author's picture; clumps that tighten by themselves: Lynden-Bell & Wood 1968) `[Hypothesis]`. Among the remains are small balls of something extremely cold, each in one single state and with no edge (boson stars: Kaup 1968; Ruffini & Bonazzola 1969). When balls meet and join past ~9.4 g they cannot hold themselves up: the pile falls in, is pressed to the ceiling and flips all at once (loop quantum cosmology: Ashtekar, Pawlowski & Singh 2006). That throws its field onto a high plateau, where space widens and is made even (Starobinsky 1980; Guth 1981; Kallosh & Linde 2013), and the plateau ends in a burst of heat. From U0 all this is a hole of ~10⁻²⁹ m and a flash: a few grams in, the same few grams out (Arnowitt, Deser & Misner 1962; Blau, Guendelman & Guth 1987). Inside runs a zone like ours: elements, first light, stars, and the black-hole ladder L4 → L3 → L2 → L1. In the end its push (usually called dark energy; here only a name) fades and its last holes evaporate (Hawking 1974). What is left is endless, still and at zero: it has become U0. The order of the steps is the author's; the physics in each belongs to the owners named. The loop as a whole is `[Hypothesis]`.
+**The cycle in one paragraph (V3.35).** The arena U0 is endless, still and at a floor of exactly zero, empty but for what dead zones leave in it `[Design]`. Loose remains gather there, slowly and with no deadline, like scraps of paper on water, until the pile is too dense to hold (the author's picture; clumps that tighten by themselves: Lynden-Bell & Wood 1968) `[Hypothesis]`. When balls meet it goes as with black holes that merge: some join, some are thrown out, some lose a part (the author's picture; numbers in the document under C4). Among the remains are small balls of something extremely cold, each in one single state and with no edge (boson stars: Kaup 1968; Ruffini & Bonazzola 1969). When balls meet and join past ~9.4 g they cannot hold themselves up: the pile falls in, is pressed to the ceiling and flips all at once (loop quantum cosmology: Ashtekar, Pawlowski & Singh 2006). That throws its field onto a high plateau, where space widens and is made even (Starobinsky 1980; Guth 1981; Kallosh & Linde 2013), and the plateau ends in a burst of heat. From U0 all this is a hole of ~10⁻²⁹ m and a flash: a few grams in, the same few grams out (Arnowitt, Deser & Misner 1962; Blau, Guendelman & Guth 1987). Inside runs a zone like ours: elements, first light, stars, and the black-hole ladder L4 → L3 → L2 → L1. In the end its push (usually called dark energy; here only a name) fades and its last holes evaporate (Hawking 1974). What is left is endless, still and at zero: it has become U0. The order of the steps is the author's; the physics in each belongs to the owners named. The loop as a whole is `[Hypothesis]`.
 
 **What changed since V3.32.** The older text let the last survivor's flash light a field that is already on its plateau. The two are now one road: a dying hole passes the same critical point, 8.3 g, just before its end. Penrose's conformal rescaling stays in the document as the alternative.
 
@@ -126,7 +126,7 @@ xelatex LMU_V3_35_consolidated.tex
 xelatex LMU_V3_35_consolidated.tex
 ```
 
-Expected: 0 errors, 155 pages, 26 equation environments (33 numbered display equations including align rows); the formulas of the front part are not numbered.
+Expected: 0 errors, 156 pages, 26 equation environments (33 numbered display equations including align rows); the formulas of the front part are not numbered.
 
 ## Cite
 
