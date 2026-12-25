@@ -1217,6 +1217,21 @@ Adds to the row on lighter dark matter in topic 77. That one counted only the be
 
 ---
 
+## 79. Not proved is not refuted: bridges are kept — ยังพิสูจน์ไม่ได้ ไม่เท่ากับถูกหักล้าง
+
+**Author's line:** a file he passed on, another AI's answer to him, with the rule that no assumption of LMU may be struck out only because it has no evidence yet; the reason for closing it has to be shown. [Author] as the decision to take it up (2026-12-25); that a theory falls by a clash and not by lack of proof: Popper 1934†; that a young programme is given time: Lakatos 1970† → [Hybrid]. LMU had half of it already, in the rule for dead ends since V3.33. Written into V3.35, Part 0.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Three ways to close (ปิดได้สามทาง) | A measurement; a number worked out from measurements; or the idea breaks inside itself. A model alone makes a tie | rule of V3.33, now for all entries | rule |
+| The other side (อีกด้านของกฎ) | Not being refuted gives no weight, and nothing kept this way is shown as a finding | the same file | rule |
+| Bridge (ข้อต่อ) | A join between two pieces of physics that is LMU's own. Kept while unproved; it has to say what would break it. Five of them: burst → cold remains; balls → pile; fall → flip; flip → plateau; still inside → U0 | name from the file; the condition added here | new label |
+| The old dead ends held against it (ไล่ทางตันเก่า) | None had been closed for mere lack of evidence. Four reasons had lapsed: C2 (core let go at the end) and C5 (3) (core that opens outward) are ties; C4 (c) (mass gathers until it gives way) is open again and is the road of V3.35; E36 stays closed, for the reason of E53 | V3.35, Part VIII | [Auditor] |
+| A label that was too strong (ป้ายที่แรงเกิน) | "A hole evaporates and leaves nothing" was [Fact] in Part III. No hole has been seen to evaporate, so [Fact-theory] | Dvali et al. 2020 for the other view | [Fact] that none is seen |
+| What the rule does not save (ที่กฎนี้ไม่ช่วย) | Something that breaks inside itself. The cold balls of V3.35 do: the same quanta would have to vanish at the burst and to last 2×10⁵⁵ years. The mechanism has to change, the bridge stays | topics 74 and 75 | [Fact-eq] in the chain |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1276,3 +1291,4 @@ Adds to the row on lighter dark matter in topic 77. That one counted only the be
 34. 2026-12-25: in topic 73 and in chat, said that a part did not catch fire because a surplus of one kind has no partner to meet, as if burning by meeting were enough. For loose quanta as heavy as those of the first field it is not: 10¹¹ to 10¹⁶ times too much would be left. They have to die alone and hand their count on. Topic 74.
 35. 2026-12-25: V3.35 (front part, D.2, with C4 and C8) lets the same quanta vanish at the burst and last for 10⁵⁵ years in cold balls. If they die alone, the balls die too; if they burn only by meeting, too much is left. Not yet changed in the document. Topic 74.
 36. 2026-12-25: V3.35 took the T-model into the chain and left standing, in Part VII, the note of V3.31 that the whole file uses the E-model and not the T-model. It also did not say that C3 depends on that choice. The author found it. Corrected the same day: the T-model is now the plateau of the whole file (author's decision), with one note in place of the old one; topic 27. The auditor had also repeated "Part VIII" for that note; it stands in Part VII.
+37. 2026-12-25: told the author, after a recheck of V3.35, that two things were still open in it. The old dead ends had not been held against the newer parts: four closing reasons had lapsed and one label in Part III was too strong. Found the same morning, after the author passed on the rule of topic 79. Corrected in V3.35.

@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20692157.svg)](https://doi.org/10.5281/zenodo.20692157)
 
-**Current version: V3.35 (2026-12-24) — 152 pp, XeLaTeX.**
+**Current version: V3.35 (2026-12-24, last edited 2026-12-25) — 153 pp, XeLaTeX.**
 Author: Pitarn Rungsiyapornratana ([ORCID 0009-0004-6411-2201](https://orcid.org/0009-0004-6411-2201)) · [Zenodo (all versions)](https://doi.org/10.5281/zenodo.20692157) · [OSF](https://osf.io/2ac8x) · [OSF pre-registration — falsifiers](https://doi.org/10.17605/OSF.IO/CN3B4)
 
 **New here?** Pages 1 to 10 of [`LMU_V3_35_consolidated.pdf`](LMU_V3_35_consolidated.pdf) are complete in themselves: the whole round, its formulas, and a table against 33 measured things. [STORY.md](STORY.md) is the plain-language telling of the older V3.28 picture; the start of a zone, the arena and the ending have changed since.
@@ -28,15 +28,18 @@ Every load-bearing statement in the document carries a label:
 - **[Design]** — structural choice,
 - **[Open]** — unsolved,
 - **[Dead-end]** — failed (kept as failure logs),
-- **[Auditor]** — editor addition.
+- **[Auditor]** — editor addition,
+- **[Bridge]** — a join between two pieces of physics that is LMU's own: a hypothesis the round cannot do without. It names what would break it (table of five in Part 0).
 
 *(Working alias in session logs: Fact-eq ≡ Fact-theory with the checkable numbers shown.)*
+
+**Not proved is not refuted.** An idea is closed only by a measurement, by a number worked out from measurements, or because it breaks inside itself; if only a model speaks against it, it is a tie. It gains no weight by not being refuted, either.
 
 Dead ends are kept, not deleted (failure logs); rebuttals are tested for wrong-population sampling (R8); "verdict right, numbers wrong" is treated as the worst failure mode (R6).
 
 ## Verification culture
 
-Independent recomputation, not self-citation: the physics-constant spine is re-derived from CODATA (Hawking temperature, evaporation time, Bekenstein–Hawking and Zurek 4/3 entropies, Nariai ceiling); the dark-energy sector is re-integrated from the Klein–Gordon equation (6/6 (w₀, wₐ) rows reproduced to three decimals, no phantom crossing — Vikman); dimensional audits pass 13/13; the relic-galaxy statistics reproduce exactly from the published dynamical masses. Verification scripts live in `/code` (the index at the end of the document names all 94; 8 from June 2026 were never kept). Start with `lmu_chain.py`, which runs the whole round and prints it against measurement; `cold_ball_and_flip.py` and `push_fit.py` (needs the public tables of [CobayaSampler](https://github.com/CobayaSampler)) are its two longer integrations. The backbone: `verify_all.py` (CODATA spine, Klein–Gordon m-scan, relic statistics, N_Q budget, tex integrity) and `lmu_endgame_repro.py` (Result-2 endgame run provenance).
+Independent recomputation, not self-citation: the physics-constant spine is re-derived from CODATA (Hawking temperature, evaporation time, Bekenstein–Hawking and Zurek 4/3 entropies, Nariai ceiling); the dark-energy sector is re-integrated from the Klein–Gordon equation (6/6 (w₀, wₐ) rows reproduced to three decimals, no phantom crossing — Vikman); dimensional audits pass 13/13; the relic-galaxy statistics reproduce exactly from the published dynamical masses. Verification scripts live in `/code` (the index at the end of the document names all 98; 8 from June 2026 were never kept). Start with `lmu_chain.py`, which runs the whole round and prints it against measurement; `cold_ball_and_flip.py` and `push_fit.py` (needs the public tables of [CobayaSampler](https://github.com/CobayaSampler)) are its two longer integrations. The backbone: `verify_all.py` (CODATA spine, Klein–Gordon m-scan, relic statistics, N_Q budget, tex integrity) and `lmu_endgame_repro.py` (Result-2 endgame run provenance).
 
 ## Pre-registered falsifier lines
 
@@ -51,9 +54,9 @@ These lines (plus **F5** — the predicted *absence* of CCC-style Hawking points
 
 The twelve links of V3.35 join, each taking what the one before gives (`code/lmu_chain.py`). **Joined is not proved.** The chain closes only with these, and none of them is confirmed by a measurement:
 
-- **Cold balls left over from the burst** `[Open]`: at least 3 in 10 million of a galaxy's dark matter must be such balls for one birth per galaxy. Nobody has computed how many a burst leaves. This is the weakest link.
+- **Cold balls left over from the burst** `[Open]`: at least 3 in 10 million of a galaxy's dark matter must be such balls for one birth per galaxy. Nobody has computed how many a burst leaves. As written it also breaks inside itself: the same quanta would have to vanish at the burst and to last in the balls, so the mechanism has to change (Part 0, bridge 1). This is the weakest link.
 - **The ceiling and the flip** `[Hypothesis]`, from loop quantum cosmology, which no measurement has tested. Needed: a ceiling more than ~120 times above the density of the plateau.
-- **A plateau field whose charge is kept** `[Hypothesis]`: without the charge a cold ball lasts ~10⁻²⁴ s.
+- **A plateau field whose charge is kept** `[Hypothesis]`: the T-model of the α-attractors at α = 1, V = V₀ tanh²(|φ|/√6 M_P) (Kallosh & Linde 2013). Without the charge a cold ball lasts ~10⁻²⁴ s; with the E-model (Starobinsky) the ball is too small to start a zone (`code/plateau_family_check.py`).
 - **That the inside, once still, is the same U0** `[Hypothesis]`: it has every mark of U0, but the door is gone and it cannot be checked.
 - **The push, and that it ends** `[Hypothesis]`. **The first energy in U0** `[Hypothesis]`, a starting assumption.
 
@@ -61,7 +64,7 @@ The twelve links of V3.35 join, each taking what the one before gives (`code/lmu
 
 - the local expansion rate, 73.50 ± 0.81 km/s/Mpc, against 66.9 with the pinned field (7.5σ) and 68.2 with a constant push (6.2σ). Two measurements contradict each other here, so no model of the push can meet both;
 - lithium, as for every hot start;
-- the tilt of the first light, 1.9σ off, and 3.6σ once DESI's distances are added; curvature, 2.1σ.
+- the tilt of the first light, 1.9σ off, and 3.6σ once DESI's distances are added. That second step comes from taking dark matter to weigh the same at all times and closes if field A sets its mass `[Hypothesis]` (Part VII, "The tilt taken apart"; `code/tilt_from_974_to_962_check.py`); curvature, 2.1σ.
 
 **The older roads, kept in the document:** the *wiring* (ω, the prior aeon's conformal factor, is the inflaton) `[Hypo → soft/favoured]`, which the chain does not use, and the *chance per flash* `[Hypothesis, no value]`. In the chain the chance per try is one for a cold ball past its limit; what is unknown is how many such balls there are.
 
@@ -123,7 +126,7 @@ xelatex LMU_V3_35_consolidated.tex
 xelatex LMU_V3_35_consolidated.tex
 ```
 
-Expected: 0 errors, 152 pages, 26 equation environments (33 numbered display equations including align rows); the formulas of the front part are not numbered.
+Expected: 0 errors, 153 pages, 26 equation environments (33 numbered display equations including align rows); the formulas of the front part are not numbered.
 
 ## Cite
 

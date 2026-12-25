@@ -3,7 +3,7 @@ message: "If you use or discuss this framework, please cite it as below."
 type: dataset
 title: "Loop Mega Universe (LMU): a cyclic black-hole cosmology framework"
 version: "3.35"
-date-released: "2026-12-24"
+date-released: "2026-12-25"
 authors:
   - family-names: "Rungsiyapornratana"
     given-names: "Pitarn"
@@ -29,9 +29,9 @@ abstract: >
   as in. Inside, the black-hole ladder L4 to L1 runs until the push behind the
   expansion fades and the last holes evaporate; what is left is U0 again. V3.35 joins
   the round in twelve links of formulas and holds it against 33 measured things.
-  Joined is not proved: the loop as a whole is a hypothesis. Mandatory eight-tag
+  Joined is not proved: the loop as a whole is a hypothesis. Mandatory nine-tag
   status labelling (Fact, Fact-theory, Hypothesis, Speculation, Design, Open,
-  Dead-end, Auditor), attribution to the owning literature throughout, and
+  Dead-end, Auditor, Bridge), attribution to the owning literature throughout, and
   pre-registered falsifier lines (DESI-Y5 dark energy; BHEX-era black-hole spin;
   LiteBIRD-era tensor ratio, plateau band 0.0018-0.009, V3.35 forecast 0.0041-0.0043).
 keywords:
