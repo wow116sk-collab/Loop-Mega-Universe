@@ -16,7 +16,7 @@ joint between two rounds (3.34, 3.35).
 
 **3.35, the loop in formulas** (the author asked for every step to be joined to the next)
 
-- **Pages 1 to 10 are complete in themselves:** the round, twelve links in which the result
+- **Pages 1 to 12 are complete in themselves:** the round, twelve links in which the result
   of one is the start of the next, a check that the round closes, a book of all other
   formulas with owners and scripts, and a table against 33 measured things.
 - **The critical point has a number**, from the strength of the ripples in the first light:
@@ -46,6 +46,12 @@ joint between two rounds (3.34, 3.35).
 - **Known clash, now said in the text:** the quanta of the first field cannot both vanish at the
   burst and last 2e55 years in cold balls (Part 0, bridge 1). [Open]; a candidate mechanism is in
   the keyword log, topic 75.
+- **How the pile forms is back in the text** (at the author's word, 2026-12-25): loose remains gather
+  in U0 like scraps of paper on water until the pile is too dense to hold. The editor had lost it
+  twice: V3.5 left out section 12.4 of V3.4 and kept only a pointer to it, and 3.35 as first issued
+  put balls that meet in the place of the gathering step of 3.34 without saying so. Now in the front
+  part, under C4 with numbers, in Part III (12.4 restored), bridge 1 and the table of owners. No
+  number of C1 to C12 and no falsifier changes. (`code/paper_on_water_check.py`)
 - **Layout:** lines that ran past the right margin on eleven pages, on five of them off the paper
   (some since 3.29), are set anew without a change of wording.
 - **Withdrawn, the editor's errors of 3.34** (E59 to E62): that "in equals out" forbids growth
@@ -78,7 +84,7 @@ to E48.
   `review/LMU_SYNTHESIS_2026-07-07.md`, `review/PROOF_STATUS_LEDGER.md`,
   `review/KEYWORD_LOG.md` (topics 57 to 68). New: `review/SUMMARY_AND_DEADLOG_2026-12-24.md`.
   STORY.md still tells V3.28 and says so.
-- Checks: `verify_all.py --tex --full` ALL PASS; XeLaTeX 0 errors, 153 pp.
+- Checks: `verify_all.py --tex --full` ALL PASS; XeLaTeX 0 errors, 155 pp.
 
 ## v3.32 — 2026-12-17
 
