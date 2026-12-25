@@ -2,20 +2,20 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20692157.svg)](https://doi.org/10.5281/zenodo.20692157)
 
-**Current version: V3.35 (2026-12-24, last edited 2026-12-25) — 156 pp, XeLaTeX.**
+**Current version: V3.36 (2026-12-25) — 164 pp, XeLaTeX.**
 Author: Pitarn Rungsiyapornratana ([ORCID 0009-0004-6411-2201](https://orcid.org/0009-0004-6411-2201)) · [Zenodo (all versions)](https://doi.org/10.5281/zenodo.20692157) · [OSF](https://osf.io/2ac8x) · [OSF pre-registration — falsifiers](https://doi.org/10.17605/OSF.IO/CN3B4)
 
-**New here?** Pages 1 to 13 of [`LMU_V3_35_consolidated.pdf`](LMU_V3_35_consolidated.pdf) are complete in themselves: the whole round, its formulas, and a table against 33 measured things. [STORY.md](STORY.md) is the plain-language telling of the older V3.28 picture; the start of a zone, the arena and the ending have changed since.
+**New here?** Pages 1 to 17 of [`LMU_V3_36_consolidated.pdf`](LMU_V3_36_consolidated.pdf) are complete in themselves: the whole round, its formulas, and a table against 34 measured things. [STORY.md](STORY.md) is the plain-language telling of the older V3.28 picture; the start of a zone, the arena and the ending have changed since.
 
 ## What this is
 
 LMU is a **worldview-level synthesis, not a new predictive theory**: it wires *established, cited* physics into one coherent cyclic picture and then subjects the wiring to falsifiers. Every mechanism belongs to its published owner (attribution rule R7 is enforced throughout the document); the framework's own contributions are the conventions, the read-acrosses, and the wiring.
 
-**The cycle in one paragraph (V3.35).** The arena U0 is endless, still and at a floor of exactly zero, empty but for what dead zones leave in it `[Design]`. Loose remains gather there, slowly and with no deadline, like scraps of paper on water, until the pile is too dense to hold (the author's picture; clumps that tighten by themselves: Lynden-Bell & Wood 1968) `[Hypothesis]`. When balls meet it goes as with black holes that merge: some join, some are thrown out, some lose a part (the author's picture; numbers in the document under C4). Among the remains are small balls of something extremely cold, each in one single state and with no edge (boson stars: Kaup 1968; Ruffini & Bonazzola 1969). When balls meet and join past ~9.4 g they cannot hold themselves up: the pile falls in, is pressed to the ceiling and flips all at once (loop quantum cosmology: Ashtekar, Pawlowski & Singh 2006). That throws its field onto a high plateau, where space widens and is made even (Starobinsky 1980; Guth 1981; Kallosh & Linde 2013), and the plateau ends in a burst of heat. From U0 all this is a hole of ~10⁻²⁹ m and a flash: a few grams in, the same few grams out (Arnowitt, Deser & Misner 1962; Blau, Guendelman & Guth 1987). Inside runs a zone like ours: elements, first light, stars, and the black-hole ladder L4 → L3 → L2 → L1. In the end its push (usually called dark energy; here only a name) fades and its last holes evaporate (Hawking 1974). What is left is endless, still and at zero: it has become U0. The order of the steps is the author's; the physics in each belongs to the owners named. The loop as a whole is `[Hypothesis]`.
+**The cycle in one paragraph (V3.36).** The arena U0 is endless, still and at a floor of exactly zero, empty but for what dead zones leave in it `[Design]`. Loose remains gather there, slowly and with no deadline, like scraps of paper on water, until the pile is too dense to hold (the author's picture; clumps that tighten by themselves: Lynden-Bell & Wood 1968) `[Hypothesis]`. Most of them are light grains of dark matter that push one another a little. The middle of such a clump becomes one ball in a single state, with no edge (boson stars: Kaup 1968; Ruffini & Bonazzola 1969; with a push of their own: Colpi, Shapiro & Wasserman 1986), and it goes on growing until, at about thirteen Earths, it cannot hold itself up. It falls in all at once. On the way down the grains are pressed together into the heavy quanta of another field (light grains pressed into heavy ones: after Kaplan & Nelson 1986; Alexander & Biswas 2009), the fall is stopped at the ceiling and flips (loop quantum cosmology: Ashtekar, Pawlowski & Singh 2006). That throws the heavy field onto a high plateau, where space widens and is made even (Starobinsky 1980; Guth 1981; Kallosh & Linde 2013), and the plateau ends in a burst of heat that leaves new light grains behind. From U0 all this is a black hole 24 cm across, which gives back all that it took over ~10⁵⁴ years and ends in a flash (Hawking 1974; Arnowitt, Deser & Misner 1962; Blau, Guendelman & Guth 1987). Inside runs a zone like ours: elements, first light, stars, and the black-hole ladder L4 → L3 → L2 → L1. In the end its push (usually called dark energy; here only a name) fades and its last holes evaporate. What is left is endless, still and at zero: it has become U0, and the grains in it gather again. The order of the steps is the author's; the physics in each belongs to the owners named. The loop as a whole is `[Hypothesis]`.
 
-**What changed since V3.32.** The older text let the last survivor's flash light a field that is already on its plateau. The two are now one road: a dying hole passes the same critical point, 8.3 g, just before its end. Penrose's conformal rescaling stays in the document as the alternative.
+**What changed since V3.35.** There the pile was a ball of ~9.4 g made of the plateau field itself. That broke inside itself: the same quanta had to vanish at the burst and to last in the balls. Now two things share the work, a light grain that lasts and a heavy field that vanishes and is made anew under pressure. Gaps that others have already worked on are filled from print, with their names (front part, section E), and a sky with no push at all was held against the data and fails (`code/no_push_fit.py`). The older roads stay in the document: V3.35 as deposited, the last survivor's flash, and Penrose's conformal rescaling.
 
-**Two axioms** in the older parts: the substrate (q) and Λ (a constant; no origin mechanism sought). What the chain of V3.35 assumes is listed in its front part, D. Dark matter is *not* a given — it is re-created each aeon at the hot boundary as a collisionless thermal relic, symmetric with baryons.
+**Two axioms** in the older parts: the substrate (q) and Λ (a constant; no origin mechanism sought). What the chain of V3.36 assumes is listed in its front part, D; there dark matter is the light grain ψ. Dark matter is *not* a given — it is re-created each aeon at the hot boundary as a collisionless thermal relic, symmetric with baryons.
 
 ## Methodology (labels or it didn't happen)
 
@@ -46,27 +46,29 @@ Independent recomputation, not self-citation: the physics-constant spine is re-d
 - **F1 — dark energy:** a canonical thawing field can match DESI DR2's w₀ *or* wₐ, not both (document shows the full m-scan); **DESI-Y5 (~2027)** sharpens or breaks this.
 - **F2 — black-hole spin:** survivor/BCG spin history; next-generation EHT / **BHEX era (2030s)**. Current inventory already logs M87* polarimetry (Wong et al. 2025) disfavouring high spin as an *offsetting* flag.
 - **F3 —** re-scoped: the P(k) re-initialization falsifier was ruled and re-scoped at V3.12 (see in-document revision history).
-- **F4 — single-instanton origin signature** ("Open, flat, smooth by one instanton — and a clean F4"): registered as r ≈ 0.0037 (the α=1 spine) within the plateau band **0.0018–0.009** on the (n_s, r) locus — 0.009 is the α=2.44 upper edge of the 10¹⁶ GeV ignition scale — against the current bound r < 0.034 (95% CL, 2025 combined Planck+SPT-3G+ACT+BICEP/Keck); **LiteBIRD-class** sensitivity tests it. The band does not move; inside it the chain of V3.35 forecasts **r = 0.0041–0.0043** with n_s = 0.9618–0.9624, and it breaks above 0.006 or below 0.003.
+- **F4 — single-instanton origin signature** ("Open, flat, smooth by one instanton — and a clean F4"): registered as r ≈ 0.0037 (the α=1 spine) within the plateau band **0.0018–0.009** on the (n_s, r) locus — 0.009 is the α=2.44 upper edge of the 10¹⁶ GeV ignition scale — against the current bound r < 0.034 (95% CL, 2025 combined Planck+SPT-3G+ACT+BICEP/Keck); **LiteBIRD-class** sensitivity tests it. The band does not move; inside it the chain of V3.36 forecasts **r = 0.0039–0.0043** with n_s = 0.9618–0.9634, and it breaks above 0.006 or below 0.003.
 
 These lines (plus **F5** — the predicted *absence* of CCC-style Hawking points / concentric circles — and **F6** — registered as a tiny-positive-de-Sitter endgame, falsified by a future AdS transition; since V3.33 LMU takes the floor as exactly zero, so F6 keeps its falsifying line and loses its prediction, a model change logged before the data) are **pre-registered on OSF** with fixed, immutable thresholds, before the deciding data: **[doi.org/10.17605/OSF.IO/CN3B4](https://doi.org/10.17605/OSF.IO/CN3B4)** (see `FALSIFIERS_preregistration_V3.28.pdf`).
 
 ## What is open (owned, not hidden)
 
-The twelve links of V3.35 join, each taking what the one before gives (`code/lmu_chain.py`). **Joined is not proved.** The chain closes only with these, and none of them is confirmed by a measurement:
+The twelve links of V3.36 join, each taking what the one before gives (`code/lmu_chain_psi.py`, `code/lmu_chain.py`). **Joined is not proved.** The chain closes only with these, and none of them is confirmed by a measurement:
 
-- **Cold balls left over from the burst** `[Open]`: at least 3 in 10 million of a galaxy's dark matter must be such balls for one birth per galaxy. Nobody has computed how many a burst leaves. As written it also breaks inside itself: the same quanta would have to vanish at the burst and to last in the balls, so the mechanism has to change (Part 0, bridge 1). This is the weakest link.
-- **The ceiling and the flip** `[Hypothesis]`, from loop quantum cosmology, which no measurement has tested. Needed: a ceiling more than ~120 times above the density of the plateau.
-- **A plateau field whose charge is kept** `[Hypothesis]`: the T-model of the α-attractors at α = 1, V = V₀ tanh²(|φ|/√6 M_P) (Kallosh & Linde 2013). Without the charge a cold ball lasts ~10⁻²⁴ s; with the E-model (Starobinsky) the ball is too small to start a zone (`code/plateau_family_check.py`).
-- **That the inside, once still, is the same U0** `[Hypothesis]`: it has every mark of U0, but the door is gone and it cannot be checked.
-- **The push, and that it ends** `[Hypothesis]`. **The first energy in U0** `[Hypothesis]`, a starting assumption.
+- **Dark matter is such a grain** `[Hypothesis]`: a boson of 5.03 GeV that pushes its own kind. Owed: why it is so light beside the heavy field, and what keeps its count for 2×10²⁸ years. Candidates for both are in print (front part, section E).
+- **What the burst leaves** `[Open]`: one grain in 10⁸ has to be left when the rest vanish in pairs, and the light of those has to go somewhere that does not show.
+- **The ceiling and the flip** `[Hypothesis]`, from loop quantum cosmology, which no measurement has tested. Needed: a ceiling more than ~90 times above the density of the plateau.
+- **A plateau field that light grains can make** `[Hypothesis]`: the T-model of the α-attractors at α = 1, V = V₀ tanh²(|Φ|/√6 M_P) (Kallosh & Linde 2013).
+- **That the hole lasts** `[Hypothesis]`: the loop needs the long life, ~10⁵⁴ years. One disputed reading of the theory behind the ceiling opens a hole of dust after ~10¹⁷ years; if a hole with a zone in it did that, the loop would break (`code/hole_life_conditions_check.py`).
+- **That the inside, once still, is the same U0** `[Hypothesis]`: it has every mark of U0, but it cannot be checked from here.
+- **The push, and that it ends** `[Hypothesis]`: it belongs to the zone, not to U0. **The first energy in U0** `[Hypothesis]`, a starting assumption.
 
-**Against measurement.** Of 33 measured things 25 fit. Not in agreement:
+**Against measurement.** Of 34 measured things 26 fit. Most of these come out the same in the standard account of the sky, so they are no support for LMU by themselves. Not in agreement:
 
 - the local expansion rate, 73.50 ± 0.81 km/s/Mpc, against 66.9 with the pinned field (7.5σ) and 68.2 with a constant push (6.2σ). Two measurements contradict each other here, so no model of the push can meet both;
 - lithium, as for every hot start;
-- the tilt of the first light, 1.9σ off, and 3.6σ once DESI's distances are added. That second step comes from taking dark matter to weigh the same at all times and closes if field A sets its mass `[Hypothesis]` (Part VII, "The tilt taken apart"; `code/tilt_from_974_to_962_check.py`); curvature, 2.1σ.
+- the tilt of the first light, 1.9σ off, and 3.6σ once DESI's distances are added (1.5 and 3.2σ with the hottest burst that the chain allows). That second step comes from taking dark matter to weigh the same at all times and closes if field A sets its mass `[Hypothesis]` (Part VII, "The tilt taken apart"; `code/tilt_from_974_to_962_check.py`); curvature, 2.1σ.
 
-**The older roads, kept in the document:** the *wiring* (ω, the prior aeon's conformal factor, is the inflaton) `[Hypo → soft/favoured]`, which the chain does not use, and the *chance per flash* `[Hypothesis, no value]`. In the chain the chance per try is one for a cold ball past its limit; what is unknown is how many such balls there are.
+**The older roads, kept in the document:** the *wiring* (ω, the prior aeon's conformal factor, is the inflaton) `[Hypo → soft/favoured]`, which the chain does not use, and the *chance per flash* `[Hypothesis, no value]`. In the chain a round pile that falls in starts a zone in every run of the main road; what is unknown is how large and dense the clumps are that reach U0.
 
 **Field-wide, not LMU-private:** de Sitter stability, the swampland, the measure problem, the value of the vacuum energy. That a floor of *exactly* zero is chosen and not derived is LMU's own debt again since V3.33. Single source of truth for open-item status: `review/LMU_SYNTHESIS_2026-07-07.md`.
 
@@ -80,6 +82,7 @@ DESI DR2 (arXiv:2503.14738) · six-relic compilation Cohn et al. 2025 (arXiv:250
 
 | Version | Date | One-liner |
 |---|---|---|
+| 3.36 | 2026-12-25 | **The light grain all along the chain** (author's decision: ψ is a boson). The pile that falls in is now ~13 Earths of light dark grains and not a 9.4 g ball of the plateau field; its hole is 24 cm across and lasts ~10⁵⁴ years; C3 to C8 written anew, one script for the round (`code/lmu_chain_psi.py`). New: section E, ten gaps filled from the work of others, with names; no push at all (timescape) held against DESI DR2, supernovae and the first light, and it fails (E65); field A is zero in U0 and every zone has its own, with what can lift it; what the loop asks of the life of the hole. Two outside reviews taken in. Forecast r = 0.0039 to 0.0043; no threshold moved. V3.35 kept as the rollback point |
 | 3.35 | 2026-12-24 | **The loop in formulas:** twelve links, each taking what the one before gives; a book of all other formulas with owners and scripts; a table against 33 measured things. The critical point gets a number (9.4 g for a cold ball, 8.3 g for a dying hole) from the strength of the ripples in the first light; 40 of 40 flip runs reach the plateau; the push fitted directly to DESI DR2, the first light and four supernova sets. The editor's errors of 3.34 withdrawn (E59–E62). F4 tests the author's road again; no threshold moved. V3.32 kept as the rollback point |
 | 3.34 | 2026-12-24 | Working step, not deposited on its own: a front part that stands alone; the pile that flips; zones of every age; disorder makes the time of U0 run; blind spots against the latest data; dead-ends E49–E58; index of scripts. Its reading that "in equals out" forbids growth inside a zone was wrong and is withdrawn in 3.35 |
 | 3.33 | 2026-12-24 | Working step, not deposited on its own: audit of 3.32. **Floor exactly zero** (author's decision); "dark energy" is a name here and not a finding; the finite entropy ceiling and F6's prediction withdrawn; the in-plane kick added to the recoil formula; rings that cross in U0; supplement on how the holes move and on the edge of sight; dead-ends E21–E48 |
@@ -94,19 +97,19 @@ DESI DR2 (arXiv:2503.14738) · six-relic compilation Cohn et al. 2025 (arXiv:250
 | 3.24 | 2026-07-02 | Negentropy/arrow homing (Frautschi gap, Eddington arrow, timeless Coleman bridge, Page-returned scramble); one-flash-one-aeon convention; Boddy–Carroll–Pollack citation repair |
 | 3.23 | 2026-07-01 | Catalysis endpoint sharpened; the two open premises homed to the measure problem (Olum) and the Tolman conundrum (Steinhardt–Turok / Ijjas–Steinhardt / Pavlović–Sossich); Problem A sharpened to Volovik-P>0 vs Carroll-P=0 |
 
-Full chain 3.4 → 3.35 lives inside the document's revision history.
+Full chain 3.4 → 3.36 lives inside the document's revision history.
 
 ## Repository layout
 
 ```
-LMU_V3_35_consolidated.tex    LaTeX source (current)
-LMU_V3_35_consolidated.pdf    compiled PDF (current)
-LMU_V3_32_consolidated.*      previous public version — rollback point (3.28 to 3.31 are kept too)
+LMU_V3_36_consolidated.tex    LaTeX source (current)
+LMU_V3_36_consolidated.pdf    compiled PDF (current)
+LMU_V3_35_consolidated.*      previous public version — rollback point (3.28 to 3.32 are kept too)
 LMU_V3_27_consolidated.tex    LaTeX source (older rollback)
 LMU_V3_27_consolidated.pdf    compiled PDF (older rollback)
 LMU_V3_26_consolidated.tex    LaTeX source (older rollback)
 LMU_V3_26_consolidated.pdf    compiled PDF (older rollback)
-figs/                         the 22 PNG figures (read via \graphicspath{{figs/}})
+figs/                         the PNG figures, 22 of them in use (read via \graphicspath{{figs/}})
 code/                         verification / run-provenance scripts
 LMU_Companion_draft_v0.1.md   plain-language companion (draft)
 LMU_companion_glossary.md     plain-language glossary
@@ -121,22 +124,22 @@ Robotic_Mining_Architecture_Notes.md   standalone notes (not part of the LMU cos
 XeLaTeX, **three times** (TOC, references and long tables settle on pass 3). XeLaTeX is the recommended engine (`fontspec` + Latin Modern OpenType fonts); the preamble also carries a pdfTeX fallback branch that loads `lmodern`. Keep the figure PNGs in `figs/` next to the `.tex` (`\graphicspath{{figs/}}` is set in the preamble).
 
 ```
-xelatex LMU_V3_35_consolidated.tex
-xelatex LMU_V3_35_consolidated.tex
-xelatex LMU_V3_35_consolidated.tex
+xelatex LMU_V3_36_consolidated.tex
+xelatex LMU_V3_36_consolidated.tex
+xelatex LMU_V3_36_consolidated.tex
 ```
 
-Expected: 0 errors, 156 pages, 26 equation environments (33 numbered display equations including align rows); the formulas of the front part are not numbered.
+Expected: 0 errors, 164 pages, 26 equation environments (33 numbered display equations including align rows); the formulas of the front part are not numbered.
 
 ## Cite
 
 See `CITATION.cff` (GitHub's "Cite this repository" button), or cite the concept DOI, which always resolves to the latest version:
 
-> Rungsiyapornratana, P. (2026). *Loop Mega Universe (LMU): a cyclic black-hole cosmology framework* (V3.35). Zenodo. https://doi.org/10.5281/zenodo.20692157
+> Rungsiyapornratana, P. (2026). *Loop Mega Universe (LMU): a cyclic black-hole cosmology framework* (V3.36). Zenodo. https://doi.org/10.5281/zenodo.20692157
 
 ## บทคัดย่อ (ไทย)
 
-**Loop Mega Universe (LMU)** คือกรอบสังเคราะห์จักรวาลวิทยาเชิงวัฏจักรบนฟิสิกส์หลุมดำ (V3.35): U0 คือที่ว่างไม่สิ้นสุด นิ่ง พื้นเป็นศูนย์ มีซากของโซนเก่าลอยอยู่ ค่อยๆ มากองรวมกันแบบหลวมๆ เหมือนเศษกระดาษบนผิวน้ำ จนแน่นเกินจะพยุงไหว ในซากมีก้อนเย็นจัดไม่มีขอบ เมื่อก้อนมารวมกันเกิน ~9.4 กรัมจะพยุงตัวเองไม่ไหว ยุบจนถึงเพดานแล้วพลิกทีเดียว ข้างในยืดออกจนเรียบแล้วระเบิดเป็นความร้อน กลายเป็นโซนใหม่แบบที่เราอยู่ ส่วนจาก U0 จะเห็นแค่หลุมจิ๋วกับแฟลชหนึ่งที เข้าเท่าไรออกเท่านั้น โซนเดินไปตามบันไดหลุมดำ L4→L1 จนแรงผลักหมดและหลุมสุดท้ายระเหย ที่เหลือนิ่งและเป็นศูนย์ ก็คือ U0 อีกครั้ง ทั้งวงต่อกันด้วยสูตร 12 ข้อและเทียบกับสิ่งที่วัดได้ 33 รายการ การที่ต่อกันได้ไม่ได้แปลว่าพิสูจน์แล้ว กรอบนี้ประกาศตัวเป็น "เลนส์มอง" ไม่ใช่ทฤษฎีทำนายใหม่ ทุกกลไกอ้างเจ้าของในวรรณกรรม มีป้ายกำกับสถานะ 8 แบบ ([Fact]/[Fact-theory]/[Hypothesis]/[Speculation]/[Design]/[Open]/[Dead-end]/[Auditor]) ทุกข้อกล่าวอ้าง และมีจุดทดสอบที่ลงทะเบียนไว้ล่วงหน้า (DESI-Y5, BHEX, LiteBIRD)
+**Loop Mega Universe (LMU)** คือกรอบสังเคราะห์จักรวาลวิทยาเชิงวัฏจักรบนฟิสิกส์หลุมดำ (V3.36): U0 คือที่ว่างไม่สิ้นสุด นิ่ง พื้นเป็นศูนย์ มีซากของโซนเก่าลอยอยู่ ค่อยๆ มากองรวมกันแบบหลวมๆ เหมือนเศษกระดาษบนผิวน้ำ จนแน่นเกินจะพยุงไหว ซากส่วนใหญ่คือเม็ดมืดเบาที่ดันกันเองนิดๆ ตรงกลางกองกลายเป็นก้อนเดียวไม่มีขอบ โตไปจนหนักราว 13 เท่าของโลกก็พยุงตัวเองไม่ไหว ยุบทีเดียว ระหว่างยุบเม็ดเบาถูกอัดรวมเป็นเม็ดหนัก ไปถึงเพดานแล้วพลิก ข้างในยืดออกจนเรียบแล้วระเบิดเป็นความร้อน กลายเป็นโซนใหม่แบบที่เราอยู่และทิ้งเม็ดเบาไว้ให้รอบหน้า ส่วนจาก U0 จะเห็นเป็นหลุมดำกว้าง 24 ซม. ที่ค่อยๆ คายของคืนหมดในราว 10⁵⁴ ปี แล้วจบด้วยแฟลช เข้าเท่าไรออกเท่านั้น โซนเดินไปตามบันไดหลุมดำ L4→L1 จนแรงผลักหมดและหลุมสุดท้ายระเหย ที่เหลือนิ่งและเป็นศูนย์ ก็คือ U0 อีกครั้ง ทั้งวงต่อกันด้วยสูตร 12 ข้อและเทียบกับสิ่งที่วัดได้ 34 รายการ การที่ต่อกันได้ไม่ได้แปลว่าพิสูจน์แล้ว กรอบนี้ประกาศตัวเป็น "เลนส์มอง" ไม่ใช่ทฤษฎีทำนายใหม่ ทุกกลไกอ้างเจ้าของในวรรณกรรม มีป้ายกำกับสถานะ 9 แบบ ([Fact]/[Fact-theory]/[Hypothesis]/[Speculation]/[Design]/[Open]/[Dead-end]/[Auditor]/[Bridge]) ทุกข้อกล่าวอ้าง และมีจุดทดสอบที่ลงทะเบียนไว้ล่วงหน้า (DESI-Y5, BHEX, LiteBIRD)
 
 ## License
 

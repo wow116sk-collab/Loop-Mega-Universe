@@ -1,4 +1,4 @@
-# OPEN_PROBLEMS — the research map (V3.35 · updated 2026-12-24; observational snapshot 2026-07, F4 and distances 2026-12)
+# OPEN_PROBLEMS — the research map (V3.36 · updated 2026-12-25; observational snapshot 2026-07, F4 and distances 2026-12)
 
 LMU in its current state is a **map, not a finished theory**: a hybrid assembly of owned
 mechanisms (CCC · Starobinsky/α-attractors · ekpyrotic smoothing · anomaly-inflation program)
@@ -26,26 +26,31 @@ It contains no new physics — it condenses the internal ledgers for a reader ar
 
 ## 1. The genuinely-LMU open problems
 
-### 1.0 Since V3.35: what the chain still owes (governs 1a and 1b)
+### 1.0 Since V3.36: what the chain still owes (governs 1a and 1b)
 
-V3.35 joins the whole round in twelve links of formulas (`code/lmu_chain.py`; document, pages 1 to 13). The pile that
-flips and the plateau are one road. What it still owes:
+V3.36 joins the whole round in twelve links of formulas (`code/lmu_chain_psi.py`, `code/lmu_chain.py`; document, pages 1 to
+17). The pile that flips is ~13 Earths of light dark grains ψ. Gaps that others have worked on are filled from print in the
+front part, section E. What the chain still owes:
 
 | Open | Status | What would settle it |
 |---|---|---|
-| **What is left cold after the burst, and how it lasts** (bridge 1). As written the same quanta have to vanish at the burst and to last 2×10⁵⁵ years in the balls | `[Open]`, breaks inside itself: if they die alone a ball is gone in ~3×10⁻²⁶ s; if they burn only by meeting, 10¹¹ to 10¹⁶ times too much is left (`code/nature_leftover_scale_check.py`) | another mechanism. Candidate `[Hypo]`: light dark grains last, and a pile of them that falls in makes the heavy quanta anew (`code/remade_when_pressed_check.py`); worked out 2026-12-25: they are one field only if the grains were one wave before. As bosons that push one another they are, in every pile tried (`code/two_waves_handover_check.py`); as paired fermions only in a cooled pile with a finely set pull (`code/pairs_before_remaking_check.py`). Such grains gather by themselves in 10²² to 10³⁷ years (`code/ball_past_its_limit_check.py`). Open there: what keeps the grain at ~5 GeV and keeps its count; the remaking with a warm pile whose grains knock; how large and dense the lumps are that reach U0. Whether the grain is a boson is the author's to settle |
-| How many **cold balls** (one quantum state, no edge) a burst of heat leaves. One birth per galaxy needs at least 3×10⁻⁷ of its dark matter in them; one birth in all that we see, 5×10⁻¹³ | `[Open]`, the weakest link. Lumps and balls of the field after inflation are in print (Enqvist, Kasuya & Mazumdar 2002; Bastero-Gil, Cerezo & Rosa 2016; Eggemeier, Niemeyer & Easther 2021), their number for this field is not | a lattice run of the burst for a plateau field with a kept charge |
-| The **ceiling and the flip** (loop quantum cosmology) | `[Hypo]`, untested by any measurement. Needed: a ceiling more than ~120 times above the plateau | quantum gravity; collapse of a ball that is not perfectly even |
-| Is the inside, once still, **the same U0**? | `[Hypo]` (author). It has every mark of U0; the door is gone and it cannot be checked from here | possibly nothing |
-| The **push** and that it ends; the **first energy** in U0 | `[Hypo]` | DESI Y5 (F1) for the first; nothing known for the second |
-| A **window for the heat of the burst**, 3.5×10¹⁰ to 4×10¹¹ GeV | narrow: the tilt asks for a hot burst, balls need time to form | the tilt of the first light to ±0.002 |
+| **The excess of light grains**: one in 10⁸ has to be left when the rest vanish in pairs | `[Open]`; ways to make it are in print (Affleck & Dine 1985; Hertzberg & Karouby 2014; Cline, Puel & Toma 2020) | the size of the break of the charge on this plateau, worked out |
+| **Where the light of the vanished grains goes** | `[Open]`; at most 2.9% of the heat may stay dark, else a go-between has to turn it into ordinary light (dark photon ~1 GeV: Cohen, Phalen, Pierce & Zurek 2010) | detectors at 5 GeV; the count of light particles in the first light |
+| **Why the grain is so light (5.03 GeV)** and **what keeps its count** for 2×10²⁸ years | `[Hypo]`; candidates in print (weakly broken supersymmetry; a hidden gauge count: Krauss & Wilczek 1989, Batell 2011), at a price | a worked model that has both |
+| **Piles that turn or crash** instead of falling in round | `[Open]`; a ball at rest is round enough by itself, with 200 to 10⁶ times to spare. Whether a crash gives a hole and no zone is estimated, not run | runs with full gravity of such a pile, with the flip in it (Gupt & Singh 2013 for the ceiling) |
+| **How large and how dense the clumps are that reach U0** | `[Open]`; a thin pile as a whole gathers too slowly | the fate of small halos when the push has faded (Busha et al. 2003, 2005), run with ψ |
+| **How long the hole lasts** | `[Hypo]`: the loop needs ~10⁵⁴ years. One disputed reading of loop quantum gravity opens a hole of dust after ~M², here ~10¹⁷ years (Husain, Kelly, Santacruz & Wilson-Ewing 2022; against: Fazzini, Rovelli & Soltani 2023), and that life fails two of the four things that the loop asks (`code/hole_life_conditions_check.py`) | the same sum with a plateau inside |
+| The **ceiling and the flip** (loop quantum cosmology) | `[Hypo]`, untested by any measurement. Needed: a ceiling more than ~90 times above the plateau | quantum gravity |
+| Is the inside, once still, **the same U0**? | `[Hypo]` (author). It has every mark of U0 and it cannot be checked from here | possibly nothing |
+| The **push** and that it ends (it belongs to the zone; A is zero in U0); the **first energy** in U0 | `[Hypo]`. No push at all fails against DESI DR2 (`code/no_push_fit.py`) | DESI Y5 (F1) for the first; nothing known for the second |
 
-The number of balls replaces the *chance per flash* of 1b as the owed number: past its limit such a ball starts a zone in
-all 40 runs (`code/cold_ball_and_flip.py`). The *wiring* of 1a is not used by the chain; it stays with Penrose's rescaling,
-which is kept as the alternative and needs a de Sitter end that a floor of zero does not give. The plateau of the chain
-is the T-model (author's decision, 2026-12-25). The reasons that 1a gives for a plateau (R², trace anomaly) lead to the
-E-model and lend nothing to it: that the field has a phase and keeps its charge is chosen `[Hypo]`
-(`code/plateau_family_check.py`).
+Settled by the author and not open: that ours got the push that it has. Zones are separate, and each has its own.
+
+The *chance per flash* of 1b is not the owed number any more: in the main road a round pile that falls in starts a zone in
+all 40 runs (`code/psi_chain_check.py`), and ~10¹⁵ clumps of the part that we see come far enough. The *wiring* of 1a is not
+used by the chain; it stays with Penrose's rescaling, which is kept as the alternative and needs a de Sitter end that a
+floor of zero does not give. The plateau of the chain is the T-model (author's decision, 2026-12-25). The reasons that 1a
+gives for a plateau (R², trace anomaly) lead to the E-model and lend nothing to it.
 
 ### 1a. The wiring
 
@@ -155,7 +160,7 @@ predecessor". **Needed expertise:** phenomenology · BH population synthesis.
 | F1 | dark energy = canonical thawing quintessence; **no phantom crossing** | DESI Y5 | pending; DR2 consistent so far |
 | F2 | BH-spin dichotomy (isolated relics high, BCG centres low) | spin populations | open — needs population studies |
 | F3 | *(retired)* | — | retired |
-| F4 | tensor band **r ≈ 0.0018–0.009** | LiteBIRD (δr ~ 0.001) · CMB-S4 | r < 0.034 (2025 combined bound); the band becomes decisive next decade. The chain of V3.35 forecasts r = 0.0041–0.0043 inside it. The tilt fits at 1.9σ without DESI's distances and presses at 3.6σ with them; that step closes if field A sets the mass of dark matter `[Hypo]`, and F1 would then need a second test beside it (document, Part VII, "The tilt taken apart") |
+| F4 | tensor band **r ≈ 0.0018–0.009** | LiteBIRD (δr ~ 0.001) · CMB-S4 | r < 0.034 (2025 combined bound); the band becomes decisive next decade. The chain of V3.36 forecasts r = 0.0039–0.0043 inside it. The tilt fits at 1.9σ without DESI's distances and presses at 3.6σ with them; that step closes if field A sets the mass of dark matter `[Hypo]`, and F1 would then need a second test beside it (document, Part VII, "The tilt taken apart") |
 | F5 | **absence** of CCC-style Hawking points / concentric low-variance circles | CMB statistics | 2023–24 reanalyses of the 2018 claim find **no significant signal** — consistent with F5 (note: shared with ΛCDM; see arXiv:2208.06021 and follow-ups) |
 | F6 | tiny-**positive**-de-Sitter endgame (V_min > 0) | future DE / CMB data | watch-line. Since V3.33 LMU takes the floor as exactly zero (author), so the prediction is withdrawn and only the falsifying line is left, a model change logged before the data; a confirmed V_min < 0 (future-AdS) kills the model as registered — no re-tuning |
 
@@ -196,7 +201,7 @@ Tried-and-failed routes are retained so nobody re-digs the same holes:
   one flash lighting inflation by heat, unselected quantum outcomes as steady dark energy, an evenly filled still U0,
   a first pile that waited for ever or stood alone, a one-to-one line of zones, returning more or less than was taken,
   ordinary pressure, and the quantum flip in the open. Reasons in [`review/KEYWORD_LOG.md`](review/KEYWORD_LOG.md), topics 23–40.
-- Dead-ends of 2026-12-21 and 2026-12-24 (E21–E63, Part VIII, V3.33 to V3.35) — among them: a fire spreading through the light in
+- Dead-ends of 2026-12-21 to 2026-12-25 (E21–E66, Part VIII, V3.33 to V3.36) — among them: a fire spreading through the light in
   U0, a cold thing bursting inside still space, light evening itself out, light of dead holes as food, and loose quanta settling into
   one state late. E47 is open again. E56 to E62 are the editor's own errors. Short form:
   [`review/SUMMARY_AND_DEADLOG_2026-12-24.md`](review/SUMMARY_AND_DEADLOG_2026-12-24.md).
@@ -224,8 +229,8 @@ Older text still visible in the body and logs that is **no longer the current re
    the author's decision and for a zone because its push decays in the end.
 7. *"in equals out" rules out growth inside a zone; the food of our zone is the matter that we see (V3.34)* → both withdrawn in
    V3.35 as the editor's errors. The books are those of U0, and they balance whatever is made inside.
-8. *a seed of ~8 g lit by a flash, against a whole pile that flips* → since V3.35 one road: the least pile is ~9.4 g, and a dying
-   hole passes the same point at 8.3 g.
+8. *a seed of ~8 g lit by a flash, against a whole pile that flips* → since V3.36 two points: the pile gives way at ~13 Earths; the
+   author's critical point is a density, which a dying hole passes at 8.3 g. (V3.35 had them as one, at ~9.4 g.)
 
 Authority order: `review/LMU_SYNTHESIS_2026-07-07.md` → this file → older body text.
 
