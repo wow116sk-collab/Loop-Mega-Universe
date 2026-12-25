@@ -10,7 +10,7 @@ Everything below is paste-ready. License decision (made): **CC-BY-4.0** for docu
 
 **Description (≤350 chars):**
 
-> Loop Mega Universe (LMU) — cyclic black-hole cosmology framework: cold balls left by dead zones join, fall in and flip into a new zone; its black holes evaporate and it comes to rest as the arena again. One round in 12 linked formulas, held against 33 measurements. Hypothesis, status-labelled, pre-registered falsifiers. V3.35, 152 pp.
+> Loop Mega Universe (LMU) — cyclic black-hole cosmology framework: cold balls left by dead zones join, fall in and flip into a new zone; its black holes evaporate and it comes to rest as the arena again. One round in 12 linked formulas, held against 33 measurements. Hypothesis, status-labelled, pre-registered falsifiers. V3.35, 153 pp.
 
 **Website:** `https://doi.org/10.5281/zenodo.20692157`
 
@@ -48,7 +48,7 @@ physics
 **Release notes (paste):**
 
 ```
-V3.35 (2026-12-24) — 152 pp, XeLaTeX ×3, 0 errors.
+V3.35 (2026-12-24, last edited 2026-12-25) — 153 pp, XeLaTeX ×3, 0 errors.
 code/verify_all.py --tex --full: ALL PASS. No falsifier threshold changed.
 Covers V3.33, V3.34 and V3.35. Pages 1 to 10 are complete in themselves.
 
@@ -63,16 +63,17 @@ Covers V3.33, V3.34 and V3.35. Pages 1 to 10 are complete in themselves.
   rate (7.5 sigma; 6.2 with a constant push, where two measurements contradict
   each other), lithium (every hot start), the tilt once DESI's distances are
   added (3.6), curvature (2.1).
-- Joined is not proved. Chosen, not derived: the ceiling, a plateau field with a
-  kept charge, cold balls left over from the burst (nobody has computed how
-  many), the still inside as the same U0, the push and its end, the first energy.
+- Joined is not proved. Chosen, not derived: the ceiling, a plateau field (T-model)
+  with a kept charge, cold balls left over from the burst (nobody has computed how
+  many, and as written the same quanta would have to vanish at the burst and last
+  in the balls: the mechanism has to change), the still inside as the same U0, the push and its end, the first energy.
 - F4: the chain forecasts r = 0.0041 to 0.0043 inside its unchanged band.
 - V3.33: the floor is exactly zero (author's decision). The tiny de Sitter ending,
   the finite entropy ceiling and F6's prediction are withdrawn; F6's falsifying
   line stays. "Dark energy" is a name here, not a finding.
 - Withdrawn from V3.34, the editor's errors: "in equals out" forbids growth
   inside a zone; the food of our zone is the matter that we see.
-- Dead-end log extended to E63. 42 more scripts in code/; 8 of the 94 that the
+- Dead-end log extended to E63. 42 more scripts in code/; 8 of the 98 that the
   document names were never kept.
 
 Rollback: LMU_V3_32_consolidated.* and older files retained.
@@ -121,8 +122,8 @@ start does), nor, at 3.6 sigma, with the tilt of the first light once DESI's dis
 are added. Joined is not proved: the loop as a whole is a hypothesis, and six assumptions
 that it rests on are listed.
 
-Every load-bearing claim carries one of eight status tags ([Fact], [Fact-theory],
-[Hypothesis], [Speculation], [Design], [Open], [Dead-end], [Auditor]); every mechanism is
+Every load-bearing claim carries one of nine status tags ([Fact], [Fact-theory],
+[Hypothesis], [Speculation], [Design], [Open], [Dead-end], [Auditor], [Bridge]); every mechanism is
 attributed to its owning literature; dead ends are retained in failure logs.
 Pre-registered falsifier lines (immutable, OSF DOI 10.17605/OSF.IO/CN3B4): F1 dark energy
 (canonical thawing, no phantom crossing; DESI-Y5 ~2027), F2 black-hole spin (BHEX era),

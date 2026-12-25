@@ -26,6 +26,28 @@ joint between two rounds (3.34, 3.35).
   the first light and four supernova sets (m = 0.8 H0 within 1.1 sigma of the best in all
   five fits).
 - **Forecast inside the unchanged band of F4:** r = 0.0041 to 0.0043, n_s = 0.9618 to 0.9624.
+- **The plateau is the T-model, for the whole file** (author's decision, 2026-12-25, after the
+  first upload of 3.35): V = V0 tanh^2(|phi|/sqrt6 M_P). It replaces the E-model named in 3.31.
+  The ball is large enough to start a zone with it (1.14 times the least patch) and not with the
+  E-model (0.51). Among T-models this asks for alpha of at least 0.80, r of at least 0.0034. The
+  reasons of 3.27 for a plateau (R^2, trace anomaly) lead to the E-model and stay with the
+  alternative road. No number of the chain changes. (`code/plateau_family_check.py`)
+- **The tilt taken apart** (author's question, 2026-12-25; Part VII, summary in F6): the step from
+  0.974 to 0.968 comes from the galaxy distances through dark matter of constant mass, and closes
+  if field A sets that mass [Hypothesis]; whole fits of this kind in print give 0.963 to 0.964
+  (Gomez-Valent, Zheng & Amendola 2026). The step from 0.968 to 0.962 is the chain's own, 1.9
+  sigma. No number of the chain and no falsifier changes; F1 would need a second test beside it
+  [Open]. (`code/tilt_from_974_to_962_check.py`)
+- **When an idea may be closed; the label [Bridge]** (2026-12-25, Part 0): only by a measurement,
+  by a number worked out from measurements, or by breaking inside itself. Now for every dead end,
+  not only those from E21 on. No idea had been closed for mere lack of evidence, but four old
+  reasons had lapsed: C2 and C5 (3) are ties, C4 (c) is open again as the road of the front part,
+  E36 stays closed for another reason. "A hole leaves nothing" goes from Fact to Fact-theory.
+- **Known clash, now said in the text:** the quanta of the first field cannot both vanish at the
+  burst and last 2e55 years in cold balls (Part 0, bridge 1). [Open]; a candidate mechanism is in
+  the keyword log, topic 75.
+- **Layout:** lines that ran past the right margin on eleven pages, on five of them off the paper
+  (some since 3.29), are set anew without a change of wording.
 - **Withdrawn, the editor's errors of 3.34** (E59 to E62): that "in equals out" forbids growth
   inside a zone; that the food of our zone is the matter that we see (wrong by 7e6 to 1e20);
   that the whole pile has to be even; that one kind of particle gives zones of one size.
@@ -56,7 +78,7 @@ to E48.
   `review/LMU_SYNTHESIS_2026-07-07.md`, `review/PROOF_STATUS_LEDGER.md`,
   `review/KEYWORD_LOG.md` (topics 57 to 68). New: `review/SUMMARY_AND_DEADLOG_2026-12-24.md`.
   STORY.md still tells V3.28 and says so.
-- Checks: `verify_all.py --tex --full` ALL PASS; XeLaTeX 0 errors, 152 pp.
+- Checks: `verify_all.py --tex --full` ALL PASS; XeLaTeX 0 errors, 153 pp.
 
 ## v3.32 — 2026-12-17
 

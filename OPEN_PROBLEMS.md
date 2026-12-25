@@ -33,6 +33,7 @@ flips and the plateau are one road. What it still owes:
 
 | Open | Status | What would settle it |
 |---|---|---|
+| **What is left cold after the burst, and how it lasts** (bridge 1). As written the same quanta have to vanish at the burst and to last 2×10⁵⁵ years in the balls | `[Open]`, breaks inside itself: if they die alone a ball is gone in ~3×10⁻²⁶ s; if they burn only by meeting, 10¹¹ to 10¹⁶ times too much is left (`code/nature_leftover_scale_check.py`) | another mechanism. Candidate `[Hypo]`: light dark grains last, and a pile of them that falls in makes the heavy quanta anew (`code/remade_when_pressed_check.py`); open there: do these settle into one field in the time left? |
 | How many **cold balls** (one quantum state, no edge) a burst of heat leaves. One birth per galaxy needs at least 3×10⁻⁷ of its dark matter in them; one birth in all that we see, 5×10⁻¹³ | `[Open]`, the weakest link. Lumps and balls of the field after inflation are in print (Enqvist, Kasuya & Mazumdar 2002; Bastero-Gil, Cerezo & Rosa 2016; Eggemeier, Niemeyer & Easther 2021), their number for this field is not | a lattice run of the burst for a plateau field with a kept charge |
 | The **ceiling and the flip** (loop quantum cosmology) | `[Hypo]`, untested by any measurement. Needed: a ceiling more than ~120 times above the plateau | quantum gravity; collapse of a ball that is not perfectly even |
 | Is the inside, once still, **the same U0**? | `[Hypo]` (author). It has every mark of U0; the door is gone and it cannot be checked from here | possibly nothing |
@@ -41,7 +42,10 @@ flips and the plateau are one road. What it still owes:
 
 The number of balls replaces the *chance per flash* of 1b as the owed number: past its limit such a ball starts a zone in
 all 40 runs (`code/cold_ball_and_flip.py`). The *wiring* of 1a is not used by the chain; it stays with Penrose's rescaling,
-which is kept as the alternative and needs a de Sitter end that a floor of zero does not give.
+which is kept as the alternative and needs a de Sitter end that a floor of zero does not give. The plateau of the chain
+is the T-model (author's decision, 2026-12-25). The reasons that 1a gives for a plateau (R², trace anomaly) lead to the
+E-model and lend nothing to it: that the field has a phase and keeps its charge is chosen `[Hypo]`
+(`code/plateau_family_check.py`).
 
 ### 1a. The wiring
 
@@ -151,7 +155,7 @@ predecessor". **Needed expertise:** phenomenology · BH population synthesis.
 | F1 | dark energy = canonical thawing quintessence; **no phantom crossing** | DESI Y5 | pending; DR2 consistent so far |
 | F2 | BH-spin dichotomy (isolated relics high, BCG centres low) | spin populations | open — needs population studies |
 | F3 | *(retired)* | — | retired |
-| F4 | tensor band **r ≈ 0.0018–0.009** | LiteBIRD (δr ~ 0.001) · CMB-S4 | r < 0.034 (2025 combined bound); the band becomes decisive next decade. The chain of V3.35 forecasts r = 0.0041–0.0043 inside it. The tilt fits at 1.9σ without DESI's distances and presses at 3.6σ with them |
+| F4 | tensor band **r ≈ 0.0018–0.009** | LiteBIRD (δr ~ 0.001) · CMB-S4 | r < 0.034 (2025 combined bound); the band becomes decisive next decade. The chain of V3.35 forecasts r = 0.0041–0.0043 inside it. The tilt fits at 1.9σ without DESI's distances and presses at 3.6σ with them; that step closes if field A sets the mass of dark matter `[Hypo]`, and F1 would then need a second test beside it (document, Part VII, "The tilt taken apart") |
 | F5 | **absence** of CCC-style Hawking points / concentric low-variance circles | CMB statistics | 2023–24 reanalyses of the 2018 claim find **no significant signal** — consistent with F5 (note: shared with ΛCDM; see arXiv:2208.06021 and follow-ups) |
 | F6 | tiny-**positive**-de-Sitter endgame (V_min > 0) | future DE / CMB data | watch-line. Since V3.33 LMU takes the floor as exactly zero (author), so the prediction is withdrawn and only the falsifying line is left, a model change logged before the data; a confirmed V_min < 0 (future-AdS) kills the model as registered — no re-tuning |
 
