@@ -1,4 +1,4 @@
-# ABOUT & TAGS — copy-paste pack (GitHub + Zenodo + OSF) — V3.35, 2026-12-24
+# ABOUT & TAGS — copy-paste pack (GitHub + Zenodo + OSF) — V3.35, 2026-12-25
 
 Everything below is paste-ready. License decision (made): **CC-BY-4.0** for documents and figures (`LICENSE-docs`), **MIT** for code (`LICENSE`).
 
@@ -10,7 +10,7 @@ Everything below is paste-ready. License decision (made): **CC-BY-4.0** for docu
 
 **Description (≤350 chars):**
 
-> Loop Mega Universe (LMU) — cyclic black-hole cosmology framework: cold balls left by dead zones join, fall in and flip into a new zone; its black holes evaporate and it comes to rest as the arena again. One round in 12 linked formulas, held against 33 measurements. Hypothesis, status-labelled, pre-registered falsifiers. V3.35, 155 pp.
+> Loop Mega Universe (LMU) — cyclic black-hole cosmology framework: cold balls left by dead zones join, fall in and flip into a new zone; its black holes evaporate and it comes to rest as the arena again. One round in 12 linked formulas, held against 33 measurements. Hypothesis, status-labelled, pre-registered falsifiers. V3.35, 156 pp.
 
 **Website:** `https://doi.org/10.5281/zenodo.20692157`
 
@@ -48,9 +48,9 @@ physics
 **Release notes (paste):**
 
 ```
-V3.35 (2026-12-24, last edited 2026-12-25) — 155 pp, XeLaTeX ×3, 0 errors.
+V3.35 (2026-12-24, last edited 2026-12-25) — 156 pp, XeLaTeX ×3, 0 errors.
 code/verify_all.py --tex --full: ALL PASS. No falsifier threshold changed.
-Covers V3.33, V3.34 and V3.35. Pages 1 to 12 are complete in themselves.
+Covers V3.33, V3.34 and V3.35. Pages 1 to 13 are complete in themselves.
 
 - One round as twelve links of formulas; what one link gives is what the next
   one takes, back to the first (code/lmu_chain.py). A book of all other formulas
@@ -67,13 +67,18 @@ Covers V3.33, V3.34 and V3.35. Pages 1 to 12 are complete in themselves.
   with a kept charge, cold balls left over from the burst (nobody has computed how
   many, and as written the same quanta would have to vanish at the burst and last
   in the balls: the mechanism has to change), the still inside as the same U0, the push and its end, the first energy.
+- How the pile forms (the author's picture): loose remains gather in U0 like scraps
+  of paper on water until the pile is too dense to hold. For light grains that push
+  one another a little, the leading candidate and not yet part of the chain, it takes
+  1e22 to 1e37 years; balls that meet behave like black holes that merge; what a hole
+  eats it gives back as light. Numbers under C4, all [Hypothesis] as a road.
 - F4: the chain forecasts r = 0.0041 to 0.0043 inside its unchanged band.
 - V3.33: the floor is exactly zero (author's decision). The tiny de Sitter ending,
   the finite entropy ceiling and F6's prediction are withdrawn; F6's falsifying
   line stays. "Dark energy" is a name here, not a finding.
 - Withdrawn from V3.34, the editor's errors: "in equals out" forbids growth
   inside a zone; the food of our zone is the matter that we see.
-- Dead-end log extended to E63. 42 more scripts in code/; 8 of the 99 that the
+- Dead-end log extended to E63. 67 more scripts in code/; 8 of the 106 that the
   document names were never kept.
 
 Rollback: LMU_V3_32_consolidated.* and older files retained.
@@ -91,7 +96,7 @@ Attach to the release: `LMU_V3_35_consolidated.pdf` (and optionally the .tex).
 - **Resource type:** Publication → Preprint
 - **Title:** `Loop Mega Universe (LMU): a cyclic black-hole cosmology framework — V3.35`
 - **Authors:** Rungsiyapornratana, Pitarn — ORCID `0009-0004-6411-2201`
-- **Version:** `3.35` · **Publication date:** `2026-12-24` · **Language:** English
+- **Version:** `3.35` · **Publication date:** `2026-12-25` · **Language:** English
 - **License:** CC-BY-4.0
 - **Related identifiers:**
   - `https://github.com/wow116sk-collab/Loop-Mega-Universe` — *is supplemented by*
@@ -105,7 +110,8 @@ Attach to the release: `LMU_V3_35_consolidated.pdf` (and optionally the .tex).
 Loop Mega Universe (LMU) is a worldview-level synthesis — explicitly a lens,
 not a new predictive theory — wiring established, cited physics into one
 cyclic black-hole cosmology. The arena U0 is endless, still and at zero, empty but
-for what dead zones leave in it. Small balls of something extremely cold, each in one
+for what dead zones leave in it. Loose remains gather there like scraps of paper on water
+(the author's picture). Among them small balls of something extremely cold, each in one
 quantum state and with no edge (Kaup 1968; Ruffini & Bonazzola 1969), meet and join.
 Past a critical mass of about 9 g such a ball falls in, is pressed to the ceiling of
 loop quantum cosmology (Ashtekar, Pawlowski & Singh 2006) and flips onto a plateau,
