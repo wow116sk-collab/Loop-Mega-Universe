@@ -1139,6 +1139,28 @@
 
 ---
 
+## 75. What dies alone is made again when pressed — ของที่อยู่เดี่ยวแล้วตาย ถูกอัดแล้วเกิดใหม่
+
+**Author's line:** go on looking (2026-12-25), with the method of topic 74. [Author] for the method and for the picture that the fuel before the start is dark matter packed tight (topic 73). The step used is owned: Kaplan & Nelson 1986 in stars, Greiner, Regal & Jin 2003 in the laboratory, Alexander & Biswas 2009 for fermions that pair up in a shrinking universe → [Hybrid]. Three things in nature tried, one passes with conditions. It removes the clash of error 35, because no ball has to last. It is a candidate and not proved; the main document is unchanged. Script: `code/remade_when_pressed_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Kaons in a pressed star (เคออนในดาวที่ถูกอัด) | Alone a kaon dies in 1.2×10⁻⁸ s. In a star pressed hard enough electrons should turn into kaons that settle into one state, and the star falls in. Not yet seen in a star | Kaplan & Nelson 1986†; Brown, Lee & Rho 2007 | [Fact] for the lifetime; the rest theory in print |
+| Two grains join into one, in the laboratory (สองเม็ดรวมเป็นหนึ่งในห้องแล็บ) | Cold atoms of the kind that cannot share a state joined two by two into molecules that can, and those settled into one state | Greiner, Regal & Jin 2003 | [Fact] |
+| Scaled to LMU (ปรับสเกล) | The heavy quantum dies at the burst into two light dark grains of ~5 GeV (topic 74, B). When a cold pile of grains falls in, two grains with opposite motion carry together what one heavy quantum weighs, and the death runs backwards. The full sea of grains keeps it from dying again | step: owners above; put into the loop here | [Hypo] |
+| Where it happens (เกิดตรงไหน) | At 2×10⁷⁰ kg/m³, inside, after U0 already sees a hole (~3×10²² kg/m³) and long before the ceiling (~2×10⁹⁶) | computed here | [Fact-eq] in the chain |
+| The least pile (กองเล็กสุด) | Cold grains of 5 GeV hold themselves up to 0.025 Suns (8,000 Earths). Above that they fall in. This takes the place of the 11.3 g of V3.35. Size above it stays free, as the author set | Oppenheimer & Volkoff 1939; dark stars of this kind: Kouvaris & Nielsen 2015; scaled here | [Fact-eq] for 5 GeV |
+| How much must go over (ต้องแปลงกลับเท่าไร) | In runs of the fall, the ceiling, the flip and the roll, nine of nine give enough widening if one part in 10⁴ of the energy is the field when the fall reaches H = m/12. At the moment of remaking that is ~7.5% | computed here, equations of V3.35 | [Fact-eq] in the chain |
+| How cold (ต้องเย็นแค่ไหน) | Entropy per grain below ~106. Dark matter near the Sun, taken as such grains, has ~82, so it passes with little to spare. A pile of light alone has no grains and fails | after Haber & Weldon 1981†; computed here | [Fact-eq] in the chain |
+| Fast enough? (ทันไหม) | For most of the sea to turn over in the time left, the burst has to reach 1.8×10¹² GeV, not the 10¹¹ of V3.35. The coupling may not go above 3.3×10¹² GeV, or its own quantum correction is larger than the plateau. So there is a narrow window. Tilt 0.963, r 0.0040 to 0.0041 | computed here; how such a plateau is protected: Kallosh & Linde 2016 | [Fact-eq] in the chain |
+| The weakest point (จุดอ่อนสุด) | All of it in *one* state, filled from nothing, needs 1.2×10¹³ GeV, and that is 3.6 times too strong a coupling. Either the remade quanta settle afterwards, or there are ~180 or more kinds of grain, or partners cancel the correction | computed here | the number [Fact-eq]; that it cannot settle [Hypo] |
+| Gathering (การรวมกอง) | By gravity alone ~3×10⁶⁸ years for a million Suns; if the grains touch one another as much as clusters allow, ~10¹² years. A force between the grains is also needed to burn away the equal parts at the burst | 290 times the meeting time: Balberg, Shapiro & Inagaki 2002; the burning: Kaplan, Luty & Zurek 2009; numbers here | [Fact-eq]; that there is such a force [Hypo] |
+| Do the grains last? (เม็ดอยู่นานพอไหม) | If gravity breaks their count at the first order possible, ~10⁴¹ years: too short for gathering by gravity alone, long enough if they touch | order of size, computed here | [Hypo] |
+| Second try: swinging in step (แกว่งเป็นจังหวะ) | Burns only while dense, so the quanta could be safe alone. It stops early and leaves a fair part; allowed is 1 in 1.7×10²⁰ | Kofman, Linde & Starobinsky 1997†; topic 73 | fails [Fact-eq] |
+| Third try: a knot that cannot come undone (ปมที่แก้ไม่ออก) | A magnetic pole lasts for ever and, hit or pressed, may swell into a zone. It needs a field with a ring of floors in place of the plateau. With r < 0.034 the best tilt is 0.9585, 3.0σ off | Borde, Trodden & Vachaspati 1999; Sakai, Nakao, Ishihara & Kobayashi 2006; held against the sky here | disfavoured [Fact-eq] |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1157,7 +1179,8 @@
 15. If the electron was ~1% heavier at the first light, what held it up and what let it go before the universe was 1.5 billion years old (topic 69)? Not the push field A. [Hypo] The author, 2026-12-24: gravitational induction, while the zone was still close together (topic 70). Open: a full calculation with the field that carries it.
 16. Does field A also set the mass of dark matter, heavier early and lighter now (topic 72)? The distances like it, the local rate is not helped, and F1 would need a second test. Answered by the author 2026-12-25: yes, they go together. A wording for the second test is in topic 73. [Hypo]
 17. Is dark matter the part of the first field that did not catch fire (topic 73), in place of the heat relic of V3.35? The author's picture. Open: why 1 part in 10²⁰, why 5.4 to 1, and what keeps heavy grains from weighing down A. [Hypo]
-18. What lets the first field vanish at the burst and yet leaves cold balls that last (topic 74)? V3.35 takes both from the same quanta. [Hypo]
+18. What lets the first field vanish at the burst and yet leaves cold balls that last (topic 74)? V3.35 takes both from the same quanta. [Hypo] A candidate in topic 75 needs no balls: the light dark grains last, and a pile of them that falls in makes the heavy quanta again.
+19. Do the remade quanta settle into one state in the time left, or does the coupling have to be stronger than the plateau can bear (topic 75)? [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
