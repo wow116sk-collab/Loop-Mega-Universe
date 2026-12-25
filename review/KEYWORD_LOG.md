@@ -1165,6 +1165,37 @@
 
 ---
 
+## 76. Nothing is ever quite still — ของจริงไม่เคยหยุดสั่นสนิท
+
+**Author's line:** a field without a phase is an ideal; the real thing at the least swings a little, like an atom that is nearly still but never stops. [Author]; that nothing comes to complete rest: Heisenberg 1927†; the tremble across the swing as the seed of charged balls, with no charge to begin with: Enqvist, Kasuya & Mazumdar 2002 → [Hybrid]. Holds for the tremble. "Without a phase" in topic 27 meant something else, a field that can swing along one line only, like a swing and not like a ball in a bowl; the editor's wording was loose. A tremble does not make a swing into a bowl, but in a bowl it makes a perfectly straight swing impossible. It does not give the balls of V3.35 the charge that they need. Script: `code/never_quite_still_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Never quite still (ไม่เคยหยุดสนิท) | Seen directly in a tiny bar cooled close to its lowest state. A rubidium atom in a trap of 100 swings a second still moves at 0.48 mm/s when nothing more can be taken out | Safavi-Naeini et al. 2012; number computed here | [Fact], [Fact-eq] |
+| Already in the chain (อยู่ในสายโซ่แล้ว) | The ripples of the first light are taken to be this tremble of the plateau field, stretched (link C1); and it is the seed that topic 75 starts from when it counts 42 steps | Mukhanov & Chibisov 1981 | [Fact] as theory |
+| Swing or bowl (ชิงช้าหรือชาม) | Whether the field has a second direction is not told by the tremble. The one basic field of this kind that has been found, the Higgs, has four | standard model† | [Fact]; for our field [Hypo] |
+| Charge from the tremble alone (ประจุจากการสั่นล้วนๆ) | Of 3.3×10¹¹ quanta in a ball chance leaves 1 in 570,000 over, of either sign. The rest meet and vanish; 2×10⁻⁵ g stay, not 9.4 g | computed here | [Fact-eq] in the chain |
+| It can grow, in print (มีคนทำแล้วว่ามันโตได้) | In a field whose hill flattens, lumps grow and drag the tremble across along: balls of both signs form with no net charge | Enqvist, Kasuya & Mazumdar 2002 | [Model] |
+| Not with our T-model (แต่ไม่ใช่ที่ α ของเรา) | Space widens too fast: the wave across grows 1.8 times in number. In print the T-model breaks up by itself only for alpha below ~10⁻⁴, and C3 needs at least 0.80 | Kim & McDonald 2017; computed here | [Fact-eq] |
+| Later, in the lumps (ในก้อนทีหลัง) | Gravity gathers them 18 times faster at the density of a ball and is blind to the sign, and a ball is smaller than the wave that would split it | computed here, small waves only | [Fact-eq] |
+
+---
+
+## 77. The first light runs through dark matter — แสงแรกวิ่งผ่านสสารมืด
+
+**Author's line:** the tilt of the light comes from breaking or bending through many media; has it been worked out that the light has to run through dark matter as well? [Author] as a question; bending by mass: Einstein 1915†; of the first light: Blanchard & Schneider 1987† → [Hybrid]. Yes, it is in the sums, and it matters; but it is not what makes the tilt. "Tilt" is a poor word for it: not a slant of a ray, but how much stronger wide ripples are than narrow ones. Script: `code/light_through_dark_matter_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| Bent by dark matter (โดนสสารมืดบิดทาง) | 2.4 minutes of arc on average, a thirteenth of the Moon's width; 84% of the matter that does it is dark | computed here with camb | [Fact-eq] |
+| Measured (วัดแล้ว) | Seen at 61 sigma by three telescopes together; strength 1.025 ± 0.017 of what is expected | Qu et al. 2026 | [Fact] |
+| If it were left out (ถ้าลืมคิด) | The tilt would come out 0.02 to 0.05 too low, 7 to 19 times the error. So it is in every fit | computed here, first order | [Fact-eq] |
+| Can it close the gap of the T-model? (ช่วยปิดช่องว่างของ T ไหม) | From 0.974 to 0.962 the bending would have to be 0.4 to 0.67 of the expected. Measured: no | computed here | [Fact-eq] |
+| Dark matter that has grown lighter (สสารมืดเบาลงเพราะสนาม A) | Bending 4 to 9% weaker lowers the tilt by 0.001 to 0.003: the right way, a quarter of the gap at most, and the measured strength leaves little room for it | topics 72 and 73; computed here | [Fact-eq]; that it is so [Hypo] |
+| Breaking of light (การหักเห) | In the thin gas on the way 1 part in 10²¹ to 10²². In dark matter none found so far | Gardner & Latimer 2010; computed here | [Fact-eq]; [Fact] limit |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
