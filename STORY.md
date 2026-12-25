@@ -8,8 +8,8 @@ by `code/verify_all.py`. LMU is a lens, not a new predictive theory, and it is n
 peer-reviewed. The full version lives in `LMU_V3_28_consolidated.pdf`.*
 
 > **Note (2026-12-24).** This tells the picture as it stood in V3.28. Since then the arena is called U0 and does
-> not expand, the relighting is no longer certain or a bubble, and a new zone starts from a cold ball that falls in
-> and flips. The current round, in one page and one figure, opens `LMU_V3_35_consolidated.pdf`.
+> not expand, the relighting is no longer certain or a bubble, and a new zone starts from a pile of light dark grains
+> that falls in and flips. The current round, in one page and one figure, opens `LMU_V3_36_consolidated.pdf`.
 
 ---
 

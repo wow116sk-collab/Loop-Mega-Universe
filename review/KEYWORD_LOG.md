@@ -1346,6 +1346,151 @@ Not computed: unequal masses among three.
 
 ---
 
+## 86. ψ all along the chain — ไซเดินทั้งโซ่
+
+**Author's line:** go on with it (2026-12-25); and that the ball is round is nothing strange, because things in weightless space go into a sphere by themselves. [Author] for the second, brought to C6 → [Hybrid]. The light grain ψ takes the place of the 9.4 g balls of V3.35 in the links C1 to C8. Script: `code/psi_chain_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| The clash of bridge 1 is gone (จุดขัดกันเองหมดไป) | The heavy quanta all vanish at the burst; what lasts is ψ, which makes them anew when it is pressed | after Kaplan & Nelson 1986; Alexander & Biswas 2009; one state under pressure: Haber & Weldon 1981 | [Hypo] as nature |
+| Runs that reach the plateau | 40 of 40 on the main road. Over all clumps, pushes and bursts tried: 53 of 82. What fails is mostly a warm middle with too cool a burst | computed here | [Fact-eq] in the model |
+| A fall that is not round (ยุบไม่กลม) | Grows as a⁻⁶, faster than anything else in the pile. The pile has to be round to 1 part in 6×10¹³ to 10¹⁶ as it closes. A ball at rest in the middle of its clump is, with 200 to 10⁶ times to spare | Belinskii, Khalatnikov & Lifshitz 1970; Erickson et al. 2004 | [Fact-eq] in the model |
+| Round by itself (กลมอยู่แล้ว) | Proved for a fluid at rest under its own pull. Roundest natural thing measured: the star Kepler 11145123, flat by 1.8 parts in a million, and it turns | the author; Lichtenstein 1918, Carleman 1919; Gizon et al. 2016 | [Fact-theory], [Fact] |
+| What can spoil it | A pile that whirls, or that a crash itself pushes past the limit. Estimated, not run | Bezares, Palenzuela & Bona 2017; Siemonsen & East 2023 | [Open] |
+
+---
+
+## 87. V3.36 — ร่าง V3.36
+
+**Author's line:** draft it (2026-12-25): the grain is a boson. The same evening: check it once more in detail and put it up. [Author] for the decision. Scripts: `code/lmu_chain_psi.py` (one round, one set of numbers), `code/afield_figures.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| One set worked through (ตัวอย่างเดินครบรอบ) | λ = 10⁻⁴, clump of 10⁶ Suns, burst 10¹¹ GeV: gathers in 2×10²⁸ years; greatest ball 8.0×10²⁵ kg (13 Earths); hole 24 cm across, 1.3×10⁵⁴ years; 25 of 25 runs reach the plateau, besides the 40 of topic 86; r 0.0042, n_s 0.9621 | the chain is the author's; pieces by their owners | [Fact-eq] in the model, [Hypo] as nature |
+| Births enough (จุดติดพอไหม) | 2.5% of the dark matter that we see lies in clumps of about 10⁶ Suns, 12% of these are still alone when ready: ~10¹⁵ births, 1 part in 10¹³ of the dark matter | shares: Sheth & Tormen 1999; Lacey & Cole 1993 | [Fact-eq], rough |
+| Window of the burst | 3.5×10¹⁰ (tilt) to 6.8×10¹² GeV, or 4×10¹³ if only 2.9% goes to ψ (κ² < 2λ). r 0.0039 to 0.0043, n_s up to 0.9634: the tilt then presses at 1.5 and not 1.9σ | the editor | [Fact-eq] in the model |
+| Two points, not one | The pile gives way at 13 Earths. The author's critical point, which no known hole has reached, is a density (that of the plateau) and stays at 8.3 g with his last flash | the author's two pictures, now apart | [Author] / [Fact-eq] |
+| The next round does not wait | A clump is ready after 2×10²⁸ years, long before the last hole ends (2×10¹⁰⁰) | the editor | [Fact-eq] given ψ |
+| An exponential push never ends (แรงผลักแบบลาดไม่มีก้น) | Figure 6 of Part II said that all potentials give the same passing hump. Only the square law stops speeding things up (a = 3.0); an exponential this flat (0.96 per M_P) does not. The loop needs a potential with a floor | found on drawing the figure again | [Fact-eq] |
+| ψ in detectors | Limit at 5 GeV: 6.0×10⁻⁴⁵ cm² | XENONnT, PRL 137, 051003 (2026), arXiv:2601.11296 | [Fact] |
+
+---
+
+## 88. What waits at the mouth goes on flowing in — ของที่รอปากหลุมไหลตามเข้ามา
+
+**Author's line:** what was not in the middle waits at the mouth of the hole and can flow in after it; so it is like spraying all the time, and that could be why our zone widens faster and faster (2026-12-25). [Author] for bringing it to the hole of V3.36. Script: `code/flow_from_the_mouth_check.py`. In V3.36: C5, the v3.36 note of Part II, E66.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| It does go on flowing (ไหลตามจริง) | Round the pile of 8.0×10²⁵ kg lies a clump 2.5×10¹⁰ times as heavy | the author | [Fact-eq] given ψ |
+| Matter that comes in can speed the widening up (ไหลเข้าแล้วเร่งได้) | If it comes in *everywhere, evenly*, it acts as a negative pressure, p = −Γρ/3H; matter has to grow faster than H | inflow from outside, through an extra direction: Kiritsis et al. 2003; Tetradis 2003. Matter made in place: Lima, Basilakos & Costa 2012 and others. For LMU a **hybrid** | [Fact-theory] |
+| How much | Measured speeding up asks for 2.07 H: 6.7 million Suns a second in the part that we see, one whole clump every 0.15 s; 10¹⁸ clumps in all. Per place it is only one proton per cubic metre in 1.4 billion years, which nobody could notice | computed here | [Fact-eq] |
+| Later outside is elsewhere inside (ทีหลังข้างนอก = คนละที่ข้างใน) | In a hole the outside clock turns into a direction in space. Whatever falls in, early or late, reaches the start at the same moment, side by side. A long feeding makes the zone long, it does not push it | Easson & Brandenberger 2001 (hep-th/0103019) | [Fact-theory] up to the ceiling, [Hypo] past it |
+| The mouth is too far | Even the least plateau (81 e-folds) puts the edge 10¹⁰ Hubble lengths away; light has come 3.2 | computed here | [Fact-eq] in the chain (C7) |
+| One mouth would show | The widening is alike in all directions, 121,000 to 1 | Saadeh et al. 2016 | [Fact] |
+| Held against the sky | An inflow spread evenly fitted supernovae, first light and galaxies as well as a constant push (χ² 1659.8 against 1661.7, one number more), but needs galaxies to mark matter 2.1 times too strongly (1.05 in the usual fit) | Umezu et al. 2006 (astro-ph/0507227) | [Fact] of that fit; old data |
+
+**Verdict.** Through the mouth: does not work inside the chain (time, distance, amount), and one mouth would show as a direction. As inflow at every place at once: a tie [Hypo], open, with owners.
+
+---
+
+## 89. The fountain at the bottom of a pit — น้ำพุก้นหลุม
+
+**Author's line:** what goes into the pipe is pushed out all the time, but the mouth is at the bottom of the pit, so what is sprayed out tries to fall back; what is far is held by its own weight and slows; it never catches up, and in the end it falls apart by itself (2026-12-25). [Author]. Same script, parts 5 and 6.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| What is sprayed out falls back and chokes the mouth | Known for white holes: matter round them turns them into black holes. Pace here: one e-fold in 8×10⁻¹⁰ s (4GM/c³) | Eardley 1974; Ori & Poisson 1993; Barceló et al. 2016 | [Fact-theory] |
+| One fountain gives the wrong sky | Sprayed at 1.05 times the speed that just gets away, it goes at 0.74, 0.52 and 0.37 of its first speed at 2, 5 and 20 times the mouth: the farther, the slower. In the sky it is the farther, the faster, and alike in all directions | computed here; Hubble 1929; Saadeh et al. 2016 | [Fact-eq] |
+| Own weight only slows | q = +0.15 with the matter that we have; measured −0.53 | v3.33 note of Part II | [Fact-eq] |
+| **Never catches up, then falls apart (ไม่ทัน แล้วสลายไปเอง)** | This is the end of a zone as C11 and C12 have it: when the push has faded, widening slows for ever and never turns back (H = 2/3t), then the holes die | Friedmann 1922; Hawking 1974; the wording is the author's | [Fact-theory] given that the push fades [Hypo] |
+| Parts that hold themselves back lag, and the average speeds up (ส่วนที่หนักช้าลง ค่าเฉลี่ยเลยดูเร่ง) | Toy of two pieces, no push: no piece speeds up, but the average does once the dense one is falling back, because the empty one takes over the room | Räsänen 2006; averages: Buchert 2000; as a whole model: timescape, Wiltshire 2007 | [Fact-eq] of the toy |
+| Is it large enough in the real sky? | Disputed. Runs with full gravity: 3 to 5 powers of ten too small in one way of slicing, 10% or more in another (Adamek et al. 2019). Exploding stars alone favour timescape (Seifert et al. 2025); with the galaxy ripples added DES finds it worse than a constant push (arXiv:2406.05048) | as named | [Fact] that it is disputed |
+
+---
+
+## 90. No push at all, held against the data — ไม่มีแรงผลักเลย เทียบกับข้อมูลจริง
+
+**Author's line:** try it (2026-12-25), to the lagging of topic 89 as a whole sky in the place of field A. Timescape: Wiltshire 2007, 2009; with radiation: Duley, Nazer & Wiltshire 2013. Same tables as C11, three free numbers on each side. Script: `code/no_push_fit.py` (~1 minute; needs `code/push_fit.py` and the public tables). It gives back the published numbers of Duley et al. (H0 61.7, ages 17.5 and 14.2, start at z = 0.46).
+
+| Data | No push | Constant push | Tag |
+|---|---|---|---|
+| Galaxies, DESI DR2, ruler free (13 numbers) | χ² 59.5, void share 0.677 ± 0.010; chance 1 in 10⁸; worst 5.7σ, rate of widening at z = 0.93 | 10.3 | [Fact-eq] |
+| Galaxies, shape only (no ruler at all) | χ² 50.5 | 5.9 | [Fact-eq] |
+| Exploding stars alone, four sets | −1.4 to +5.1 against constant; void share 0.77 to 0.86, 1.9 to 4.2σ from the galaxies' | | [Fact-eq] |
+| Galaxies and stars, ruler free | worse by 48 to 78 | | [Fact-eq] |
+| With the first light | worse by 242 to 310; against field A (0.8) by 240 to 313 | | [Fact-eq] |
+
+**Verdict.** Fails as the whole of the push; field A stays in C11. Same leaning as DES with older galaxies (Camilleri et al. 2024: worse by 13). A small share beside another push stays open. Caution: DESI reads its distances with an even sky as its pattern. Dead-end E65; the inflow of topic 88 is E66.
+
+---
+
+## 91. Gaps that others have already worked on — จุดบอดที่มีคนทำไว้แล้ว
+
+**Author's line:** where a blind spot of the document has been worked out by someone, take it in; no time lost on guessing (2026-12-25). [Author] for the rule. In V3.36 as section E of the front part (ten rows). All of it from print.
+
+| Gap | Owner | Fits? |
+|---|---|---|
+| Excess of 1 in 10⁸ (C8) | Affleck & Dine 1985; Hertzberg & Karouby 2014; Cline, Puel & Toma 2020; Cheung & Zurek 2011 | yes [Hypo]; size of the break on our plateau not computed |
+| Light of ψ (C8) | Cohen, Phalen, Pierce & Zurek 2010 (dark photon ~1 GeV) | yes, if it dies before the elements form [Hypo] |
+| Why ψ is light (D) | the same; review Zurek 2014 (weakly broken supersymmetry) | yes, at a price [Hypo]. Made of parts like a proton: breaks at ~10²⁰ kg/m³, not as it stands |
+| What keeps its count (D) | Krauss & Wilczek 1989; Batell 2011; against an ordinary count: Mambrini, Profumo & Queiroz 2016 | yes, needed; must also stop 2, 3, 4 from burning [Hypo] |
+| Not round (C6) | Gupt & Singh 2013 | yes; our limit of 1 in 6×10¹⁴ probably too strict [Open] |
+| Opaque middle; what the hole eats (C4, C5) | Gu, Jiang, Chen & Li 2026 (3×10⁻⁸ of the clump); Zeng, Peter, Strigari et al. 2026 (5 to 12% later) | in outline: from 24 cm to ~300,000 km, 10³⁵ kg [Hypo] |
+| How long the hole lasts (C5) | Husain, Kelly, Santacruz & Wilson-Ewing 2022; Cipriani, Fazzini & Wilson-Ewing 2024 | a shorter life, disputed, and not the one that the loop needs: topic 94 |
+| Clumps left behind (C3, C4) | Busha et al. 2003, 2005; Delos & White 2023 | yes; not run with ψ [Open] |
+| Push without an energy (C11) | topic 90; Tetradis 2003 | not as the whole push |
+| What lifts A in a zone (C11) | topic 92 | yes, with a faint tie to curvature [Hypo] |
+
+---
+
+## 92. No field A in U0, but every zone has to have its own — สนาม A ใน U0 ไม่มี แต่สนามย่อยต้องมี
+
+**Author's line:** there is no field A in U0, but the small fields (the zones) must have it (2026-12-25). [Author]; said by him since October 2026 (A of U0 = 0; A not the same at every place). The auditor had written "field A stays" without saying where. Script: `code/a_from_zero_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| None = zero | A sits at its floor and does nothing. A zone's own A goes back to zero when the zone has gone still | the author | [Author], [Fact-theory] |
+| What lifts A in a zone (อะไรยก A ขึ้น) | Space that widens fast makes a light field tremble away from zero. U0 is still, so nothing lifts it there. This was the unexplained A_i of Part IV, B3′ | Malquarti & Liddle 2002; Ringeval et al. 2010 → for LMU a **hybrid** | [Fact-theory] |
+| Trembling alone is too weak | Needed 2.71 M_P (m = 0.8 H0). Got 0.026 in the longest run of the chain (6×10⁸ e-folds): 106 times too little | computed here | [Fact-eq] in the chain |
+| A faint tie to curvature does it | −ξRA²/2 with ξ < 0: grows as exp(4\|ξ\|N) on the plateau, does nothing in still space. \|ξ\| = 2.9×10⁻⁴ for 10⁴ e-folds, 2.5×10⁻⁹ for 6×10⁸; the Solar System allows 7×10⁻⁴ | Glavan, Prokopec & Starobinsky 2018; Bertotti, Iess & Tortora 2003; numbers here | [Fact-eq] in the model, [Hypo] as nature |
+| Each zone its own push (แต่ละโซนแรงผลักไม่เท่ากัน) | 1% more e-folds lifts A by 6 to 13%. Below 1.30 M_P a zone has no speeding up like ours (from 0.99 up only short spells, each time A stands still as it swings); long runs get far too much | computed here | [Fact-eq] |
+| Even in our sky | A differs by ~3×10⁻⁶ of itself; the weight of ψ by ~5×10⁻⁷, far below the ripples (4.6×10⁻⁵) | computed here | [Fact-eq] |
+| ψ in U0 | If A sets the weight of ψ too (topic 72), ψ weighs 1.13 or 0.87 times as much where A = 0. Greatest pile 11 or 18 Earths, gathering 1.4 or 0.7 times as long, hole 19 or 31 cm across, 6×10⁵³ or 3×10⁵⁴ years. The chain run again with these weights passes, 25 of 25 runs each | computed here | [Fact-eq] given the tie |
+
+**Verdict.** Holds: U0 has none *because* it is still, a zone has one *because* it widens.
+
+---
+
+## 93. Ours got 2.7, and that is that — ของเรามันได้ค่านี้ไง
+
+**Author's line:** each zone is separate; that we got 2.7 is not strange, ours simply got this value (2026-12-25). [Author] for LMU; that such a value may differ from place to place and be seen only where galaxies form: Weinberg 1987; Martel, Shapiro & Weinberg 1998 → [Hybrid]. **Settled: not an open question any more.** Script: `code/a_per_zone_check.py`.
+
+| Keyword | Meaning | Tag |
+|---|---|---|
+| What is measured is the push | The sky gives the strength of the push. The A that goes with it depends on the mass chosen in C11: 2.71 for 0.8 H0, 4.18 for 0.5, 2.25 for 1.0. No forecast, so no success of the loop, and no gap | [Fact-eq] |
+| Not an odd one (ไม่ใช่ค่าแปลก) | Same matter and ripples, other A: matter in clumps above 10¹² Suns at 13.8 billion years is 36% (A = 0), 33% (2.7, ours), 15% (10), 4% (20), 1% (30). Half of ours at 9.3, a tenth at 21.5, a hundredth at 37.8 | [Fact-eq] in the model |
+| How often a zone gets which value | not known; the loop does not need it | [Open] |
+
+---
+
+## 94. What does the loop ask of the life of the hole? — เงื่อนไขอายุหลุมมันต้องยังไง
+
+**Author's line:** what does the condition on the life of the hole have to be? (2026-12-25) [Author] as a question. Two lives are in print for the 13-Earth hole: ~M³, 1.3×10⁵⁴ years, it fades as light (Hawking 1974); ~M², 3.5×10¹⁷ years, dust turns back and leaves by the same mouth (Husain, Kelly, Santacruz & Wilson-Ewing 2022). Script: `code/hole_life_conditions_check.py`.
+
+| What is asked | Number | 10⁵⁴ / 10¹⁷ years | Tag |
+|---|---|---|---|
+| The inside is done before the hole goes | flip 10⁻⁴⁴ s, longest plateau 2.5×10⁻²⁹ s by the clock inside | yes / yes | [Fact-eq] |
+| The zone has room of its own behind the mouth | wider than the mouth after 65 e-folds; the chain has 10⁴ or more. Outside only the weight of the pile is felt (Blau, Guendelman & Guth 1987; Oshita & Yokoyama 2018) | yes / **no**: that is the life of a hole whose contents come back out of the same mouth | [Fact-theory] / [Fact-eq] |
+| It ends and gives all of it back | 7.2×10⁴² J in and out | yes / yes | [Fact-eq] |
+| Disorder does not fall | pile 2×10⁵², its hole 2×10⁶⁸ (C12). Light carries at least the hole's; grains only 2×10⁵² again | yes / **no**, if the hole's own disorder counts, as in C12 (Bekenstein 1973, 1974) | [Fact-eq] |
+
+Not asked: that the hole ends before the next round (a clump is ready after 2×10²⁸ years either way).
+
+**Is M² real?** Disputed: Fazzini, Rovelli & Soltani 2023 find no shock, only a jump of the clock used; Fazzini, Husain & Wilson-Ewing 2023 answer that piles with soft edges do get shocks. It is worked out for dust that turns back; a zone that has gone its own way does not. **Verdict: the loop needs the long life**, and the chain keeps 10⁵⁴ years [Hypo]. If a hole with a zone in it did open that soon, the loop would break here.
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1359,18 +1504,21 @@ Not computed: unequal masses among three.
 10. What makes a pile in U0 *ripe*, so that a flash can light it, without it closing into a black hole first (topic 38)? The author, 2026-12-17: conditions that bear more pressure. Narrowed in topic 39 to what turns the pressure in a pile negative, and in topic 40, with the author's own test of June, to this: does the flip inside a closed pile of ~8 g run on into inflation, and how does a zone that U0 sees as a small black hole give itself back? Turning before the horizon closes would not help, because a patch that inflates is a black hole from outside either way. [Hypo]
 11. What could keep a patch of U0 at a high energy, so that a flash only has to light it (topics 55 and 56)? U0 as a whole has A = 0. Leftovers holding up a field is one way in print, ~10¹¹⁰ times too weak as it stands. [Hypo] Falls away with V3.35: the ball of topic 68 brings its own field.
 12. Is birth *inside* a hole, without the flash, a second road for LMU (topic 54, last row)? Not decided by the author. [Hypo] Answered 2026-12-24: a birth passes through the inside of what U0 sees as a hole (topics 63 and 67); it is the same road.
-13. How many cold balls does a burst of heat leave? The number that LMU owes since V3.35 (topic 68). [Hypo]
+13. How many cold balls does a burst of heat leave? The number that LMU owes since V3.35 (topic 68). [Hypo] Falls away with V3.36: no balls have to be left, only light grains (topic 87).
 14. Is the inside of a zone, once still, the same U0? The author says yes; it cannot be checked from here. [Hypo]
 15. If the electron was ~1% heavier at the first light, what held it up and what let it go before the universe was 1.5 billion years old (topic 69)? Not the push field A. [Hypo] The author, 2026-12-24: gravitational induction, while the zone was still close together (topic 70). Open: a full calculation with the field that carries it.
 16. Does field A also set the mass of dark matter, heavier early and lighter now (topic 72)? The distances like it, the local rate is not helped, and F1 would need a second test. Answered by the author 2026-12-25: yes, they go together. A wording for the second test is in topic 73. [Hypo]
-17. Is dark matter the part of the first field that did not catch fire (topic 73), in place of the heat relic of V3.35? The author's picture. Open: why 1 part in 10²⁰, why 5.4 to 1, and what keeps heavy grains from weighing down A. [Hypo]
-18. What lets the first field vanish at the burst and yet leaves cold balls that last (topic 74)? V3.35 takes both from the same quanta. [Hypo] A candidate in topic 75 needs no balls: the light dark grains last, and a pile of them that falls in makes the heavy quanta again. Topic 80: this holds together best if the grain is a boson.
+17. Is dark matter the part of the first field that did not catch fire (topic 73), in place of the heat relic of V3.35? The author's picture. Open: why 1 part in 10²⁰, why 5.4 to 1, and what keeps heavy grains from weighing down A. [Hypo] In V3.36: yes, as light grains; 5.4 to 1 is put in with their weight, 1 in 10⁸ is open (question 25).
+18. What lets the first field vanish at the burst and yet leaves cold balls that last (topic 74)? V3.35 takes both from the same quanta. [Hypo] A candidate in topic 75 needs no balls: the light dark grains last, and a pile of them that falls in makes the heavy quanta again. Topic 80: this holds together best if the grain is a boson. Taken into the chain with V3.36 (topics 86 and 87).
 19. Do the remade quanta settle into one state in the time left, or does the coupling have to be stronger than the plateau can bear (topic 75)? [Hypo] Answered in the chain 2026-12-25 (topic 80): not from nothing. They have to be one wave before: as pairs, in a cooled pile with a strong pull, or as a boson, for any pile tried.
 20. With dark matter tied to field A and all of the first light put in (Planck, ACT and SPT with DESI), what is the tilt (topic 78)? In print so far with Planck only. [Hypo] until run.
-21. What keeps a boson of ~5 GeV so light beside Φ, and what keeps its count (topic 80)? [Hypo]
+21. What keeps a boson of ~5 GeV so light beside Φ, and what keeps its count (topic 80)? [Hypo] Candidates from print in topic 91.
 22. What gathers the pile: a force whose carrier gives way under pressure, or gravity alone over ~3×10⁶⁸ years (topic 80)? [Hypo] The author's picture of topic 81 fits the second, 2026-12-25: gravity alone, no extra force, and a ψ that lives ~10⁷⁸ years. Open: how the ball in the middle grows once it is full. Answered in outline 2026-12-25 (topics 82 to 84): no force beyond the push that ψ needs anyway; it makes the grains knock and the full ball goes on growing.
-23. How does the remaking of Φ go with a warm pile whose grains knock (topics 80 and 82)? [Hypo] until run.
+23. How does the remaking of Φ go with a warm pile whose grains knock (topics 80 and 82)? [Hypo] until run. Run in topic 86: 53 of 82 over all; what fails is mostly a warm middle with too cool a burst.
 24. How large and how dense are the lumps that reach U0 (topic 84)? A thin pile as a whole gathers too slowly. [Hypo]
+25. How large is the break of the count on the T-model plateau, and does it leave 1 in 10⁸ (topics 86, 91)? [Hypo] until run.
+26. What does a fall that is not round, or a crash, do at the ceiling (topics 86, 91)? [Hypo] until run.
+27. Does a hole with a plateau inside open early or late (topic 94)? The loop needs late. [Hypo] until run.
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
@@ -1416,3 +1564,8 @@ Not computed: unequal masses among three.
 41. 2026-12-25: said in topic 80 and in chat that a pile that gathers by itself falls in warm (entropy 3 to 38 per grain). That holds only if grains knock into one another. With gravity alone the middle gives its heat to the rest of the clump and is full and cold long before it falls in. Way 2 passes either way; way 1 is a little less hopeless than was said. Topic 81.
 42. 2026-12-25: lost the author's gathering of the pile from the main document, twice. V3.5 left out section 12.4 of V3.4 and kept a pointer to it that led nowhere up to V3.35. On 2026-12-24 V3.35 put balls that meet in the place of the gathering step of V3.34 and did not tell him. He noticed. On the same day the auditor had answered his picture as if it were new, without looking for where he had told it before. Put back 2026-12-25. Topic 81.
 43. 2026-12-25: gave gravity-only times for the gathering (10⁶⁸ to 10⁷⁴ years) and "full and cold" for every middle, while way 2 itself needs a push that makes the grains knock. Too long by 31 to 52 powers of ten. It went into chat, topic 81 and the note under C4 of V3.35. What followed from it and is wrong too: that second order of gravity is "too short" for the life of ψ, and that error 41's "cold and not warm" holds in general (for ψ as a boson it depends on push and size together: at the weakest push every clump tried stays cold, from λ = 10⁻³ every one goes in warm). The author's own picture is not touched. Found by the auditor on going on with the growth of the ball. Topic 82. C4 corrected the same day at the author's word. Rule: when a force is put in for one step of the chain, run it through every other step before a number is given.
+44. 2026-12-25: said that with ψ the flash that U0 sees is lost. It comes at the end of each hole, with a tiny share. Corrected in the front part of V3.36, C5.
+45. 2026-12-25: took the ceiling of loop quantum cosmology for the inside of the hole and Hawking's time for the outside, without saying that one reading of the same theory gives a much shorter time (some 10¹⁷ years for 13 Earths). That time is disputed, and it is not the one that the loop needs. Topic 94.
+46. 2026-12-25: wrote that with another weight of ψ nothing else in the chain changes, though the hole of C5 follows from the pile of C4; and counted the motion of A at half its weight in the test for speeding up (1.30 is the least that gives a speeding up like ours, 0.99 only short spells). Corrected the same evening. Topic 92.
+47. 2026-12-25: called 2.7 "a measured value"; what is measured is the push, and 2.7 goes with the chosen mass. Corrected the same evening. Topic 93.
+48. 2026-12-25: said that both lives of the hole meet all that the loop asks. The short one fails two of the four. Corrected the same evening. Topic 94.

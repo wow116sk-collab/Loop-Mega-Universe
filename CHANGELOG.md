@@ -7,6 +7,45 @@ the `.tex`).
 
 ---
 
+## v3.36 — 2026-12-25
+
+The light grain all along the chain. No falsifier threshold changed. One choice of the model
+changed: what the pile is made of (the author decided that the light dark grain ψ is a boson).
+
+- **The clash of 3.35 is gone.** There the quanta of the plateau field had to vanish at the burst
+  and to last 2e55 years in cold balls. Now the heavy field vanishes and a light grain (5.03 GeV)
+  lasts; pressed hard enough, the light grains make the heavy quanta anew. Bridge 1 closes on paper.
+- **C3 to C8 written anew**, with one script for the round (`code/lmu_chain_psi.py`) and one set of
+  numbers worked through: a clump of a million Suns gathers in 2e28 years, its middle gives way at
+  8.0e25 kg (13 Earths), the hole is 24 cm across and lasts 1.3e54 years. 40 of 40 runs of the main
+  road reach the plateau, 25 of 25 at the worked numbers, 53 of 82 over all clumps, pushes and
+  bursts tried.
+- **What no longer carries the chain** (listed in the front part, C): the 9.4 g ball, the tiny hole
+  that is gone at once, balls left over from the burst that meet by chance, the least size of ~9 g.
+  The author's critical point, a density, stays with his last flash at 8.3 g.
+- **Section E, ten gaps filled from print** (the author's rule: where someone has worked out a blind
+  spot, take it in and do not guess): the excess, where its light goes, why the grain is light, what
+  keeps its count, a fall that is not round, an opaque middle and what the hole eats, the life of
+  the hole, clumps left behind, a push without an energy, what lifts field A. Each with its owner.
+- **No push at all, held against the data** (E65): the lagging of dense places (timescape, Wiltshire
+  2007) in the place of field A gives chi-squared 59.5 against 10.3 for DESI DR2 alone, and is worse
+  by 242 to 310 with the first light. Field A stays. (`code/no_push_fit.py`) What flows in at the
+  mouth of the hole does not push the zone on either (E66; `code/flow_from_the_mouth_check.py`).
+- **Field A is zero in U0, and every zone has its own** (author). What can lift it in a zone, and how
+  far zones may differ: `code/a_from_zero_check.py`, `code/a_per_zone_check.py`.
+- **What the loop asks of the life of the hole** (the author's question): four things, and only the
+  long life meets them all. A hole with a zone in it that opened after ~1e17 years would break the
+  loop; it is now listed under what would break the chain. (`code/hole_life_conditions_check.py`)
+- **Two outside reviews of 3.35**, each point checked before it was taken in: two figures of Part II
+  drawn again (`code/afield_figures.py`), one with a corrected caption (an exponential push this flat
+  never ends); the wiring figure marked as V3.4; neutrino masses said to count against field A; a line
+  that says what the fits are worth (26 of 34, most of them shared with the standard account).
+- **What it costs:** a dark grain whose weight is put in, a debt on why it is so light and what keeps
+  its count, an excess of one in 1e8, and a hole that lasts 1e54 years in the place of a flash.
+- **Forecast** inside the unchanged band of F4: r = 0.0039 to 0.0043, n_s = 0.9618 to 0.9634.
+- 164 pages; 8 new scripts; `code/verify_all.py --tex --full`: ALL PASS. V3.35 kept as the rollback
+  point.
+
 ## v3.35 — 2026-12-24
 
 Covers 3.33, 3.34 and 3.35, all of the same day. 3.33 and 3.34 were working steps and are
