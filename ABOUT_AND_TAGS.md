@@ -91,7 +91,7 @@ Attach to the release: `LMU_V3_35_consolidated.pdf` (and optionally the .tex).
 
 ## 3) Zenodo — new version under concept DOI 10.5281/zenodo.20692157
 
-(Zenodo → your record → **New version**; never a fresh deposit, so the concept DOI keeps resolving. Versions that were never deposited can be skipped — deposit 3.35 directly.)
+**Nothing to upload by hand.** Zenodo takes each GitHub release by itself and makes the new version, with a zip of the repository and the text of `CITATION.cff` (seen 2026-12-25 on the record of v3.32). A **New version** made by hand as well would put 3.35 there twice. Use the block below only to edit the text of the record that Zenodo has made (your record → **Edit**), or if none has appeared an hour after the release.
 
 - **Resource type:** Publication → Preprint
 - **Title:** `Loop Mega Universe (LMU): a cyclic black-hole cosmology framework — V3.35`
@@ -220,5 +220,5 @@ measure problem, Loop Mega Universe, LMU.
 1. Merge branch → main: V3.35 **ต้องอยู่บน `main` ก่อนทำข้อ 3** (tag `v3.35` จะถูกสร้างอัตโนมัติตอนกด Publish release ในข้อ 3)
 2. GitHub: Settings → About → วาง Description + Website + Topics (ข้อ 1 — ข้อความใหม่ของ V3.35)
 3. GitHub: Releases → Draft new release → ช่อง tag พิมพ์ `v3.35` → **Create new tag on publish** (target `main`) + Title/notes (ข้อ 2) + แนบ `LMU_V3_35_consolidated.pdf` → Publish
-4. Zenodo: **New version** ใต้ record เดิม → วาง metadata (ข้อ 3) → upload `LMU_V3_35_consolidated.{pdf,tex}` → publish → ได้ DOI ย่อยของ 3.35 (ข้ามรุ่นที่ไม่ได้ลงได้เลย concept DOI ชี้ตัวล่าสุดอัตโนมัติ)
+4. Zenodo: **ไม่ต้องอัพเอง** พอ Publish release แล้ว Zenodo เก็บเวอร์ชันใหม่ให้เองใต้ record เดิม (ข้อความมาจาก `CITATION.cff`) → เปิดดูว่า v3.35 ขึ้นแล้วและจด DOI ย่อย · อย่ากด New version ซ้ำ จะได้สองเวอร์ชัน
 5. OSF: อัพ PDF (ข้อ 4) + ลิงก์ GitHub/Zenodo — **ไม่ต้องลงทะเบียน falsifier ใหม่** (เกณฑ์ไม่เปลี่ยน CN3B4 เดิม govern ต่อ)
