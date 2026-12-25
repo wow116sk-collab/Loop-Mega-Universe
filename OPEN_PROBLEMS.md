@@ -28,7 +28,7 @@ It contains no new physics — it condenses the internal ledgers for a reader ar
 
 ### 1.0 Since V3.35: what the chain still owes (governs 1a and 1b)
 
-V3.35 joins the whole round in twelve links of formulas (`code/lmu_chain.py`; document, pages 1 to 10). The pile that
+V3.35 joins the whole round in twelve links of formulas (`code/lmu_chain.py`; document, pages 1 to 12). The pile that
 flips and the plateau are one road. What it still owes:
 
 | Open | Status | What would settle it |
