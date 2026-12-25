@@ -1121,6 +1121,24 @@
 
 ---
 
+## 74. Borrow from nature, change the scale, fill the gap — ยืมของในธรรมชาติมาเทียบ แล้วเปลี่ยนสเกล
+
+**Author's line:** can the model think for itself, for instance look for what is alike in nature, set it beside the problem and change the scale until it fills the gap? [Author] as a method; that a thing does not stay the same when its size changes: Galileo 1638†; two sizes behave alike only if their pure numbers agree: Reynolds 1883†, Buckingham 1914† → [Hybrid]. Tried on the gap of topic 73, why a part of the first field did not catch fire. Three things in nature, one fits halfway. It also shows two faults of the editor's, errors 34 and 35. Script: `code/nature_leftover_scale_check.py`.
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| A. Matter against antimatter (สสารชนปฏิสสาร) | Burns by meeting. From equal parts ~10⁻¹⁸ per photon would be left; 6×10⁻¹⁰ is there, so the rest is a surplus | Steigman & Scherrer 2018 | [Fact] |
+| A scaled: fails (ปรับสเกลแล้วไม่ผ่าน) | Quanta of 1.6×10¹³ GeV burn too badly by meeting. At the best rate that quantum rules allow, 10¹¹ to 10¹⁶ times too much is left. Holds for loose quanta; one field swinging in step may burn faster and is not worked out | limit: Griest & Kamionkowski 1990; computed here | [Fact-eq] |
+| B. Neutron to proton (นิวตรอนกลายเป็นโปรตอน) | The heavy carrier dies alone in ~880 s and hands its count to the lightest carrier, which stays | standard physics | [Fact] |
+| B scaled: fits halfway (เข้าได้ครึ่งทาง) | The heavy quantum dies alone in ~5×10⁻²⁹ s and hands its count to a light dark carrier. With the same surplus for ordinary and dark matter, one for one, the dark grain weighs 5.0 GeV, and one number stands for both amounts | Kaplan, Luty & Zurek 2009 (5 to 15 GeV); a first field with a surplus: Hertzberg & Karouby 2014; scaled here | [Fact-eq] on that assumption; that it is so [Hypo] |
+| Can be tested (ทดสอบได้) | A grain of ~5 GeV is within reach of detectors, if it touches atoms at all. Grains of the heavy kind never are | Kaplan, Luty & Zurek 2009; reading made here | [Hypo] |
+| What B costs: the balls (ราคาที่ต้องจ่าย) | Quanta that die alone also die in a cold ball, through its skin, within ~3×10⁻²⁶ s at the fastest. V3.35 needs balls that wait 2×10⁵⁵ years | limit: Cohen, Coleman, Georgi & Manohar 1986; computed here | [Fact-eq] in the chain |
+| C. The neutron safe in a nucleus (นิวตรอนในนิวเคลียสไม่ตาย) | Bound, it lasts, because the binding shuts the door | standard physics | [Fact] |
+| C scaled: fails (ปรับสเกลแล้วไม่ผ่าน) | A quantum in a ball at its limit has 0.87 of its free energy. The door is shut only if the lightest carrier weighs more than that; then at most 13% of the field turns to light and the rest is the trouble of A again | computed here with the ball of V3.35 | [Fact-eq] in the chain |
+| What is left open (ที่ยังว่าง) | Something that lets the field vanish at the burst and yet leaves balls for the next round: two kinds of quanta, or a birth that needs no balls | — | open |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1139,6 +1157,7 @@
 15. If the electron was ~1% heavier at the first light, what held it up and what let it go before the universe was 1.5 billion years old (topic 69)? Not the push field A. [Hypo] The author, 2026-12-24: gravitational induction, while the zone was still close together (topic 70). Open: a full calculation with the field that carries it.
 16. Does field A also set the mass of dark matter, heavier early and lighter now (topic 72)? The distances like it, the local rate is not helped, and F1 would need a second test. Answered by the author 2026-12-25: yes, they go together. A wording for the second test is in topic 73. [Hypo]
 17. Is dark matter the part of the first field that did not catch fire (topic 73), in place of the heat relic of V3.35? The author's picture. Open: why 1 part in 10²⁰, why 5.4 to 1, and what keeps heavy grains from weighing down A. [Hypo]
+18. What lets the first field vanish at the burst and yet leaves cold balls that last (topic 74)? V3.35 takes both from the same quanta. [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
@@ -1174,3 +1193,5 @@
 31. 2026-12-24: said in V3.34 that "in equals out" forbids growth inside a zone, so that the author's road had no inflation and F4 no longer tested it. The books are U0's and always balance; V3.32 had said so already. Dead-end E59; withdrawn in V3.35.
 32. 2026-12-24: said in V3.34 that the food of our zone is the matter that we see. Light loses energy as space widens, so this is wrong by 7×10⁶ (burst at 5 MeV) to 1.4×10²⁰ (at 10¹¹ GeV). Dead-end E60. With it fell two more demands: the whole pile even (E61), one size only (E62).
 33. 2026-12-24: came back several times to questions that the author had settled (where a birth happens, the flip). He pointed it out twice. They are now listed as settled in the document, front part, B.
+34. 2026-12-25: in topic 73 and in chat, said that a part did not catch fire because a surplus of one kind has no partner to meet, as if burning by meeting were enough. For loose quanta as heavy as those of the first field it is not: 10¹¹ to 10¹⁶ times too much would be left. They have to die alone and hand their count on. Topic 74.
+35. 2026-12-25: V3.35 (front part, D.2, with C4 and C8) lets the same quanta vanish at the burst and last for 10⁵⁵ years in cold balls. If they die alone, the balls die too; if they burn only by meeting, too much is left. Not yet changed in the document. Topic 74.
