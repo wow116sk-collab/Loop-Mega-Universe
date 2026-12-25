@@ -411,8 +411,10 @@
 
 | Keyword | Meaning | Owner / source | Tag |
 |---|---|---|---|
-| E-model (ศักย์แบบ E) | The energy curve LMU has used all along for the field that drives inflation: flat on one side, steep on the other. At its simplest setting (alpha = 1) it is Starobinsky's curve | Starobinsky 1980†; Kallosh, Linde & Roest 2013 | [Model] |
-| T-model (ศักย์แบบ T) | The sister family, the same shape on both sides. LMU does not use it. The data leave it less room (alpha up to ~11, against ~25 for the E-model) | Carrasco, Kallosh & Linde 2015; Ellis, Garcia, Olive & Verner 2026 | [Fact] limits |
+| E-model (ศักย์แบบ E) | The energy curve LMU has used all along for the field that drives inflation: flat on one side, steep on the other. At its simplest setting (alpha = 1) it is Starobinsky's curve. *Up to V3.34; from V3.35 the chain uses the T-model (noted 2026-12-25)* | Starobinsky 1980†; Kallosh, Linde & Roest 2013 | [Model] |
+| T-model (ศักย์แบบ T) | The sister family, the same shape on both sides. *LMU uses it from V3.35 on (noted 2026-12-25; it said "does not use it" before).* The data leave it less room (alpha up to ~11, against ~25 for the E-model) | Carrasco, Kallosh & Linde 2015; Ellis, Garcia, Olive & Verner 2026 | [Fact] limits |
+| Why V3.35 needs the T-model (ทำไมต้องเปลี่ยนเป็น T) | A cold ball in one state needs a field whose energy does not care about its phase, and a phase that costs nothing at the floor. T has both. E in the same variable changes with the phase, 1.8 times at the middle of the ball; written free of the phase, its phase costs energy at the floor and no ball has an end. Found by the author, 2026-12-25. Script: `code/plateau_family_check.py` | Coleman 1985; Linde, Wang, Welling, Yamada & Achúcarro 2018; computed here | [Fact-eq]; that the field is of this kind [Hypo] |
+| C3 hangs on that choice (C3 ขึ้นกับการเลือก T) | With T the ball gives way at 9.4 g, above the 8.3 g that a zone needs. With E one quantum weighs twice as much: 4.4 g against 8.6 g, it fails, for any heat of the burst in the window | question: author; computed here | [Fact-eq] in the chain |
 | How the data judge LMU's curve (ข้อมูลว่ายังไงกับศักย์นี้) | Inside the 95% region of Planck + ACT + SPT, outside that of Planck + ACT + DESI: the verdict depends on which data are added | Ellis, Garcia, Olive & Verner 2026 | [Fact] |
 | A universe whose flash missed (จักรวาลที่แฟลชไม่ติด) | If it stays in a quiet, slowly stretching state for ever, two old puzzles come back: minds that form by chance, and everything repeating. The document had set both aside because every flash was taken to light. They stay settled only where the flash catches | Dyson, Kleban & Susskind 2002†; Albrecht & Sorbo 2004†; against: Boddy, Carroll & Pollack† | [Hypo], open |
 
@@ -1017,7 +1019,7 @@
 
 | Keyword | Meaning | Owner / source | Tag |
 |---|---|---|---|
-| The critical point in grams (จุด critical เป็นกรัม) | A cold ball holds itself up to 9.4 g; a dying hole passes the same density at 8.3 g in its last 5×10⁻²³ s, the author's last flash. Both follow from the strength of the ripples in the first light | method: Kaup 1968; computed here | [Fact-eq] given the field; field [Hypo] |
+| The critical point in grams (จุด critical เป็นกรัม) | A cold ball holds itself up to 9.4 g; a dying hole passes the same density at 8.3 g in its last 5×10⁻²³ s, the author's last flash. Both follow from the strength of the ripples in the first light, given the T-model (topic 27) | method: Kaup 1968; computed here | [Fact-eq] given the field; field [Hypo] |
 | The flip reaches the plateau (พลิกแล้วขึ้นที่ราบ) | In 40 of 40 runs, with far more widening than the first light asks for | Ashtekar, Pawlowski & Singh 2006; Kallosh & Linde 2013; computed here | [Fact-eq] in that model |
 | Cold balls left over (ก้อนเย็นที่เหลือ) | One birth per galaxy needs 3 in 10 million of its dark matter as such balls. Nobody has computed how many a burst leaves | Enqvist, Kasuya & Mazumdar 2002; Bastero-Gil, Cerezo & Rosa 2016 | [Hypo], open |
 | Forecast (ตัวเลขทำนาย) | r = 0.0041 to 0.0043; the chain breaks above 0.006 or below 0.003 | computed here; test: F4 | [Fact-eq] if the chain holds |
@@ -1218,3 +1220,4 @@
 33. 2026-12-24: came back several times to questions that the author had settled (where a birth happens, the flip). He pointed it out twice. They are now listed as settled in the document, front part, B.
 34. 2026-12-25: in topic 73 and in chat, said that a part did not catch fire because a surplus of one kind has no partner to meet, as if burning by meeting were enough. For loose quanta as heavy as those of the first field it is not: 10¹¹ to 10¹⁶ times too much would be left. They have to die alone and hand their count on. Topic 74.
 35. 2026-12-25: V3.35 (front part, D.2, with C4 and C8) lets the same quanta vanish at the burst and last for 10⁵⁵ years in cold balls. If they die alone, the balls die too; if they burn only by meeting, too much is left. Not yet changed in the document. Topic 74.
+36. 2026-12-25: V3.35 took the T-model into the chain and left standing, in Part VIII, the note of V3.31 that the whole file uses the E-model and not the T-model. It also did not say that C3 depends on that choice. The author found it. Corrected by a note and by a paragraph in C3; topic 27.
