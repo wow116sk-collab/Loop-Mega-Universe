@@ -1196,6 +1196,27 @@
 
 ---
 
+## 78. From 0.974 to 0.962: what is missing — แกะสูตรความเอียง อะไรหายไป
+
+**Author's line:** take the formula apart from 0.974 to 0.962 or 0.968 and see what has gone missing from the calculation. [Author] as a question and as a method; the parts belong to others → [Hybrid]. Two gaps with two different causes. **0.974 → 0.968** is made by the galaxy distances, through the assumption that dark matter always weighs the same. Tie its mass to field A, as in topic 72, and the gap closes. **0.968 → 0.962** is LMU's own, just under 2 sigma: not a conflict yet. Script: `code/tilt_from_974_to_962_check.py` (needs camb).
+
+| Keyword | Meaning | Owner / source | Tag |
+|---|---|---|---|
+| The distances pull the tilt up (ระยะกาแลคซีดึงค่าขึ้น) | The first light fixes the tilt together with the amount of matter. The distances want less matter, and the tilt goes up with it: 1% less matter lifts it by 0.0034 | Ferreira, McDonough, Balkenhol, Kallosh, Knox & Linde 2025; size computed here with camb | [Fact]; [Fact-eq] |
+| Constant push, dark matter always the same (ค่ามาตรฐาน) | Matter 1.5% lower, 0.9682 → 0.9709 here; in whole fits 0.973 to 0.975. So this short sum catches about half of the pull | computed here; published fits | [Fact-eq]; [Fact] |
+| Field A alone (สนาม A อย่างเดียว) | 0.9715: does not help | computed here | [Fact-eq] |
+| Field A with dark matter tied to it (สนาม A ที่ผูกกับมวลสสารมืด) | Matter back to what the first light itself measures (0.01% off), tilt back to 0.968; the sum of misfits falls from 14.5 to 9.1. Dark matter 1.4 or 4.5% lighter now, for the two signs of the tie | topic 72, computed here | [Fact-eq]; that nature does it [Hypo] |
+| The same in whole fits (ชุดเต็มที่คนอื่นทำแล้ว) | Mass of dark matter following a field, with Planck, DESI and supernovae: 0.968 → 0.963 to 0.964, error 0.005. LMU's 0.9621 is then within half a sigma. They are only slightly better fits than the standard one (1 to 8 lower), and ACT and SPT are not in them | Gómez-Valent, Zheng & Amendola 2026 | [Fact] |
+| Not the only way (ไม่ใช่ทางเดียว) | A slight curvature gives 0.969 in print (0.9686 here); an electron 1% heavier at the first light gives 0.968 here, 0.972 in print. So a closed gap is no proof of field A | Inflation, open Universes, and dark energy 2026; Toda & Seto 2026; computed here | [Fact]; [Fact-eq] |
+| What LMU's number is made of (ไส้ในของ 0.962) | n_s ≈ 1 − 2/N, with N = 121.3 (pace of the widening against the size of our ripples) − 13.5 (cold matter waiting for the burst) − 55.5 (cooling since) = 52.3 | rule for plateaus: Mukhanov & Chibisov 1981†, Kallosh & Linde 2013; computed here | [Fact-eq] |
+| The waiting (ช่วงรอก่อนเบิด) | A burst at once gives N = 55.7 and 0.9643. The waiting that lets lumps form costs 0.0023. It cannot give the rest: 0.968 needs N = 62.5, 0.974 needs 77.4 | computed here | [Fact-eq] |
+| The shape of the hill (รูปเนิน) | The T-model grows flat exponentially. A hill φ²/(φ²+μ²) grows flat more slowly: at μ = 2.5 it gives 0.9695, r = 0.010, keeps C3 (1.17) and C6 (20 of 20). It costs one more chosen number and loses the reason that gave the T-model. Kept in reserve; the T-model stays | Kallosh & Linde 2022; first as D-brane inflation; computed here | [Fact-eq]; as LMU's hill [Hypo] |
+| How to tell (แยกกันยังไง) | r = 0.004 for the T-model, 0.010 for the slower hill | computed here | [Fact-eq] |
+
+Adds to the row on lighter dark matter in topic 77. That one counted only the bending of the light (0.001 to 0.003); through the distances the effect is larger.
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1216,6 +1237,7 @@
 17. Is dark matter the part of the first field that did not catch fire (topic 73), in place of the heat relic of V3.35? The author's picture. Open: why 1 part in 10²⁰, why 5.4 to 1, and what keeps heavy grains from weighing down A. [Hypo]
 18. What lets the first field vanish at the burst and yet leaves cold balls that last (topic 74)? V3.35 takes both from the same quanta. [Hypo] A candidate in topic 75 needs no balls: the light dark grains last, and a pile of them that falls in makes the heavy quanta again.
 19. Do the remade quanta settle into one state in the time left, or does the coupling have to be stronger than the plateau can bear (topic 75)? [Hypo]
+20. With dark matter tied to field A and all of the first light put in (Planck, ACT and SPT with DESI), what is the tilt (topic 78)? In print so far with Planck only. [Hypo] until run.
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
