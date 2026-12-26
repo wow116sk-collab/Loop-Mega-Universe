@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use or discuss this framework, please cite it as below."
 type: dataset
 title: "Loop Mega Universe (LMU): a cyclic black-hole cosmology framework"
-version: "3.36"
-date-released: "2026-12-25"
+version: "3.37"
+date-released: "2026-12-26"
 authors:
   - family-names: "Rungsiyapornratana"
     given-names: "Pitarn"
@@ -26,14 +26,16 @@ abstract: >
   dark grains left by dead zones gather until the middle of a clump, at about thirteen
   Earths, falls in, reaches the ceiling of loop quantum cosmology and flips onto an
   inflationary plateau, which ends in a burst of heat: a new zone, seen from U0 as a
-  small, long-lived black hole that ends in a flash, with as much out as in. Inside, the black-hole ladder L4 to L1 runs until the push behind the
-  expansion fades and the last holes evaporate; what is left is U0 again. V3.36 joins
-  the round in twelve links of formulas and holds it against 34 measured things.
+  small, long-lived black hole that ends in a flash, with as much out as in. Inside runs the black-hole ladder: no hole
+  (L4), a hole and no meal yet (L3), has eaten (L2), left alone (L1). When the push behind
+  the expansion has faded, what nothing holds any more returns to U0 as grains or energy,
+  and each hole once it has evaporated. The round is joined in twelve links of formulas
+  and held against 34 measured things. V3.37 puts every kind of galaxy on the ladder.
   Joined is not proved: the loop as a whole is a hypothesis. Mandatory nine-tag
   status labelling (Fact, Fact-theory, Hypothesis, Speculation, Design, Open,
   Dead-end, Auditor, Bridge), attribution to the owning literature throughout, and
   pre-registered falsifier lines (DESI-Y5 dark energy; BHEX-era black-hole spin;
-  LiteBIRD-era tensor ratio, plateau band 0.0018-0.009, V3.36 forecast 0.0039-0.0043).
+  LiteBIRD-era tensor ratio, plateau band 0.0018-0.009, chain forecast 0.0039-0.0043).
 keywords:
   - cosmology
   - cyclic cosmology
@@ -69,5 +71,5 @@ preferred-citation:
       given-names: "Pitarn"
       orcid: "https://orcid.org/0009-0004-6411-2201"
   year: 2026
-  version: "3.36"
+  version: "3.37"
   doi: 10.5281/zenodo.20692157

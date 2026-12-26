@@ -9,7 +9,8 @@ peer-reviewed. The full version lives in `LMU_V3_28_consolidated.pdf`.*
 
 > **Note (2026-12-24).** This tells the picture as it stood in V3.28. Since then the arena is called U0 and does
 > not expand, the relighting is no longer certain or a bubble, and a new zone starts from a pile of light dark grains
-> that falls in and flips. The current round, in one page and one figure, opens `LMU_V3_36_consolidated.pdf`.
+> that falls in and flips. The current round, in one page and one figure, opens `LMU_V3_37_consolidated.pdf`.
+> Act 3 was brought in line on 2026-12-26 with the author's rulings on the ladder.
 
 ---
 
@@ -42,11 +43,12 @@ around 2027, sharpens or breaks it.
 ## Act 3 — The black-hole ladder: last one standing
 
 Fast-forward very far. Stars are dead, the gas is spent, the universe is cold, dilute,
-and clumpy. What remains flows down a **ladder**: gas and stellar remnants (rung L4)
-feed the black holes at galaxy centers (L3); galaxies merge and their holes merge with
-them, building the giants at the centers of clusters (L2); and inside each island of
-matter, merging has only one possible endpoint — **a single survivor** (L1), a hole of
-roughly a hundred billion solar masses that has won every contest and now sits alone.
+and clumpy. All along, everything has been climbing a **ladder**: a galaxy with no hole in its
+middle, unfinished or a carcass (rung L4); one that has its hole and has not eaten yet,
+or is being eaten (L3); one that has eaten, like ours and like the giants at the centers
+of clusters (L2); and a hole that was left behind, floats alone, and that nobody pulls
+any more (**L1**). There may be any number of those, of any size. The heaviest last ones
+come to ten to a hundred billion solar masses.
 
 One detail from the ladder earns its keep: holes that grow by orderly feeding spin
 *up*, while holes that grow by chaotic mergers get their spins randomized *down*. That

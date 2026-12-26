@@ -155,12 +155,16 @@ eaten better than all its neighbours. The framework's first move is a
 **position in the eating process**. That ranking is the author's own, and it
 runs:
 
-- **L4** — the food: gas and stars, anything not yet behind a horizon;
-- **L3** — a galaxy's central black hole: eats its own galaxy's supply;
-- **L2** — a cluster-center (BCG) black hole: eats *other galaxies'* holes
-  by mergers;
-- **L1** — **the survivor**: the hole that wins every merger its island will
-  ever offer, and is eventually the last gravitationally bound thing left.
+- **L4** — no hole in the middle: a galaxy still being formed, or a carcass
+  whose core or hole is gone;
+- **L3** — the child: has its hole and has not eaten yet, or is being eaten;
+- **L2** — the grown one: has eaten *other galaxies*, and stays L2 through
+  every later meal (ours is one; so are the giants in cluster centers);
+- **L1** — **left alone**: a hole that has stopped eating, floats by itself,
+  and that nobody pulls; anywhere, any number, any size.
+
+*(The author's ruling of 26 December 2026, V3.37 Part I §1. Up to V3.36 this
+list read: food; a galaxy's hole; a cluster's hole; the one survivor.)*
 
 Read the L1 definition again, because it is the framework's signature and the
 author's own: **L1 is defined by survival, not by size.** [Design] A modest

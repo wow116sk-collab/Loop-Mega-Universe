@@ -1,4 +1,4 @@
-# OPEN_PROBLEMS — the research map (V3.36 · updated 2026-12-25; observational snapshot 2026-07, F4 and distances 2026-12)
+# OPEN_PROBLEMS — the research map (V3.37 · updated 2026-12-26; observational snapshot 2026-07, F4 and distances 2026-12)
 
 LMU in its current state is a **map, not a finished theory**: a hybrid assembly of owned
 mechanisms (CCC · Starobinsky/α-attractors · ekpyrotic smoothing · anomaly-inflation program)
@@ -26,10 +26,10 @@ It contains no new physics — it condenses the internal ledgers for a reader ar
 
 ## 1. The genuinely-LMU open problems
 
-### 1.0 Since V3.36: what the chain still owes (governs 1a and 1b)
+### 1.0 Since V3.36, unchanged in V3.37: what the chain still owes (governs 1a and 1b)
 
 V3.36 joins the whole round in twelve links of formulas (`code/lmu_chain_psi.py`, `code/lmu_chain.py`; document, pages 1 to
-17). The pile that flips is ~13 Earths of light dark grains ψ. Gaps that others have worked on are filled from print in the
+18). The pile that flips is ~13 Earths of light dark grains ψ. Gaps that others have worked on are filled from print in the
 front part, section E. What the chain still owes:
 
 | Open | Status | What would settle it |
@@ -44,7 +44,18 @@ front part, section E. What the chain still owes:
 | Is the inside, once still, **the same U0**? | `[Hypo]` (author). It has every mark of U0 and it cannot be checked from here | possibly nothing |
 | The **push** and that it ends (it belongs to the zone; A is zero in U0); the **first energy** in U0 | `[Hypo]`. No push at all fails against DESI DR2 (`code/no_push_fit.py`) | DESI Y5 (F1) for the first; nothing known for the second |
 
-Settled by the author and not open: that ours got the push that it has. Zones are separate, and each has its own.
+Settled by the author and not open: that ours got the push that it has. Zones are separate, and each has its own. Also
+settled (2026-12-26): the rule of the ladder L4 to L1, and that only grains or energy that nothing holds get into U0, a
+black hole not before it has dissolved.
+
+New with V3.37 (document, Part I §1; front part, B 13):
+
+| Open | Status | What would settle it |
+|---|---|---|
+| **How flat is flat enough for U0?** The dent of a hole has no rim, and no place is without any pull | `[Open]`, no number yet | a criterion that goes by held or not held, worked out for a push that fades |
+| **How heavy are the last holes?** If islands gather again after the push has ended, or if a hole eats all that its group holds, they may be heavier than the band of Part V (10¹⁰ to 10¹¹ Suns) | `[Open]`; for our group 1.4×10⁸ Suns is the least, 2.5×10¹² the most | how much of what is held is thrown off and how much falls in (stars: Adams & Laughlin 1997; ψ: not run) |
+| **How many small L1s are there?** Bare holes that float alone are dark | `[Open]`, not counted | microlensing between the galaxies; runs of holes thrown out by mergers |
+| **What share of grown galaxies has eaten?** 78 to 97% rests on simulations; very deep pictures show 5 or 6 of 8 spirals (31 to 93%) | [Fact-th\|cond] | deep pictures of a few hundred galaxies |
 
 The *chance per flash* of 1b is not the owed number any more: in the main road a round pile that falls in starts a zone in
 all 40 runs (`code/psi_chain_check.py`), and ~10¹⁵ clumps of the part that we see come far enough. The *wiring* of 1a is not
