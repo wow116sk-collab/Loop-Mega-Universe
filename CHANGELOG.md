@@ -7,6 +7,37 @@ the `.tex`).
 
 ---
 
+## v3.37 — 2026-12-26
+
+The ladder in words, and every kind of galaxy on it. No equation, chain number, axiom or falsifier
+threshold changed.
+
+- **Put back:** the pages of V3.4 that say which kind of galaxy sits on which rung. They were left out
+  when V3.5 was made from the mathematical modules, with only a pointer in their place; of 39 points
+  looked for, 20 had no trace in V3.36. The author found the gap and ruled on every open point the same day.
+- **The rule (author).** A galaxy is placed by the hole in its middle and by who has eaten whom, not by
+  shape or weight. L4: no hole, unborn or a carcass. L3: has its hole and has not eaten, or is being
+  eaten. L2: has eaten, through every later meal; our galaxy too. L1: has stopped eating, alone, pulled
+  by nobody; any size, any number.
+- **The way to L1 (author's picture):** a stalk of grass in full flower, carried at a run. The flowers
+  at the tip come off and stay behind until each is alone. The torn tail goes back to U0 piece by
+  piece, and the head last.
+- **Held against the sky** (`code/ladder_against_the_sky_check.py`): of 32 kinds of galaxy 29 find one
+  rung, none finds two, 3 cannot be placed because their hole or their meals are not known. "Most sit on
+  L2" holds for grown galaxies (78 to 97%; the share rests on simulations, while direct pictures show 5
+  or 6 of 8). With the tiny ones counted, most heads are L4. Small meals have to count.
+- **What gets into U0 (author):** grains or energy that nothing holds any more. A black hole is still
+  part of its zone until it has dissolved. Dead end E40, "the gate is the push, not the mass", was the
+  editor's verdict and is taken back for holes. A zone now ends with its last hole and not with its push.
+  (`code/hole_is_still_u1_check.py`, `code/come_off_or_held_check.py`)
+- **Corrected:** Sgr A* stood on L3, it is L2; NGC 1277 was called isolated, it lies in the Perseus
+  cluster; A2261 (its hole has not been found) and TON 618 (its galaxy cannot be seen) no longer count as
+  L2; NGC 4395 is L3 and not a "stuck L4". The 6e91 years of our own last hole are the least and not the value.
+- **What it opens:** if islands gather again after the push has ended, the greatest last holes may be
+  heavier than the band of Part V; how flat is flat enough for U0 has no number.
+- STORY, ABOUT_AND_TAGS and the companion draft brought in line with the rule.
+- 173 pages; 7 new scripts; `code/verify_all.py --tex --full`: ALL PASS. V3.36 kept as the rollback point.
+
 ## v3.36 — 2026-12-25
 
 The light grain all along the chain. No falsifier threshold changed. One choice of the model

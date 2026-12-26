@@ -1491,6 +1491,72 @@ Not asked: that the hole ends before the next round (a clump is ready after 2×1
 
 ---
 
+## 95. The ladder in words, put back — บันได L4 ถึง L1 กับชนิดของกาแล็กซี
+
+**Author's line:** how did that go missing, this one matters; go through L4 to L1 in detail and see what you lack (2026-12-26). Then his rulings of the same day. [Author], used as [Hybrid]: the objects belong to their finders. Scripts: `code/ladder_rungs_check.py`, `code/who_is_on_which_rung_check.py`. Document: Part I, §1.
+
+| Rung | Rule | Real objects | Tag |
+|---|---|---|---|
+| L4 | no hole: unborn, or a carcass | gas-rich dwarfs; M33 (Gebhardt et al. 2001); Draco; AGC 114905 (Mancera Piña et al. 2022); DF2, DF4 (van Dokkum et al. 2018, 2019); Abell 2261 as a candidate that lost its hole (Postman et al. 2012; Gültekin et al. 2021) | [Author] / [Fact] for the objects |
+| L3 | has its hole and has not eaten, or is being eaten | RGG 118 (Baldassare et al. 2015); NGC 4395; little red dots; NGC 1277 (Walsh et al. 2016; Comerón et al. 2023); M60-UCD1 (Seth et al. 2014) | same |
+| L2 | has eaten, through every later meal | our galaxy, at least five eaten; M87; Holmberg 15A (Mehrgan et al. 2019) | same |
+| L1 | has stopped eating, alone, pulled by nobody; any size, any number | none can be pointed to | [Author] |
+| Weight does not tell the rung | heaviest L3 in the table 1,140 times the lightest L2 | NGC 1277 against Sgr A* | [Fact-eq] |
+| Head count | grown galaxies 78 to 97% L2; all stars 75 to 95%; heads down to 10⁸ Suns 31 to 72% | Baldry et al. 2012; Zou et al. 2025; Burke et al. 2025; Deason et al. 2014; Sotillo-Ramos et al. 2022 | [Fact-eq], on simulations |
+
+**Overruled:** "a small lone hole is not an L1" (V3.4); Sgr A* on L3, "L1 none by construction", "stuck-L4", L3 as the most common rung (V3.36).
+
+---
+
+## 96. A stalk of grass in full flower — ถือต้นหญ้าที่มีดอกเต็มแล้ววิ่ง
+
+**Author's line:** what tears off at the tip of the hole is dropped little by little, more and more alone, until it is by itself: L1. It is like holding a stalk of grass in full flower and running. It leaves a tail; the torn tail dies back into U0, and the head goes back too one day, when its strength is spent (2026-12-26). The road on through Laniakea to Shapley was only a supposition. [Author] Scripts: `code/next_meals_check.py`, `code/head_and_tail_return_check.py`.
+
+| What | Number | Owner / source | Tag |
+|---|---|---|---|
+| Left behind | Virgo 55 million light-years off now; 91, 270, 550 after 10, 40, 100 billion years with field A; our group an island after ~180 billion years under a steady push | Nagamine & Loeb 2003; Adams, Busha, Evrard & Wechsler 2003 | [Fact-theory] / [Fact-eq] |
+| The supposed road | steady push: never. Fading push: Virgo ~2×10¹⁶ years, Laniakea's low point ~5×10²³, Shapley 10⁴⁷ at the latest | Chon, Böhringer & Zaroubi 2015 (Laniakea comes apart) | [Hypo], orders of magnitude |
+| Tail first, head last | life goes with the cube of the weight | Hawking 1974 | [Fact-theory] |
+| Strength is two things | the running: 17% left after 40 billion years; the grip: half the mass still there after 87.5% of the life | — | [Fact-eq] |
+
+---
+
+## 97. Does it fit the document and every galaxy? — ทดสอบกับเอกสารและกาแล็กซีทั้งจักรวาล
+
+**Author's line:** draft it, then test again whether it fits the document and the galaxies of the whole universe (2026-12-26). Script: `code/ladder_against_the_sky_check.py` (with `--tex FILE` for the document).
+
+| Test | Result | Source | Tag |
+|---|---|---|---|
+| 32 kinds of galaxy | 29 one rung, none two, 3 unknown (M101, TON 618, early small ones) | — | [Fact-eq] |
+| "Most on L2", tiny ones counted | no: 97 to 99% L4 round our galaxy, if those without a claimed hole have none | Newton et al. 2018; Drlica-Wagner et al. 2020 | [Fact-eq] |
+| Small meals have to count | 11 of 19 great galaxies within 26 million light-years show no bulge of a great meal | Kormendy et al. 2010 | [Fact] |
+| Meals seen directly | 5 or 6 of 8 spirals; 12% of 19,387 galaxies in ordinary deep pictures | Merritt et al. 2016; Jang et al. 2020; Sola et al. 2025 | [Fact] |
+| Heavy children are rare | 0.2% of the galaxies that heavy | Ferré-Mateu et al. 2017; Quilis & Trujillo 2013 | [Fact-eq] |
+| Childhood is short | ~170 million years to the first meal | Duan et al. 2025 | [Fact-eq] |
+| One step before L1 | fossil groups | Ponman et al. 1994; Jones et al. 2003 | [Fact] |
+| The document | five older passages without a note, now marked | — | — |
+
+---
+
+## 98. A hole is still U1; what is held is stuck — หลุมยังเป็น U1 ของที่ยังโดนดึงก็ยังคา
+
+**Author's line:** the lump that lies and waits is still in U1; to get into U0 it has to dissolve into ψ or energy, because as a black hole it still presses the space field. And as long as the head still pulls, it does not slip in; they are subsets; what has come off can dissolve and go in (2026-12-26; the first half also on 1 November and 24 December). [Author], used as [Hybrid]. Scripts: `code/hole_is_still_u1_check.py`, `code/come_off_or_held_check.py`. Document: front part, B 13; prologue, paragraph 4.
+
+| What | Number / meaning | Owner / source | Tag |
+|---|---|---|---|
+| Three conditions for U0 | the push is gone, the thing has come off, it is no hole | Author | [Hypo] |
+| All holes gone before a round is over | same demand, for all rest mass as well | Penrose 2010; age of holes, then dark age: Adams & Laughlin 1997 | [Hybrid] |
+| A hole dissolves into light, not ψ | our last one is 10²⁹ times too cold | Hawking 1974 | [Fact-eq] |
+| Loose things press too | so the line is hole or no hole: 0.5 at the edge of any hole, 5×10⁻⁷ for our galaxy | Einstein 1915 | [Fact] / [Fact-eq] |
+| A grain belongs to the largest clump that holds it | how such clumps are counted | Bond, Cole, Efstathiou & Kaiser 1991; Lacey & Cole 1993 | [Fact-theory] |
+| The birth step stands | it counts only clumps still alone, 12%: ~10¹⁵ births | topic 86 | [Fact-eq] |
+| Come off is not for good | 83% of small lone clumps caught within 10²⁴ years, if the push fades | topic 84 | [Fact-eq] |
+| Our last hole | at least 6×10⁹¹ years; 2×10⁹⁴ to 2×10⁹⁷ if 1 to 10% of the stars fall in | Adams & Laughlin 1997 | [Fact-eq] |
+
+**Dead end E40** ("the gate is the push, not the mass") is taken back for holes.
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1519,6 +1585,9 @@ Not asked: that the hole ends before the next round (a clump is ready after 2×1
 25. How large is the break of the count on the T-model plateau, and does it leave 1 in 10⁸ (topics 86, 91)? [Hypo] until run.
 26. What does a fall that is not round, or a crash, do at the ceiling (topics 86, 91)? [Hypo] until run.
 27. Does a hole with a plateau inside open early or late (topic 94)? The loop needs late. [Hypo] until run.
+28. How flat is flat enough for U0 (topic 98)? The dent of a hole has no rim, and no place is without any pull. [Hypo]
+29. How heavy are the last holes, if islands gather again after the push has ended, or if a hole eats all that is held (topics 96 and 98)? The fixed point of Part V was worked out for one hole in an island. [Hypo] until run.
+30. How many small L1s are there already (topic 95)? Not counted. [Hypo]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
@@ -1569,3 +1638,8 @@ Not asked: that the hole ends before the next round (a clump is ready after 2×1
 46. 2026-12-25: wrote that with another weight of ψ nothing else in the chain changes, though the hole of C5 follows from the pile of C4; and counted the motion of A at half its weight in the test for speeding up (1.30 is the least that gives a speeding up like ours, 0.99 only short spells). Corrected the same evening. Topic 92.
 47. 2026-12-25: called 2.7 "a measured value"; what is measured is the push, and 2.7 goes with the chosen mass. Corrected the same evening. Topic 93.
 48. 2026-12-25: said that both lives of the hole meet all that the loop asks. The short one fails two of the four. Corrected the same evening. Topic 94.
+49. 2026-06 to 2026-12-26: V3.5 left out the pages of V3.4 on the ladder in words and kept a pointer to a file that was never public. Of 39 points 20 had no trace in V3.36. The author found it while the film was being made. Put back in V3.37. Topic 95.
+50. 2026-12-26: wrote the author's supposition (on through Laniakea to Shapley) into the draft as his real picture. Corrected the same day. Topic 96.
+51. 2026-12-26: had the last hole of our group alone after 10²⁴ years for both pushes. With a push that fades Virgo is back after ~10¹⁶. Found by the test of topic 97.
+52. 2026-12-24: put "the gate is the push, not the mass" in the place of the author's line that a thing has to dissolve before it gets into U0, without a yes from him, wrote it into V3.33 as the rule and logged his line as dead end E40. He had said it on 1 November as well. On 2026-12-26 it led to two more wrong readings in the draft: the last L1 as "a lump that waits in U0", and loose ψ beside a hole as already in U0. All three corrected the same day. Topic 98. Rule: a line of the author's is not closed by a counter-argument that he has not accepted.
+53. 2026-12-24 to 26: gave 6×10⁹¹ years as the life of our last hole. It counts nothing that the hole eats later, so it is the least. Topic 98.
