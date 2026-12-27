@@ -1,8 +1,8 @@
-# ABOUT & TAGS — copy-paste pack (GitHub + Zenodo + OSF) — V3.37, 2026-12-26
+# ABOUT & TAGS — copy-paste pack (GitHub + Zenodo + OSF) — V3.38, 2026-12-27
 
 Everything below is paste-ready. License decision (made): **CC-BY-4.0** for documents and figures (`LICENSE-docs`), **MIT** for code (`LICENSE`).
 
-> **Note on the git flow (read first):** V3.37 goes to `main` by pull request on 2026-12-26; tag `v3.37` on `main` only after that merge. The last GitHub release is v3.36 (2026-12-25), on Zenodo as 10.5281/zenodo.25633302.
+> **Note on the git flow (read first):** V3.38 goes to `main` by pull request on 2026-12-27; tag `v3.38` on `main` only after that merge. The last GitHub release before it is v3.36 (2026-12-25), on Zenodo as 10.5281/zenodo.25633302. V3.37 (2026-12-26) went to `main` and got no release of its own, so the notes of v3.38 cover both.
 
 ---
 
@@ -10,7 +10,7 @@ Everything below is paste-ready. License decision (made): **CC-BY-4.0** for docu
 
 **Description (≤350 chars):**
 
-> Loop Mega Universe (LMU) — cyclic black-hole cosmology framework: light dark grains left by dead zones gather, fall in and flip into a new zone; its black holes evaporate and it comes to rest as the arena again. 12 linked formulas, held against 34 measurements. Hypothesis, status-labelled, pre-registered falsifiers. V3.37, 173 pp.
+> Loop Mega Universe (LMU) — cyclic black-hole cosmology framework: light dark grains left by dead zones gather, fall in and flip into a new zone; its black holes evaporate and it comes to rest as the arena again. 12 linked formulas, held against 38 measurements. Hypothesis, status-labelled, pre-registered falsifiers. V3.38, 177 pp.
 
 **Website:** `https://doi.org/10.5281/zenodo.20692157`
 
@@ -41,63 +41,72 @@ physics
 
 ---
 
-## 2) GitHub — release v3.37 (Releases → Draft new release)
+## 2) GitHub — release v3.38 (Releases → Draft new release)
 
-**Tag:** พิมพ์ `v3.37` ในช่อง tag แล้วเลือก **Create new tag: v3.37 on publish** (target: `main`) · **Title:** `LMU V3.37 — the ladder in words, and every kind of galaxy on it`
+**Tag:** พิมพ์ `v3.38` ในช่อง tag แล้วเลือก **Create new tag: v3.38 on publish** (target: `main`) · **Title:** `LMU V3.38 — held against the latest measurements, and the ladder in words`
 
 **Release notes (paste):**
 
 ```
-V3.37 (2026-12-26) — 173 pp, XeLaTeX ×3, 0 errors.
+V3.38 (2026-12-27) — 177 pp, XeLaTeX ×3, 0 errors.
 code/verify_all.py --tex --full: ALL PASS.
 No equation, chain number, axiom or falsifier threshold changed.
-Pages 1 to 18 are complete in themselves; the ladder is on pages 30 to 34.
+Pages 1 to 20 are complete in themselves; the ladder is on pages 32 to 37.
+V3.37 had no release of its own, so these notes cover it as well.
 
-- The ladder in words is back. The pages on which kind of galaxy sits on which
-  rung had been lost since V3.5. The author found the gap and ruled on every
-  open point:
-    L4  no hole: unborn, or a carcass
-    L3  has its hole and has not eaten, or is being eaten
-    L2  has eaten, through every later meal (our galaxy too)
-    L1  left alone, pulled by nobody; any size, any number
-- The way to L1 (author's picture): a stalk of grass in full flower, carried at
-  a run. The flowers at the tip come off and stay behind until each is alone.
+New in V3.38: every measured number held against the latest results
+- The table against measurement has 38 rows: 27 fit, 3 press, 3 conflict,
+  2 are open, 2 were put in, 1 is two measurements that press on each other.
+  Most of those that fit, the standard account fits just as well.
+- Conflicts: the local expansion rate, lithium, and the lopsided counts of far
+  galaxies (new row, 5.4 sigma, disputed). The standard account has all three.
+- Several sources where one alone is not confirmed: helium, the oldest stars, the
+  expansion rate, knocks between dark grains, the hole of NGC 1277.
+- New table: what each way of measuring takes for granted, and whether this
+  document grants it.
+- The supernova sets corrected in 2026 put field A at ~2.9 to 3.4 sigma from the
+  data, by a short sum. A direct fit with them is owed.
+- CMB-S4 has ended, so F4 will be decided in the middle of the 2030s. Its band
+  does not move.
+- The powder tail (author's picture): the powder at the end of a tail pulls on
+  itself, holds together, and is off. The brake is the push, field A (hypothesis).
+
+New since v3.36, from V3.37: the ladder in words
+- L4 no hole; L3 has its hole and has not eaten, or is being eaten; L2 has eaten
+  (our galaxy too); L1 left alone, pulled by nobody, any size, any number.
 - Held against 32 kinds of galaxy: 29 find one rung, none finds two, 3 cannot be
-  placed because their hole or their meals are not known. "Most sit on L2" holds
-  for grown galaxies (78 to 97%, a share that rests on simulations); with the
-  tiny ones counted, most heads are L4.
+  placed yet.
 - What gets into U0 (author): grains or energy that nothing holds any more. A
-  black hole is still part of its zone until it has dissolved. An older reading,
-  "the gate is the push, not the mass", was the editor's and is withdrawn.
+  black hole is still part of its zone until it has dissolved.
 - Corrected: Sgr A* from L3 to L2; NGC 1277 is not isolated; A2261 and TON 618
   no longer count as L2.
-- The chain of twelve links stays as in V3.36, with its forecast r = 0.0039 to
-  0.0043 inside the unchanged band of F4. Joined is not proved: the loop as a
-  whole is a hypothesis.
-- 7 more scripts in code/.
 
-Rollback: LMU_V3_36_consolidated.* and older files retained.
+The chain of twelve links stays as in v3.36, with its forecast r = 0.0039 to 0.0043.
+Joined is not proved: the loop as a whole is a hypothesis.
+
+10 more scripts in code/ since v3.36.
+Rollback: LMU_V3_37_consolidated.* and older files retained.
 SSOT: review/LMU_SYNTHESIS_2026-07-07.md.
 ```
 
-Attach to the release: `LMU_V3_37_consolidated.pdf` (and optionally the .tex).
+Attach to the release: `LMU_V3_38_consolidated.pdf` (and optionally the .tex).
 
 ---
 
 ## 3) Zenodo — new version under concept DOI 10.5281/zenodo.20692157
 
-**Nothing to upload by hand.** Zenodo takes each GitHub release by itself and makes the new version, with a zip of the repository and the text of `CITATION.cff` (seen 2026-12-25 on the record of v3.35). A **New version** made by hand as well would put 3.37 there twice. Use the block below only to edit the text of the record that Zenodo has made (your record → **Edit**), or if none has appeared an hour after the release.
+**Nothing to upload by hand.** Zenodo takes each GitHub release by itself and makes the new version, with a zip of the repository and the text of `CITATION.cff` (seen 2026-12-25 on the record of v3.35). A **New version** made by hand as well would put 3.38 there twice. Use the block below only to edit the text of the record that Zenodo has made (your record → **Edit**), or if none has appeared an hour after the release.
 
 - **Resource type:** Publication → Preprint
-- **Title:** `Loop Mega Universe (LMU): a cyclic black-hole cosmology framework — V3.37`
+- **Title:** `Loop Mega Universe (LMU): a cyclic black-hole cosmology framework — V3.38`
 - **Authors:** Rungsiyapornratana, Pitarn — ORCID `0009-0004-6411-2201`
-- **Version:** `3.37` · **Publication date:** `2026-12-26` · **Language:** English
+- **Version:** `3.38` · **Publication date:** `2026-12-27` · **Language:** English
 - **License:** CC-BY-4.0
 - **Related identifiers:**
   - `https://github.com/wow116sk-collab/Loop-Mega-Universe` — *is supplemented by*
   - `https://osf.io/2ac8x` — *is supplemented by*
   - `https://doi.org/10.17605/OSF.IO/CN3B4` — *is supplemented by* (pre-registered falsifiers)
-- **Files:** `LMU_V3_37_consolidated.pdf`, `LMU_V3_37_consolidated.tex`
+- **Files:** `LMU_V3_38_consolidated.pdf`, `LMU_V3_38_consolidated.tex`
 
 **Description (paste):**
 
@@ -121,14 +130,16 @@ and each hole once it has evaporated (Hawking 1974). What is left is endless, st
 zero: U0 again.
 
 The round is joined in twelve links of formulas, each taking what the one before
-gives, and held against 34 measured things; 26 fit, most of them as in the standard
+gives, and held against 38 measured things; 27 fit, most of them as in the standard
 account. It does not agree with the local
 expansion rate (where two measurements contradict each other), with lithium (as no hot
-start does), nor, at 3.6 sigma, with the tilt of the first light once DESI's distances
+start does), with the lopsided counts of far galaxies (disputed), nor, at 3.6 sigma, with the tilt of the first light once DESI's distances
 are added. Joined is not proved: the loop as a whole is a hypothesis, and the seven
 assumptions that it rests on are listed. Gaps that others have worked on are filled from
-their work, with their names. V3.37 leaves the links as they are and puts every kind of
-galaxy on the ladder: of 32 kinds 29 find one rung, none finds two, 3 cannot be placed yet.
+their work, with their names. V3.37 put every kind of galaxy on the ladder: of 32 kinds 29
+find one rung, none finds two, 3 cannot be placed yet. V3.38 holds every measured number
+against the latest results and says what each way of measuring takes for granted. The links
+stay as they are.
 
 Every load-bearing claim carries one of nine status tags ([Fact], [Fact-theory],
 [Hypothesis], [Speculation], [Design], [Open], [Dead-end], [Auditor], [Bridge]); every mechanism is
@@ -136,7 +147,7 @@ attributed to its owning literature; dead ends are retained in failure logs.
 Pre-registered falsifier lines (immutable, OSF DOI 10.17605/OSF.IO/CN3B4): F1 dark energy
 (canonical thawing, no phantom crossing; DESI-Y5 ~2027), F2 black-hole spin (BHEX era),
 F4 tensor band (0.0018–0.009; the chain forecasts r = 0.0039–0.0043, against the current
-r < 0.034; LiteBIRD-decisive), F5 the predicted ABSENCE of CCC-style Hawking points
+r < 0.034; to be decided in the middle of the 2030s), F5 the predicted ABSENCE of CCC-style Hawking points
 (2023–24 reanalyses: consistent), F6 no future anti-de-Sitter turn (its prediction of a
 tiny positive floor was withdrawn in V3.33, before the data; its falsifying line stays).
 
@@ -186,10 +197,10 @@ measure problem, Loop Mega Universe, LMU.
 
 ## 4) OSF — deposit under the existing project (osf.io/2ac8x)
 
-(OSF → your project → **Files** → upload; then set the wiki/description + a component tag. Keep the exact phrase "Loop Mega Universe (LMU)" in the title so the search index links it to GitHub/Zenodo. The falsifier pre-registration CN3B4 is immutable and unchanged — F1–F6 thresholds did not change up to 3.37, so NO new registration is needed. 3.33 withdraws the *prediction* of F6, a tiny positive floor; its falsifying line stays, and the change is logged in the document before the data.)
+(OSF → your project → **Files** → upload; then set the wiki/description + a component tag. Keep the exact phrase "Loop Mega Universe (LMU)" in the title so the search index links it to GitHub/Zenodo. The falsifier pre-registration CN3B4 is immutable and unchanged — F1–F6 thresholds did not change up to 3.38, so NO new registration is needed. 3.33 withdraws the *prediction* of F6, a tiny positive floor; its falsifying line stays, and the change is logged in the document before the data.)
 
-- **Title:** `Loop Mega Universe (LMU): a cyclic black-hole cosmology framework — V3.37`
-- **Files to upload:** `LMU_V3_37_consolidated.pdf` (and `.tex`); optionally `README.md`, `OPEN_PROBLEMS.md`, `STORY.md`.
+- **Title:** `Loop Mega Universe (LMU): a cyclic black-hole cosmology framework — V3.38`
+- **Files to upload:** `LMU_V3_38_consolidated.pdf` (and `.tex`); optionally `README.md`, `OPEN_PROBLEMS.md`, `STORY.md`.
 - **Description / wiki (paste):** use the Zenodo description block above (§3).
 - **License:** CC-BY-4.0 (Add-ons/Settings → License).
 - **Related links (project → Settings or the wiki):**
@@ -197,7 +208,7 @@ measure problem, Loop Mega Universe, LMU.
   - Zenodo (concept DOI): `https://doi.org/10.5281/zenodo.20692157`
   - Pre-registration: `https://doi.org/10.17605/OSF.IO/CN3B4`
 - **Tags (OSF supports free tags):** `cosmology`, `cyclic cosmology`, `black holes`, `dark energy`, `DESI`, `entropic time`, `Loop Mega Universe`, `LMU`.
-- Keep the previous version's file too (OSF keeps a revision history per file if you upload with the same name; or add `_V3_37` in the filename, as done here).
+- Keep the previous version's file too (OSF keeps a revision history per file if you upload with the same name; or add `_V3_38` in the filename, as done here).
 
 ---
 
@@ -219,8 +230,8 @@ measure problem, Loop Mega Universe, LMU.
 
 ## 6) ลำดับอัพโหลด (กันงง)
 
-1. Merge branch → main: V3.37 **ต้องอยู่บน `main` ก่อนทำข้อ 3** (tag `v3.37` จะถูกสร้างอัตโนมัติตอนกด Publish release ในข้อ 3)
-2. GitHub: Settings → About → วาง Description + Website + Topics (ข้อ 1 — ข้อความใหม่ของ V3.37)
-3. GitHub: Releases → Draft new release → ช่อง tag พิมพ์ `v3.37` → **Create new tag on publish** (target `main`) + Title/notes (ข้อ 2) + แนบ `LMU_V3_37_consolidated.pdf` → Publish
-4. Zenodo: **ไม่ต้องอัพเอง** พอ Publish release แล้ว Zenodo เก็บเวอร์ชันใหม่ให้เองใต้ record เดิม (ข้อความมาจาก `CITATION.cff`) → เปิดดูว่า v3.37 ขึ้นแล้วและจด DOI ย่อย · อย่ากด New version ซ้ำ จะได้สองเวอร์ชัน
+1. Merge branch → main: V3.38 **ต้องอยู่บน `main` ก่อนทำข้อ 3** (tag `v3.38` จะถูกสร้างอัตโนมัติตอนกด Publish release ในข้อ 3)
+2. GitHub: Settings → About → วาง Description + Website + Topics (ข้อ 1 — ข้อความใหม่ของ V3.38)
+3. GitHub: Releases → Draft new release → ช่อง tag พิมพ์ `v3.38` → **Create new tag on publish** (target `main`) + Title/notes (ข้อ 2) + แนบ `LMU_V3_38_consolidated.pdf` → Publish
+4. Zenodo: **ไม่ต้องอัพเอง** พอ Publish release แล้ว Zenodo เก็บเวอร์ชันใหม่ให้เองใต้ record เดิม (ข้อความมาจาก `CITATION.cff`) → เปิดดูว่า v3.38 ขึ้นแล้วและจด DOI ย่อย · อย่ากด New version ซ้ำ จะได้สองเวอร์ชัน
 5. OSF: อัพ PDF (ข้อ 4) + ลิงก์ GitHub/Zenodo — **ไม่ต้องลงทะเบียน falsifier ใหม่** (เกณฑ์ไม่เปลี่ยน CN3B4 เดิม govern ต่อ)

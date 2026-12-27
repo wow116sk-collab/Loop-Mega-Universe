@@ -1,4 +1,4 @@
-# OPEN_PROBLEMS — the research map (V3.37 · updated 2026-12-26; observational snapshot 2026-07, F4 and distances 2026-12)
+# OPEN_PROBLEMS — the research map (V3.38 · updated 2026-12-27; measured numbers 2026-12-27)
 
 LMU in its current state is a **map, not a finished theory**: a hybrid assembly of owned
 mechanisms (CCC · Starobinsky/α-attractors · ekpyrotic smoothing · anomaly-inflation program)
@@ -26,10 +26,10 @@ It contains no new physics — it condenses the internal ledgers for a reader ar
 
 ## 1. The genuinely-LMU open problems
 
-### 1.0 Since V3.36, unchanged in V3.37: what the chain still owes (governs 1a and 1b)
+### 1.0 Since V3.36, unchanged in V3.38: what the chain still owes (governs 1a and 1b)
 
 V3.36 joins the whole round in twelve links of formulas (`code/lmu_chain_psi.py`, `code/lmu_chain.py`; document, pages 1 to
-18). The pile that flips is ~13 Earths of light dark grains ψ. Gaps that others have worked on are filled from print in the
+20). The pile that flips is ~13 Earths of light dark grains ψ. Gaps that others have worked on are filled from print in the
 front part, section E. What the chain still owes:
 
 | Open | Status | What would settle it |
@@ -47,6 +47,15 @@ front part, section E. What the chain still owes:
 Settled by the author and not open: that ours got the push that it has. Zones are separate, and each has its own. Also
 settled (2026-12-26): the rule of the ladder L4 to L1, and that only grains or energy that nothing holds get into U0, a
 black hole not before it has dissolved.
+
+New with V3.38 (document, front part, F5 and F6; Part II, v3.38 note):
+
+| Open | Status | What would settle it |
+|---|---|---|
+| **The push, fitted to the corrected supernova sets** of 2026 | owed; by a short sum field A is ~2.9 to 3.4σ from the data | the corrected tables, once they are public; then `code/push_fit.py` |
+| **Was the push ever below w = −1?** For: DESI's wider study, Özülker et al. 2025. It may only look so: Dinda & Maartens 2025, Guedezounme et al. 2026, arXiv:2612.27368 | disputed; if it holds for a real field, field A falls (F1) | DESI Y5 |
+| **Counts of far galaxies**: lopsided 2 to 4 times more than our motion gives | conflicts at 5.4σ, disputed; the standard account has it too | the SKA and Euclid counts |
+| **One knock of 248 keV in LZ** | 2.6σ over all; ψ of 5 GeV cannot give it | more running time |
 
 New with V3.37 (document, Part I §1; front part, B 13):
 
@@ -82,7 +91,7 @@ and the anomaly's off-orbit isotropy penalty.
 
 | Needed expertise | Why |
 |---|---|
-| CMB B-mode experiment (LiteBIRD / CMB-S4) | the r-band 0.0018–0.009 is the decisive test |
+| CMB B-mode experiment (Simons Observatory / LiteBIRD; CMB-S4 was ended in 2025) | the r-band 0.0018–0.009 is the decisive test |
 | Conformal geometry / GR | only if you believe a selection principle was missed — read the dead-end log first (§7) |
 
 **Where:** [`review/WIRING_closure_attempts_2026-07-09.md`](review/WIRING_closure_attempts_2026-07-09.md) ·
@@ -171,7 +180,7 @@ predecessor". **Needed expertise:** phenomenology · BH population synthesis.
 | F1 | dark energy = canonical thawing quintessence; **no phantom crossing** | DESI Y5 | pending; DR2 consistent so far |
 | F2 | BH-spin dichotomy (isolated relics high, BCG centres low) | spin populations | open — needs population studies |
 | F3 | *(retired)* | — | retired |
-| F4 | tensor band **r ≈ 0.0018–0.009** | LiteBIRD (δr ~ 0.001) · CMB-S4 | r < 0.034 (2025 combined bound); the band becomes decisive next decade. The chain of V3.36 forecasts r = 0.0039–0.0043 inside it. The tilt fits at 1.9σ without DESI's distances and presses at 3.6σ with them; that step closes if field A sets the mass of dark matter `[Hypo]`, and F1 would then need a second test beside it (document, Part VII, "The tilt taken apart") |
+| F4 | tensor band **r ≈ 0.0018–0.009** | Simons Observatory (0.0012 by 2035, forecast) · LiteBIRD (δr < 0.002, new plan) | r < 0.034 (2025 combined bound); the band becomes decisive next decade. The chain of V3.36 forecasts r = 0.0039–0.0043 inside it. The tilt fits at 1.9σ without DESI's distances and presses at 3.6σ with them; that step closes if field A sets the mass of dark matter `[Hypo]`, and F1 would then need a second test beside it (document, Part VII, "The tilt taken apart") |
 | F5 | **absence** of CCC-style Hawking points / concentric low-variance circles | CMB statistics | 2023–24 reanalyses of the 2018 claim find **no significant signal** — consistent with F5 (note: shared with ΛCDM; see arXiv:2208.06021 and follow-ups) |
 | F6 | tiny-**positive**-de-Sitter endgame (V_min > 0) | future DE / CMB data | watch-line. Since V3.33 LMU takes the floor as exactly zero (author), so the prediction is withdrawn and only the falsifying line is left, a model change logged before the data; a confirmed V_min < 0 (future-AdS) kills the model as registered — no re-tuning |
 

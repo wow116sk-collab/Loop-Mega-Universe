@@ -9,7 +9,7 @@ peer-reviewed. The full version lives in `LMU_V3_28_consolidated.pdf`.*
 
 > **Note (2026-12-24).** This tells the picture as it stood in V3.28. Since then the arena is called U0 and does
 > not expand, the relighting is no longer certain or a bubble, and a new zone starts from a pile of light dark grains
-> that falls in and flips. The current round, in one page and one figure, opens `LMU_V3_37_consolidated.pdf`.
+> that falls in and flips. The current round, in one page and one figure, opens `LMU_V3_38_consolidated.pdf`.
 > Act 3 was brought in line on 2026-12-26 with the author's rulings on the ladder.
 
 ---
