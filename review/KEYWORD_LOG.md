@@ -1557,6 +1557,36 @@ Not asked: that the hole ends before the next round (a clump is ready after 2×1
 
 ---
 
+## 99. A tail of magnetic powder — ก้อนผงแม่เหล็กที่ยิงออกไป
+
+**Author's line:** a lump of magnetic powder is shot out; the big lump pulls hardest, the powder at the end pulls on itself too; still drawn to the head, but it cannot keep up; one day the end holds together and is off (2026-12-26). And: the brake on the powder is A. [Author], used as [Hybrid]. Scripts: `code/magnet_powder_check.py`, `code/push_is_the_brake_check.py`. Document: Part I, §1. It stands beside the stalk of grass (topic 96), which says that the tip is left behind; the powder says why it is a clump.
+
+| What | Number / meaning | Owner / source | Tag |
+|---|---|---|---|
+| A torn tail draws itself into clumps | Shoemaker-Levy 9, some twenty | Asphaug & Benz 1994 | [Fact] |
+| The same in tails of galaxies; the tip lasts longest | models | Barnes & Hernquist 1992; Bournaud & Duc 2006 | [Fact-theory] |
+| Hits within the tail | more in clumps (51% against 35%), no change in what leaves (44 ± 10 against 47 ± 8%) | small model | [Fact-eq] |
+| Push equals pull | 33 million light-years from Virgo (29 to 36); we stand at 55 | Chernin et al. 2010 | [Fact-theory] |
+| Push over pull where we are | 2.3 (matter as dense as the mean) to 3.8 (thin) | — | [Fact-eq] |
+| That the push is field A | — | Author | [Hypo] |
+
+---
+
+## 100. What does the measurement take for granted? — วิธีวัดต้องสอดคล้องกับแนวเอกสาร
+
+**Author's line:** read it all and correct it with care; use what is known today; where a measurement is not confirmed, cite several; and the way of measuring has to agree with the line of the document (2026-12-27). Script: `code/data_refresh_v338_check.py`. Document: front part, F5 (38 rows, new table) and F6; notes in Parts II, IV, VI and the Supplement.
+
+| What | Number / meaning | Owner / source | Tag |
+|---|---|---|---|
+| Lensed quasars read with field A | 71.1 → 70.3; gap 1.8 → 1.4σ | TDCOSMO 2026 | [Fact-eq] |
+| Age of the zone from stars | 13.8, no push and no first light needed | Banik et al. 2026; Valcin et al. 2026; Tomasetti et al. 2026 | [Fact] |
+| Corrected supernova sets | field A 2.9 to 3.4σ from the data (best), constant push 3.5 to 3.7 | Hoyt et al. 2026; Lee et al. 2026; Popovic et al. 2026 | [Fact-eq], short sum, ±0.3 |
+| Counts of far galaxies | 3.67 ± 0.49 times our motion: conflicts, disputed | Böhme et al. 2025; Secrest et al. 2026 | [Fact] |
+| Odd knock in LZ | 248 keV; ψ gives 2.7 at most | Akerib et al. 2026; Mahapatra et al. 2026 | [Fact] / [Fact-eq] |
+| Who will see r | Simons ~3.4σ by 2035, LiteBIRD ~2σ; CMB-S4 ended | JCAP 04 (2026) 051; arXiv:2607.25285 | [Fact-eq] |
+
+---
+
 ## Open questions from this log
 1. Does enough cycling ever produce a full self-copier? [Hypo]
 2. Must life use water everywhere, or only as we know it? [Hypo]
@@ -1588,6 +1618,8 @@ Not asked: that the hole ends before the next round (a clump is ready after 2×1
 28. How flat is flat enough for U0 (topic 98)? The dent of a hole has no rim, and no place is without any pull. [Hypo]
 29. How heavy are the last holes, if islands gather again after the push has ended, or if a hole eats all that is held (topics 96 and 98)? The fixed point of Part V was worked out for one hole in an island. [Hypo] until run.
 30. How many small L1s are there already (topic 95)? Not counted. [Hypo]
+31. How far is field A from the corrected supernova sets by a direct fit (topic 100)? The tables are not public yet. [Open]
+32. How dense is the matter round us (topic 99)? It decides whether our speed from Virgo shows the push at work. [Open]
 
 ## Auditor errors, recorded
 1. 2026-12-16: told the author "there must be a rest phase, otherwise it turns to tar" with the label [Fact]. What is measured is that wet–dry cycling narrows the mixture and that tar is common in spark experiments. That a rest phase is *required* is [Hypo]. Brake withdrawn: the author may proceed.
@@ -1643,3 +1675,6 @@ Not asked: that the hole ends before the next round (a clump is ready after 2×1
 51. 2026-12-26: had the last hole of our group alone after 10²⁴ years for both pushes. With a push that fades Virgo is back after ~10¹⁶. Found by the test of topic 97.
 52. 2026-12-24: put "the gate is the push, not the mass" in the place of the author's line that a thing has to dissolve before it gets into U0, without a yes from him, wrote it into V3.33 as the rule and logged his line as dead end E40. He had said it on 1 November as well. On 2026-12-26 it led to two more wrong readings in the draft: the last L1 as "a lump that waits in U0", and loose ψ beside a hole as already in U0. All three corrected the same day. Topic 98. Rule: a line of the author's is not closed by a counter-argument that he has not accepted.
 53. 2026-12-24 to 26: gave 6×10⁹¹ years as the life of our last hole. It counts nothing that the hole eats later, so it is the least. Topic 98.
+54. 2026-12-26: told the author that without field A our group would fall back to Virgo. That takes the matter round us to be as dense as on the whole; counts say that it may be thin, and then we are left behind without any push as well. Withdrawn before it went into the document. Topic 99.
+55. 2026-12-24 to 27: F5 gave one source for things on which sources differ (hole of NGC 1277, an old star, helium, knocks in clusters), and kept 0.47 cm²/g after its correction of 2018. V3.34 to V3.37. Corrected in V3.38. Topic 100.
+56. 2026-12-24 to 27: F5 had no row for the lopsided counts of far galaxies, the clumping of matter, the odd knock in LZ and the claimed glow, though the first two were known when the table was made. The first is a conflict. Corrected in V3.38. Topic 100.

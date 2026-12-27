@@ -7,6 +7,33 @@ the `.tex`).
 
 ---
 
+## v3.38 — 2026-12-27
+
+Measured numbers brought up to date, and the powder tail. No equation, chain number, axiom or falsifier
+threshold changed.
+
+- **The whole file read against the latest measurements.** The table against measurement (front part, F5)
+  goes from 34 to 38 rows: 27 fit, 3 press, 3 conflict, 2 are open, 2 were put in, 1 is two measurements
+  that press on each other.
+- **New rows:** counts of far radio galaxies and quasars, lopsided 3.67 ± 0.49 times more than our motion
+  gives (conflicts at 5.4σ, disputed); how clumped matter is (0.802 against 0.789 ± 0.012 and 0.815; fits);
+  one odd knock of 248 keV in LZ (2.6σ over all; ψ of 5 GeV cannot give it); a claimed glow of dark matter
+  near 20 GeV (open).
+- **Several sources in place of one:** helium, the oldest stars, the expansion rate (three ways without a
+  ladder), knocks between dark grains, whether the expansion speeds up now, the hole of NGC 1277.
+- **New table:** what each way of measuring takes for granted, and whether LMU grants it. Lensed quasars,
+  read with field A, give 70.3 and not 71.1.
+- **Notes in the older parts (append-only):** the supernova sets corrected in 2026, which put field A at
+  ~2.9 to 3.4σ from the data; the dispute about w < −1; CMB-S4 ended, so F4 will be decided in the middle
+  of the 2030s; the spin of M87; an early meal of our galaxy.
+- **Replaced:** "clusters allow 0.2 to 1 cm²/g"; a life of dark matter above 1.6e11 years (now 2.5e11);
+  0.47 cm²/g as the one limit on knocks; 12.0 ± 0.5 as the one age of an old star; NGC 1277 as 1,140 times
+  our hole (now 600 to 1,140); QSO1 by its direct weighing of 2026.
+- **The powder tail (author, 26 December 2026)** in Part I, §1, beside the stalk of grass: the powder at the
+  end pulls on itself, holds together, and is off. The brake is the push, field A.
+- **Owed:** the direct fit of the push with the corrected supernova sets, whose tables are not public yet.
+- 177 pages; 3 new scripts; `code/verify_all.py --tex --full`: ALL PASS. V3.37 kept as the rollback point.
+
 ## v3.37 — 2026-12-26
 
 The ladder in words, and every kind of galaxy on it. No equation, chain number, axiom or falsifier
